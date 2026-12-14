@@ -1,0 +1,103 @@
+/* “怎么去”的单子和路上的动画（TravelSheet.tsx）。盖在手机和别的面板上面 */
+.tvs-scrim{position:fixed;inset:0;z-index:40;background:rgba(12,10,28,.3);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);display:flex;align-items:flex-end;justify-content:center;padding:12px 12px 0}
+.tvs{color-scheme:light;width:min(820px,100%);max-height:92%;overflow:auto;background:#fff;color:#1f2433;border-radius:34px 34px 0 0;padding:10px 26px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 70px rgba(0,0,0,.45)}
+.tvs button{font:inherit;border:0;cursor:pointer}
+.tvs-h{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.tvs-h b{display:block;font-size:25px;font-weight:800;letter-spacing:-.2px}.tvs-h small{font-size:15px;color:#4a5064}
+.tvs-h button{flex:none;width:46px;height:46px;border-radius:50%;background:#f1f2f6;font-size:16px}
+.tvs-from{font-size:13px;color:#5b5870}.tvs-from em{font-style:normal;margin-left:8px;background:#ffe9d6;color:#b4531a;border-radius:8px;padding:2px 8px;font-weight:700;font-size:12px}
+.tvs-ways{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.tvs-grip{align-self:center;width:120px;height:5px;border-radius:3px;background:#e3e5ec;flex:none}
+.tvs-blurb{margin:0;font-size:16px;line-height:1.5;color:#4a5064}
+.tvs-chips{display:flex;flex-wrap:wrap;gap:8px}
+.tvs-chips span{background:#eeeff3;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:#2d3344;white-space:nowrap}
+.tvs-ways button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 2px 10px;border-radius:26px;background:#eeeff3;color:#2b2540;box-shadow:inset 0 0 0 2px transparent;transition:box-shadow .12s,background .12s}
+.tvs-ways span{font-size:25px;line-height:1.1}.tvs-ways b{font-size:13px;white-space:nowrap}.tvs-ways small{font-size:11.5px;color:#7a7890}
+.tvs-ways button.on{background:#eaf3ff;box-shadow:inset 0 0 0 2px #2f7fe0}
+.tvs-ways button.no{opacity:.5}
+.tvs-card{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(140deg,#f6f8ff,#eef6f1)}
+.tvs-big{flex:none;width:58px;height:58px;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;box-shadow:0 6px 16px rgba(40,50,90,.12)}
+.tvs-info{min-width:0;display:flex;flex-direction:column;gap:3px}
+.tvs-info b{font-size:16px}.tvs-info small{font-size:13px;color:#5b5870;line-height:1.5}.tvs-info i{font-style:normal;font-size:12px;color:#6b6980;font-weight:700}
+.tvs-go{padding:16px;border-radius:999px;background:#16864f;color:#fff;font-weight:800;font-size:17.5px;box-shadow:0 5px 0 #0f6239}
+.tvs-go:active{transform:translateY(3px);box-shadow:0 2px 0 #0f6239}
+.tvs-go:disabled{background:#e3e4ea;color:#8d8ba0;box-shadow:none;cursor:default;font-size:14px}
+@media (max-height:480px){.tvs{padding:12px;gap:8px;border-radius:20px}.tvs-h b{font-size:17px}.tvs-ways button{padding:6px 2px 5px}.tvs-ways span{font-size:20px}.tvs-card{padding:9px}.tvs-big{width:44px;height:44px;font-size:24px}.tvs-go{padding:11px;font-size:15px}}
+@media (max-width:520px){.tvs-ways{grid-template-columns:repeat(3,1fr)}}
+
+/* ── 路上的动画：整屏。.tv 自己的动画只管开头淡入、结尾淡出 ── */
+.tv{position:fixed;inset:0;z-index:41;overflow:hidden;color:#fff;animation:tv-fade linear both;background:linear-gradient(180deg,#6fb7ee 0%,#bfe3f7 58%,#e9d9b4 58%,#d8c79c 100%)}
+@keyframes tv-fade{0%{opacity:0}8%{opacity:1}90%{opacity:1}100%{opacity:0}}
+/* 远处的楼、近处的树：两层往后退，快慢不一样 */
+.tv-far,.tv-near{position:absolute;left:0;right:0;bottom:42%;height:26%;background-repeat:repeat-x;animation:tv-slide linear infinite}
+.tv-far{opacity:.45;background-image:linear-gradient(90deg,transparent 0 6%,#5b7fa8 6% 13%,transparent 13% 20%,#6e8fb5 20% 24%,transparent 24% 33%,#5b7fa8 33% 44%,transparent 44% 52%,#7b9bc0 52% 57%,transparent 57% 68%,#5b7fa8 68% 76%,transparent 76% 86%,#6e8fb5 86% 92%,transparent 92%);background-size:520px 100%;animation-duration:9s;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%)}
+.tv-near{height:12%;background-image:radial-gradient(circle at 50% 38%,#3f9148 0 30%,transparent 31%),linear-gradient(90deg,transparent 47%,#6d4c41 47% 53%,transparent 53%);background-size:150px 100%,150px 100%;animation-duration:3.2s}
+@keyframes tv-slide{from{background-position-x:0}to{background-position-x:520px}}
+.tv-near{animation-name:tv-slide-near}@keyframes tv-slide-near{from{background-position-x:0,0}to{background-position-x:150px,150px}}
+/* 路：一条灰带，中间的虚线往后跑 */
+.tv-road{position:absolute;left:0;right:0;bottom:22%;height:20%;background:#6f6c79;box-shadow:inset 0 6px 0 #8a8794,inset 0 -6px 0 #5b5866}
+.tv-road i{position:absolute;left:0;right:0;top:50%;height:6px;margin-top:-3px;background:repeating-linear-gradient(90deg,#ffd23f 0 46px,transparent 46px 92px);animation:tv-dash .5s linear infinite}
+@keyframes tv-dash{from{background-position-x:0}to{background-position-x:92px}}
+/* 主角：一个大大的图标，站在路上 */
+.tv-who{position:absolute;left:50%;bottom:27%;font-size:min(22vh,150px);line-height:1;transform:translateX(-50%);filter:drop-shadow(0 10px 8px rgba(0,0,0,.28));animation:tv-bob .5s ease-in-out infinite alternate}
+@keyframes tv-bob{from{transform:translateX(-50%) translateY(0)}to{transform:translateX(-50%) translateY(-5px)}}
+.tv-cap{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);width:min(520px,88vw);padding:12px 18px 14px;border-radius:20px;background:rgba(20,18,40,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;flex-direction:column;gap:5px;text-align:center}
+.tv-cap b{font-size:19px}.tv-cap span{font-size:13px;opacity:.92}
+.tv-bar{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden;margin-top:4px}
+.tv-bar em{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#ffd23f,#ff8a3d);animation:tv-fill linear both}
+@keyframes tv-fill{from{width:0}to{width:100%}}
+.tv-wind{position:absolute;left:0;right:0;bottom:34%;height:16%}
+.tv-wind i{position:absolute;right:-20%;height:3px;width:16%;border-radius:2px;background:rgba(255,255,255,.75);animation:tv-wind .55s linear infinite}
+.tv-wind i:nth-child(1){top:10%}.tv-wind i:nth-child(2){top:48%;animation-delay:-.2s;width:11%}.tv-wind i:nth-child(3){top:84%;animation-delay:-.37s;width:20%}
+@keyframes tv-wind{from{transform:translateX(0)}to{transform:translateX(-140vw)}}
+
+/* 步行：最慢。景色慢慢退，人一步一晃，路是人行道 */
+.tv-walk .tv-far{animation-duration:26s}.tv-walk .tv-near{animation-duration:9s}
+.tv-walk .tv-road{background:#cfc9bb;box-shadow:inset 0 5px 0 #e2ddd0,inset 0 -5px 0 #b9b3a4}
+.tv-walk .tv-road i{height:100%;top:0;margin:0;background:repeating-linear-gradient(90deg,transparent 0 58px,rgba(0,0,0,.09) 58px 60px);animation-duration:1.7s;animation-name:tv-pave}
+@keyframes tv-pave{from{background-position-x:0}to{background-position-x:60px}}
+.tv-walk .tv-who{animation:tv-step .46s ease-in-out infinite alternate}
+@keyframes tv-step{from{transform:translateX(-50%) translateY(0) rotate(-3deg)}to{transform:translateX(-50%) translateY(-9px) rotate(3deg)}}
+/* 公交：站站停。车身一颠一颠，路边一块站牌晃过去 */
+.tv-bus .tv-far{animation-duration:12s}.tv-bus .tv-near{animation-duration:4s}.tv-bus .tv-road i{animation-duration:.62s}
+.tv-bus .tv-who{animation:tv-bus .9s ease-in-out infinite}
+@keyframes tv-bus{0%,100%{transform:translateX(-50%) translateY(0)}30%{transform:translateX(-50%) translateY(-4px)}60%{transform:translateX(-50%) translateY(1px)}}
+.tv-stop{position:absolute;bottom:40%;font-size:min(10vh,64px);animation:tv-pass 1.5s linear infinite}
+@keyframes tv-pass{from{left:-12%}to{left:112%}}
+/* 地铁：隧道里。黑底，一道一道的灯往后飞；一节车厢，里面站着人——高峰的时候挤得满满的、一起晃 */
+.tv-metro{background:linear-gradient(180deg,#0c1024 0%,#151a38 60%,#0a0c1c 100%)}
+.tv-metro .tv-far{bottom:0;top:0;height:auto;opacity:.9;background-image:repeating-linear-gradient(90deg,transparent 0 180px,rgba(120,200,255,.5) 180px 260px,transparent 260px 440px);background-size:440px 100%;animation-duration:.42s;animation-name:tv-tunnel;-webkit-mask-image:linear-gradient(180deg,transparent 12%,#000 16%,#000 19%,transparent 23%,transparent 74%,#000 78%,#000 80%,transparent 84%);mask-image:linear-gradient(180deg,transparent 12%,#000 16%,#000 19%,transparent 23%,transparent 74%,#000 78%,#000 80%,transparent 84%)}
+@keyframes tv-tunnel{from{background-position-x:0}to{background-position-x:440px}}
+.tv-metro .tv-near,.tv-metro .tv-road{display:none}
+.tv-coach{position:absolute;left:50%;top:27%;transform:translateX(-50%);width:min(760px,92vw);height:40%;border-radius:26px;background:linear-gradient(180deg,#eef2f6,#cfd8e2);box-shadow:0 0 0 5px #12a05c,0 18px 40px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;overflow:hidden;animation:tv-rattle .16s linear infinite alternate}
+@keyframes tv-rattle{from{transform:translateX(-50%) translateY(0)}to{transform:translateX(-50%) translateY(1.5px)}}
+.tv-coach::before{content:"";position:absolute;left:4%;right:4%;top:12%;height:44%;border-radius:14px;background:linear-gradient(180deg,#1b2347,#0d1230);box-shadow:inset 0 0 0 3px #aab6c4}
+.tv-people{position:relative;display:flex;justify-content:center;align-items:flex-end;width:100%;font-size:min(13vh,84px);line-height:1;letter-spacing:-.34em;padding-right:.34em}
+.tv-people.few{letter-spacing:.5em;padding-right:0}
+.tv-people span{display:inline-block;animation:tv-sway .5s ease-in-out infinite alternate}
+@keyframes tv-sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.tv-coach b{position:relative;width:100%;text-align:center;padding:5px 0 6px;background:#12a05c;color:#fff;font-size:14px;letter-spacing:1px}
+.tv-metro.crowded .tv-coach b{background:#e8543f}
+/* 打车：黄昏的街。车跑得快，计价器一下一下往上跳 */
+.tv-taxi{background:linear-gradient(180deg,#3b3f8a 0%,#e58a6b 54%,#56536a 54%,#3f3c52 100%)}
+.tv-taxi .tv-far{animation-duration:5s;opacity:.6}.tv-taxi .tv-near{animation-duration:1.5s}.tv-taxi .tv-road i{animation-duration:.3s}
+.tv-meter{position:absolute;right:max(6vw,24px);top:16%;padding:10px 18px;border-radius:14px;background:#111;box-shadow:0 0 0 3px #3a3a3a,0 10px 24px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:flex-end}
+.tv-meter small{font-size:11px;color:#9aa0a6}.tv-meter b{font:800 34px/1.1 ui-monospace,Consolas,monospace;color:#ff5a36;text-shadow:0 0 10px rgba(255,90,54,.7);font-variant-numeric:tabular-nums}
+/* 电鸡：贴着路边窜，风往后刮 */
+.tv-ebike .tv-far{animation-duration:6s}.tv-ebike .tv-near{animation-duration:1.9s}.tv-ebike .tv-road i{animation-duration:.36s}
+.tv-ebike .tv-who{animation:tv-lean .7s ease-in-out infinite alternate}
+@keyframes tv-lean{from{transform:translateX(-56%) rotate(-4deg)}to{transform:translateX(-44%) rotate(4deg)}}
+/* 开自己的车：最气派。夜色、金边、车身上一道光扫过去，稳稳当当不颠 */
+.tv.tv-car{background:radial-gradient(90% 60% at 50% 34%,rgba(255,196,84,.34),transparent 62%),linear-gradient(180deg,#0b0b14 0%,#1c1830 54%,#23212b 54%,#121118 100%)}
+.tv.tv-car .tv-far{opacity:.55;filter:hue-rotate(28deg) brightness(1.3);animation-duration:3.6s}
+.tv.tv-car .tv-near{display:none}
+.tv.tv-car .tv-road{background:#1d1c24;box-shadow:inset 0 3px 0 #c9a04a,inset 0 -3px 0 #c9a04a}
+.tv.tv-car .tv-road i{background:repeating-linear-gradient(90deg,#f1d089 0 60px,transparent 60px 120px);animation-duration:.26s;animation-name:tv-dash2}
+@keyframes tv-dash2{from{background-position-x:0}to{background-position-x:120px}}
+.tv.tv-car .tv-who{font-size:min(26vh,180px);animation:none;filter:drop-shadow(0 14px 10px rgba(0,0,0,.55)) drop-shadow(0 0 26px rgba(255,205,110,.45))}
+.tv.tv-car .tv-wind i{background:linear-gradient(90deg,rgba(255,220,150,0),rgba(255,220,150,.9))}
+.tv-plate{position:absolute;left:50%;top:13%;transform:translateX(-50%);padding:7px 22px;border-radius:999px;border:1.5px solid #d9b25c;color:#f3d894;font-weight:800;letter-spacing:3px;font-size:16px;background:rgba(10,10,18,.5);white-space:nowrap}
+.tv.tv-car .tv-cap{background:rgba(10,10,18,.78);box-shadow:inset 0 0 0 1.5px rgba(217,178,92,.7)}
+@media (prefers-reduced-motion:reduce){.tv *,.tv{animation-duration:.01s!important;animation-iteration-count:1!important}.tv{animation:none}}
+
+.tvs-why{margin:6px 0 2px;padding:7px 12px;border-radius:12px;background:#fff6d6;color:#6b4e00;font-weight:800;font-size:13px}

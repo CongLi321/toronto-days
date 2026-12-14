@@ -1,0 +1,10 @@
+/* Walking across the city map (MapWalkHud.tsx). The map's own hint and its corner buttons step aside while walking */
+body.is-mapwalk .hint,body.is-mapwalk .camsw{display:none !important}
+.mw-pill{position:fixed;left:50%;top:62px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:94vw;padding:7px 8px 7px 16px;border-radius:999px;background:rgba(255,255,255,.96);color:#2b2540;box-shadow:0 6px 22px rgba(30,40,80,.24);z-index:8;user-select:none;-webkit-user-select:none}
+.mw-pill b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+.mw-pill button{font:inherit;border:0;cursor:pointer;padding:6px 12px;border-radius:999px;background:#ffd23f;color:#2b2540;font-weight:800;font-size:13px;white-space:nowrap}
+.mw-pill button[data-cancel]{background:#eef0f5}
+.mw-pill button:active{transform:translateY(1px)}
+@media (max-width:760px){.mw-pill{top:56px;padding:5px 6px 5px 12px;gap:5px}.mw-pill b{font-size:12.5px}.mw-pill button{padding:5px 9px;font-size:12px}}
+
+.mw-location{display:grid;place-items:center;width:27px;height:27px;background:#ffda53;color:#251f21;border:2px solid #fff;border-radius:50%;box-shadow:0 2px 5px #30231966;font:16px/1 sans-serif;pointer-events:none}

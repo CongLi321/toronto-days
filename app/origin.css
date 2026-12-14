@@ -1,0 +1,90 @@
+/* 出身签那一页（OriginDraw.tsx）和「重新开始」的确认（RestartRow.tsx）的样子（2026-11-27）。
+   抽签页长在建角色的面板（.create）里：比例的小药丸（.odds）、落脚点的选项（.opts）、主按钮（.go）、灰按钮（.ghost）都用面板里现成的，这里不重写。
+   每条选择器都带 .create 打头：globals.css 里有 .create p、.create .go 这样的规则，这张表跟着组件后到还是先到说不准，多一级才稳稳压得住。
+   不管抽到哪一支签，签筒、签面的颜色和动画都是同一套：没有哪一支更亮、更响。
+   这一页没在画面上看过。 */
+
+/* ── 抽签页 ── */
+.create .od{display:flex;flex-direction:column;gap:8px}
+.create .od h2{margin:0;font-size:17px;line-height:1.35;color:#2b2540}
+.create .od p{margin:0;font-size:13px;line-height:1.6;color:#6b6980}
+.create .od-stories{list-style:none;margin:0;padding:0;border:1px solid #d9e3df;border-radius:12px;overflow:hidden}
+.create .od-stories li{display:grid;grid-template-columns:32px 1fr auto;align-items:center;gap:8px;padding:7px 10px;background:#f6faf8}
+.create .od-stories li+li{border-top:1px solid #dce7e1}
+.create .od-stories strong,.create .od-stories small{display:block;line-height:1.3}
+.create .od-stories small{color:#505d59;font-size:12px}
+.create .od-stories li>b{color:#22644e;font-variant-numeric:tabular-nums}
+.create .od-stories .od-funds{margin-top:3px;font-weight:600;color:#245745}
+.create .od-icon{font-size:21px;text-align:center}
+.create .od .od-packed{color:#245745}
+.create .od p.od-fine{font-size:11.5px;color:#9a98ad}
+.create .od p.od-rules{background:#f6f7fa;border-radius:12px;padding:8px 10px;font-size:12px}
+.create .od .od-draw{align-self:stretch;margin-top:4px;min-height:44px}
+
+/* 签筒：一个筒、五根一样的签，左右晃。点一下可以跳过 */
+.create .od .od-shake{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;padding:22px 0 12px;background:none;color:#4a4860;font-size:13px;font-weight:700}
+.create .od .od-shake small{font-size:11.5px;font-weight:400;color:#9a98ad}
+.create .od-key{font-size:46px;animation:od-swing .65s ease-in-out infinite alternate}
+@keyframes od-swing{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+
+/* 签面：从上往下翻出来，每一支都一样 */
+.create .od-card{display:flex;flex-direction:column;gap:4px;background:#fff8dc;border:2px solid #2b2540;border-radius:16px;padding:12px 14px;transform-origin:50% 0;animation:od-flip .35s ease-out both}
+.create .od-card b{font-size:17px;line-height:1.4;color:#2b2540}
+.create .od-card p{color:#2b2540}
+.create .od-card p.od-note{font-size:12px;color:#6b6980}
+.create .od-card .od-who{font-size:11.5px;color:#9a98ad;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.create .od-card .od-odds{font-size:12.5px;font-weight:700;color:#4a4860}
+.create .od-card.od-down{background:#f6f7fa;border-color:#c9cbd6}
+.create .od-card.od-down b s{color:#9a98ad}
+.create .od-card.od-down b em{font-style:normal;font-size:12px;font-weight:700;color:#6b6980;background:#e3e5ec;border-radius:999px;padding:2px 8px;white-space:nowrap}
+@keyframes od-flip{from{transform:perspective(520px) rotateX(-75deg);opacity:0}to{transform:perspective(520px) rotateX(0);opacity:1}}
+
+/* 签面下面：住处、本机抽的那句、两个按钮、放下的确认 */
+.create .od p.od-home{background:#f6f7fa;border-radius:12px;padding:9px 11px;color:#2b2540}
+.create .od p.od-pick{font-weight:700;color:#2b2540}
+.create .od p.od-local{font-size:12px;color:#8a5a00;background:#fff4d6;border-radius:10px;padding:7px 10px}
+.create .od-acts{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin-top:4px}
+.create .od-acts .go{min-height:44px}
+.create .od-acts .od-lay{background:none;color:#6b6980;font-size:12.5px;text-decoration:underline;min-height:36px;padding:6px}
+.create .od-ask{display:flex;flex-direction:column;gap:8px;background:#f6f7fa;border-radius:12px;padding:10px 12px;margin-top:4px}
+.create .od .od-ask p{color:#2b2540}
+.create .od-ask div{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.create .od-ask button{min-height:38px}
+.create .od-ask .od-yes{background:#2b2540;color:#ffd23f;border-radius:12px;padding:9px 16px;font-weight:700}
+
+/* 手机横着拿：面板矮，省一点上下的空 */
+@media (orientation:landscape) and (max-height:540px){
+  .create .od{gap:6px}
+  .create .od .od-shake{padding:8px 0 4px}
+  .create .od-card{padding:9px 12px}
+}
+
+/* ── 这一步的主按钮不用滚就看得见（2026-11-27 晚，look-3 map-cards 量的） ──
+   签面加三个落脚点比面板高：1280×720 上「就这支，开始多漂」一半落在底下「上一步」那一条的渐变里，844×390 上要往下滚才看得到。
+   所以这一步主按钮那一排（抽之前的〔抽签〕、签面下的两个按钮、放下的确认）吸在面板底部，「上一步」不吸、排在最后（滚到底才见，这一步用得少）。
+   Create.tsx 第 4 步给面板加了 at-lot。放下的确认也要吸：它是点了「放下」才冒出来的，不吸就出在看不见的地方。
+   吸住的那一排四周一圈白边（box-shadow），底下正好盖到面板的下沿，滚过去的字不会从缝里露出来：bottom = 白边 − 面板内边距。
+   面板内边距三种屏幕不一样（globals.css：平常 22、窄屏 16、矮横屏 14），白边要等于本来上下的空（8 + 4，矮横屏 6 + 4），所以分三条。 */
+.create.at-lot .nav2{position:static;background:none}
+.create .od .od-draw,.create .od-acts,.create .od-ask{position:sticky;bottom:-10px;z-index:2;box-shadow:0 0 0 12px #fff}
+.create .od-acts{background:#fff}
+@media (max-width:720px){.create .od .od-draw,.create .od-acts,.create .od-ask{bottom:-4px}}
+/* 矮横屏：两个按钮并排，吸住的那一排矮一半，签面和落脚点多露出来一截。只剩一个按钮（放下以后）就占满一排 */
+@media (orientation:landscape) and (max-height:540px){
+  .create .od .od-draw,.create .od-acts,.create .od-ask{bottom:-4px;box-shadow:0 0 0 10px #fff}
+  .create .od-acts{flex-direction:row;align-items:center;gap:8px}
+  .create .od-acts .go{flex:none}
+  .create .od-acts .go:only-child{flex:1}
+  .create .od-acts .od-lay{flex:1 1 0;min-width:0;min-height:44px;line-height:1.35}
+}
+/* 系统设了「减少动态效果」：不晃、不翻，直接出 */
+@media (prefers-reduced-motion:reduce){.create .od-key,.create .od-card{animation:none}}
+
+/* ── 「重新开始」的确认（面板和手机的设置里各一处，外面那一行还是现成的 .row） ──
+   确认的话有一百来个字，所以这一行改成竖着排：话在上，两个按钮在下。「清空并重开」是红的，和别的按钮分得开。
+   选择器写成 div.row.rs，是为了压过手机里的 .ph .row、.ph .row button。 */
+div.row.rs{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px}
+div.row.rs p{margin:0;font-size:13px;line-height:1.6;color:#2b2540;user-select:text;-webkit-user-select:text}
+div.row.rs .rs-btns{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+div.row.rs .rs-btns .rs-yes{background:#d32f2f;color:#fff}
+div.row.rs .rs-btns .rs-no{background:#eceef3;color:#2b2540}

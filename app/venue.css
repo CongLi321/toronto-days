@@ -1,0 +1,52 @@
+/* 进了一个场所：它那张卡（能做的事）靠在屏幕右边，左边是屋里的样子（Interior.tsx）。遮罩不再盖住画面，屋里的人照样点得到 */
+body.is-venue .scrim:not(.intro){background:transparent;pointer-events:none;align-items:flex-start;justify-content:flex-end;padding:64px 12px 0 0}
+body.is-venue .scrim:not(.intro) .card{pointer-events:auto;width:min(400px,40vw);max-height:calc(100vh - 64px - 84px);box-shadow:0 10px 34px rgba(20,16,40,.3)}
+body.is-venue .inside-bar{left:12px;transform:none;max-width:calc(100vw - min(400px,40vw) - 40px)}
+@media (max-height:480px){body.is-venue .scrim:not(.intro){padding-top:52px}body.is-venue .scrim:not(.intro) .card{max-height:calc(100vh - 52px - 66px)}}
+/* 屋里有谁的那一条：只占一行，人多了横着滑，不往下挤（不然会盖住屋子的后墙） */
+.inside-bar .inside-who{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.inside-bar .inside-who::-webkit-scrollbar{display:none}
+.inside-bar .inside-who button,.inside-bar .inside-who span{flex:none;white-space:nowrap}
+.inside-bar .inside-what{flex:none;max-width:38%}
+/* 宽屏上：这一条按内容定宽，再按自己宽度的 38% 截副标题，截完右边还空着一截，「地址 · 这家屋里多了什么」几乎间间都只剩半句加省略号。宽屏按屏幕宽截，没有卡的屋子那一条也放宽到 900，免得街坊被挤出去（它 left 50% 再往回挪一半，按内容定宽时最多只有半个屏幕宽，所以要写明按内容宽）；窄屏照旧把地方让给「这栋楼里还有」和街坊 */
+@media (min-width:1200px){.inside-bar .inside-what{max-width:min(38vw,420px)}body .inside-bar{width:max-content;max-width:min(92vw,900px)}}
+.inside-bar .inside-who .inside-more{background:#2b2540;color:#ffd23f}
+/* 在屋里的时候，上面那一条（出门 / 屋里的人）占着左上角：新手任务的小条让开——没做完的先收起来，能领奖的和跑腿的挪到它下面 */
+body.is-inside .guide:not(.ready):not(.errand){display:none}
+body.is-inside .guide.ready,body.is-inside .guide.errand{top:150px!important}
+/* 屏幕上方那句话（.toast）原来和上面那一条都在 92 像素高、又比它低一层，进了屋就被整个盖住（办登机牌、过安检、钓鱼、做完一件事的话都看不见）：在屋里挪到这一条下面，卡开着时和这一条一样靠左、一样宽 */
+body.is-inside .toast{top:150px;white-space:normal;text-align:center;max-width:min(92vw,780px)}
+body.is-venue .toast{left:12px;transform:none;max-width:calc(100vw - min(400px,40vw) - 40px)}
+/* 窄屏卡开着的时候这一条只剩四百来像素：「这栋楼里还有：」几个字让给后面的按钮（按钮自己带图标和 ›，看得出是去别的屋） */
+@media (max-width:900px){body.is-venue .inside-bar .inside-more-l{display:none}}
+/* 屋里左上角挂着一条（钱够了的绿条、能领奖的新手任务、跑腿、进账的那一下）时，它和上面那句话（.toast）都在 top 150，那句话压在条上 3.4 秒。
+   这时候那句话挪到这一条的右边：左边让出条的最宽（270，矮横屏 230，globals.css 的 .guide）和两边的空，再加上条自己让出的左边安全区（phone-fit.css 的 body .guide）。:has 看 <main> 里这会儿有没有这样一条（条和那句话都是 <main> 的直接孩子）。
+   卡靠右的时候（场所的卡 is-venue；在自己公司上班的卡 is-onpost，onpost.css 照抄 is-venue 的那一套）那句话的宽度到卡的左边为止。
+   窄于 760 的屏幕两样并排放不下，照旧叠着（那句话在上面，3.4 秒就走）；认不得 :has 的老浏览器也是照旧叠着 */
+@media (min-width:760px){
+  body.is-inside main:has(> .guide.ready, > .guide.errand, > .guide.flash) > .toast{left:calc(296px + env(safe-area-inset-left,0px));transform:none;max-width:calc(100vw - 308px - env(safe-area-inset-left,0px))}
+  body.is-venue main:has(> .guide.ready, > .guide.errand, > .guide.flash) > .toast,body.is-onpost main:has(> .guide.ready, > .guide.errand, > .guide.flash) > .toast{max-width:calc(100vw - min(400px,40vw) - 320px - env(safe-area-inset-left,0px))}
+}
+@media (min-width:760px) and (orientation:landscape) and (max-height:540px){
+  body.is-inside main:has(> .guide.ready, > .guide.errand, > .guide.flash) > .toast{left:calc(256px + env(safe-area-inset-left,0px));max-width:calc(100vw - 268px - env(safe-area-inset-left,0px))}
+  body.is-venue main:has(> .guide.ready, > .guide.errand, > .guide.flash) > .toast,body.is-onpost main:has(> .guide.ready, > .guide.errand, > .guide.flash) > .toast{max-width:calc(100vw - min(400px,40vw) - 280px - env(safe-area-inset-left,0px))}
+}
+/* 「一键解决」「梦想达成了」那颗胶囊（.smart）在屋里：原来在正中 124，压着后墙顶上的名字牌（没有卡的屋，牌子就在正中）；矮横屏在右边 92，被顶上那一条（同一个高度、层级更高）盖住。
+   挪到屋子那一块的右上角：后墙顶上、名字牌旁边空着的那一截（Interior.tsx 摆镜头时上面留 150，矮屏 124）。没有卡贴着屏幕右边，有卡（场所的卡、上班的卡）贴着卡的左边。
+   屋里不跳：跳的那段动画（smartpop）自己带着 translateX(-50%)，会把它拽回正中 */
+body.is-inside .smart{top:150px;left:auto;right:12px;transform:none;animation:none}
+body.is-venue .smart,body.is-onpost .smart{right:calc(min(400px,40vw) + 24px)}
+/* 矮屏不另挪：屋子那一块从 124 起，可顶上那一条（92 起、两行字，844×390 没有卡的屋里量过到 142）压着 124–142 这一截，放 134 胶囊左上角就被它盖住；和电脑上一样 150，在那一条下沿再空 8 */
+/* 自己家、串门（矮横屏）：操作面板竖着靠右（right 10、宽 216，globals.css 矮横屏那一段；phone-fit.css 还让它让出右边的安全区），胶囊原来 right 150，一半压在面板底下。让到面板左边 */
+@media (orientation:landscape) and (max-height:540px){main:has(> .palette) > .smart{right:calc(236px + env(safe-area-inset-right,0px))}}
+
+/* The ⋯ menu on the indoor bar: talk, share, map, go home, photo, hide the buttons */
+.inside-bar{border-radius:26px;padding:10px 14px}
+.inside-bar .inside-out{border-radius:999px;background:#1f2433;color:#fff}
+.inside-bar .inside-dots{flex:none;width:40px;height:40px;border:1.5px solid #e3e5ec;border-radius:50%;background:#fff;font-size:20px;font-weight:800;color:#1f2433;line-height:1}
+.inside-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:260px;background:#fff;border-radius:24px;padding:8px;box-shadow:0 14px 40px rgba(20,24,40,.25);display:flex;flex-direction:column}
+.inside-menu button{border:0;background:transparent;text-align:left;padding:13px 16px;border-radius:16px;font-size:16px;font-weight:600;color:#1f2433}
+.inside-menu button:hover{background:#f3f4f8}
+.inside-menu hr{border:0;border-top:1px solid #eceef3;margin:4px 10px}
+body.is-inside.inside-talk .talk{display:flex !important}
+body.inside-clean .bnav,body.inside-clean .top,body.inside-clean .guide,body.inside-clean .scrim,body.inside-clean .inside-who,body.inside-clean .inside-what span{display:none !important}

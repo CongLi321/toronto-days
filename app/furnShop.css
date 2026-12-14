@@ -1,0 +1,36 @@
+/* Furniture catalog sheet (FurnShop.tsx). Lives inside the white .card sheet; the tab row sticks to the top while the list scrolls. */
+.fs-tabs{position:sticky;top:-8px;z-index:2;display:flex;gap:6px;overflow-x:auto;padding:8px 0 8px;margin:-8px 0 0;background:#fff;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fs-tabs::-webkit-scrollbar{display:none}
+.fs-tabs button{flex:0 0 auto;border:0;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:#f1f1f5;color:#4a4560;cursor:pointer;white-space:nowrap}
+.fs-tabs button.on{background:#2b2540;color:#ffd23f}
+.fs-h{margin:14px 0 6px;font-size:14px;color:#2b2540}
+.fs-blurb{color:#7a7890;font-size:12px;margin:-2px 0 6px}
+.fs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.fs-card{display:flex;flex-direction:column;gap:3px;border:1px solid #eef0f5;border-radius:14px;padding:8px;background:#fbfbfd}
+.fs-thumb{width:100%;aspect-ratio:11/8;height:auto;border-radius:10px;background:linear-gradient(#f4f1ea,#e9e5dc)}
+.fs-ico{width:100%;aspect-ratio:11/8;border-radius:10px;background:linear-gradient(#f4f1ea,#e9e5dc);display:flex;align-items:center;justify-content:center;font-size:40px}
+.fs-name{font-size:13.5px;line-height:1.2}
+.fs-sub{font-size:11px;color:#8a879c}
+.fs-chips{display:flex;flex-wrap:wrap;gap:3px;min-height:18px}
+.fs-chips span{font-size:10.5px;background:#eef6ee;color:#2f6a3a;border-radius:8px;padding:1px 6px;white-space:nowrap}
+.fs-own{font-size:11px;color:#b07a10;font-weight:700}
+.fs-buy{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:6px;background:#2b2540;color:#ffd23f;border:0;border-radius:12px;padding:7px 10px;font-weight:700;font-size:12.5px;cursor:pointer}
+.fs-buy span{color:#fff}
+.fs-buy:disabled{background:#e3e4ea;color:#a3a2b3;cursor:default}
+.fs-buy:disabled span{color:#a3a2b3}
+.fs-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:6px}
+.fs-sw{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:1px solid #eef0f5;border-radius:12px;padding:6px;background:#fbfbfd;cursor:pointer;text-align:left}
+.fs-sw i{display:block;width:100%;height:34px;border-radius:8px;border:1px solid rgba(0,0,0,.06)}
+.fs-sw b{font-size:12px}
+.fs-sw small{font-size:11px;color:#7a7890}
+.fs-sw.on{border-color:#2b2540;box-shadow:0 0 0 1px #2b2540}
+.fs-sw:disabled{cursor:default}
+
+.fs-dialog{width:min(600px,calc(100vw - 24px));max-height:86dvh;padding:0;border:0;border-radius:20px;background:#fff;color:#29243a;box-shadow:0 20px 70px #21142f55;touch-action:pan-y;margin:auto}
+.fs-dialog::backdrop{background:#17102088}
+.fs-window{display:flex;flex-direction:column;max-height:86dvh}
+.fs-window header{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid #ece8f0}
+.fs-window h2{margin:0;font-size:19px}.fs-window header button{border:0;border-radius:50%;width:38px;height:38px;color:#373044;background:#f2eff6;font:24px/1 sans-serif;cursor:pointer}
+.fs-scroll{min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 16px 18px;touch-action:pan-y}
+
+.fs-vehicle{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;border-radius:12px;background:#f0ecfa}.fs-vehicle small{display:block}.fs-vehicle .fs-buy{width:auto;padding:8px 12px}

@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { meetups } from '../server/meetups.mjs';
+import { whereKey } from './buildings';
+import { insideOfPlace } from './placeInside';
+import { shiftDurationMs } from './pay';
+
+test('two players claim an invitation, contribute at the real doors, keep the album and invite again',()=>{
+  const users=Object.fromEntries(['a','b','c'].map(id=>[id,{id,name:id,look:0}]));
+  const db={users};let now=Date.UTC(2026,10,1,14), last:any;
+  const ws=(at='')=>({at,visiting:'',scene:'map',send:(s:string)=>{last=JSON.parse(s);}});
+  const sessions={a:[ws()],b:[ws()],c:[ws()]};
+  const prefs={save:()=>{}, tell:(_:string,m:unknown)=>{last=m;},sessions:(id:keyof typeof sessions)=>sessions[id],now:()=>now,storePhoto:()=> 'example',dropPhoto:()=>{}};
+  let system=meetups(db,prefs);
+  const msg=(id:keyof typeof sessions,t:string,p:object={})=>system.handle(sessions[id][0],users[id],{t:'meet.'+t,...p});
+  msg('a','create',{kind:'arena'});const code=last.code;
+  assert.equal(system.summary(code)?.kind,'arena');
+  msg('b','accept',{code,later:true});msg('c','accept',{code});assert.equal(last.t,'meet.error');
+  msg('a','turn',{code,pose:'Cheer'});assert.equal(last.t,'meet.error');
+  for(const id of ['a','b'] as const)sessions[id][0].at=whereKey(insideOfPlace('raptors','sp_raptors')!);
+  msg('a','turn',{code,pose:'Cheer'});msg('a','turn',{code,pose:'Smile'});msg('b','turn',{code,pose:'Wave'});
+  assert.equal(system.list('a')[0].turns.a,'Cheer');assert.ok(system.list('b')[0].done);assert.equal(system.summary(code),null);
+  msg('b','pin',{code,pin:true});assert.equal(system.wall('b')?.photo,'example');
+  msg('b','create',{again:code,kind:'lake'});const lake=last.code;
+  assert.equal(system.offers('a')[0].code,lake);
+  msg('c','accept',{code:lake});assert.equal(last.t,'meet.error');msg('a','accept',{code:lake});
+  const shore=whereKey(insideOfPlace('pinelake','sp_pinelake')!);
+  sessions.a[0].at=shore;msg('a','turn',{code:lake,fish:'Palm Fish',cm:200});assert.equal(last.t,'meet.error');
+  msg('a','turn',{code:lake,fish:'Palm Fish',cm:19});sessions.a[0].at='';sessions.b[0].at=shore;
+  msg('b','turn',{code:lake,fish:'Small Fry',cm:9});
+  system=meetups(JSON.parse(JSON.stringify(db)),prefs);assert.equal(system.list('a').filter(r=>r.done).length,2);
+  assert.deepEqual(system.stats(),{accepted:2,completed:2,repeat:1,eligible:0,returned:0});
+  now+=7*86400000;assert.equal(system.stats().eligible,2);
+  msg('b','create',{kind:'home'});const home=last.code;msg('a','accept',{code:home});
+  assert.ok(system.homePass('a','b',home));assert.equal(system.homePass('c','b',home),false);
+  sessions.b[0].scene='room';sessions.a[0].scene='room';msg('a','turn',{code:home,pose:'Wave'});assert.equal(last.t,'meet.error');
+  sessions.a[0].visiting='b';msg('a','turn',{code:home,pose:'Wave'});msg('b','turn',{code:home,pose:'Cheer'});assert.ok(system.list('a').find(r=>r.code===home)?.done);
+  msg('c','create',{kind:'home'});const unused=last.code;now+=8*86400000;assert.equal(system.summary(unused),null);
+  msg('a','create',{kind:'square'});const sq=last.code;msg('b','accept',{code:sq});
+  sessions.a[0].visiting='';sessions.a[0].at=whereKey(insideOfPlace('baoan','sp_baoan')!);
+  sessions.b[0].at='';msg('a','turn',{code:sq,pose:'Wave'});assert.equal(last.t,'meet.error');
+  sessions.b[0].at=sessions.a[0].at;msg('a','turn',{code:sq,pose:'Wave'});msg('b','turn',{code:sq,pose:'Smile'});
+  assert.ok(system.list('b').find(r=>r.code===sq)?.done);
+  assert.equal(shiftDurationMs(8),20*60000);
+});
+

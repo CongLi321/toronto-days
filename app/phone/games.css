@@ -1,0 +1,77 @@
+/* Phone → Games: white rounded cards, big friendly buttons, green primary (#16864f), same family as create2.css / travel.css */
+.mg{padding:12px 12px 30px;display:flex;flex-direction:column;gap:10px}
+.mg-card{display:block;width:100%;text-align:left;background:#fff;border-radius:18px;padding:12px;box-shadow:0 1px 0 #e6e8ee,0 6px 16px rgba(30,34,60,.06);color:#2b2540}
+.mg-row{display:flex;align-items:center;gap:10px}
+.mg-ic{flex:none;width:46px;height:46px;border-radius:14px;background:#eef7f1;display:flex;align-items:center;justify-content:center;font-size:24px}
+.mg-t{flex:1;min-width:0;display:flex;flex-direction:column}
+.mg-t b{font-size:16px}
+.mg-t small{font-size:12px;color:#7a7890;line-height:1.35}
+.mg-pair{display:flex;gap:8px;margin-top:10px}
+.mg-pair .mg-btn{flex:1}
+.ph .mg-btn{min-height:44px;padding:10px 12px;border-radius:999px;background:#fff;color:#16864f;font-weight:800;font-size:14px;box-shadow:inset 0 0 0 2px #16864f;transition:transform .08s}
+.ph .mg-btn.go{background:#16864f;color:#fff;box-shadow:0 3px 0 #0f6239}
+.ph .mg-btn:active{transform:translateY(2px)}
+.ph .mg-btn:disabled{background:#e3e4ea;color:#a3a2b3;box-shadow:none;cursor:default}
+.ph .mg-btn:focus-visible,.mg-ttt button:focus-visible,.mg-c4 button:focus-visible,.mg-mem button:focus-visible,.ph .mg-resume:focus-visible{outline:3px solid #1d6fd6;outline-offset:2px}
+.ph .mg-resume{display:flex;align-items:center;gap:10px}
+.mg-go{flex:none;font-size:22px;color:#a3a2b3}
+.mg-join{display:flex;gap:8px;margin-top:10px}
+.mg-join input{flex:1;min-height:44px;text-align:center;letter-spacing:.18em;font-weight:800;font-size:16px;text-transform:uppercase}
+.mg-join input::placeholder{letter-spacing:.06em;font-weight:600;color:#a3a2b3}
+.mg-foot{margin:2px 6px 0;font-size:12px;line-height:1.5;color:#7a7890;text-align:center}
+
+/* Who is who */
+.mg-sides{display:flex;gap:8px}
+.mg-side{flex:1;min-width:0;background:#fff;border-radius:14px;padding:8px 10px;display:flex;flex-direction:column;box-shadow:inset 0 0 0 2px transparent}
+.mg-side b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-side small{font-size:13px;color:#6b6980}
+.mg-side.on{box-shadow:inset 0 0 0 2px #16864f;background:#f1faf5}
+.mg-side.won{box-shadow:inset 0 0 0 2px #e0a100;background:#fff8e1}
+.mg-status{margin:0;text-align:center;font-size:14px;font-weight:700;color:#4b4960;min-height:40px;display:flex;align-items:center;justify-content:center;line-height:1.35}
+.mg-status.end{color:#16864f;font-size:16px}
+.mg-acts{display:flex;gap:8px}
+.mg-acts .mg-btn{flex:1}
+
+/* Tic-Tac-Toe */
+.mg-ttt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:min(100%,280px);margin:0 auto;aspect-ratio:1}
+.ph .mg-ttt button{background:#fff;border-radius:16px;font-size:44px;font-weight:800;line-height:1;box-shadow:0 2px 0 #dfe2ea;color:#2b2540;padding:0}
+.ph .mg-ttt button.x{color:#d6402b}
+.ph .mg-ttt button.o{color:#1d6fd6}
+.ph .mg-ttt button.win{background:#fff3c4;box-shadow:0 2px 0 #e0a100}
+.ph .mg-ttt button:disabled{cursor:default}
+
+/* Connect Four */
+.mg-c4{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:8px;border-radius:16px;background:#1f5fbf;box-shadow:0 4px 0 #17468d}
+.ph .mg-c4 button{aspect-ratio:1;padding:0;background:none;border-radius:50%;display:flex}
+.mg-c4 button i{flex:1;border-radius:50%;background:#e9eef8;box-shadow:inset 0 2px 3px rgba(0,0,0,.25)}
+.mg-c4 button.r i{background:#e8432e}
+.mg-c4 button.y i{background:#ffc928}
+.mg-c4 button.last i{box-shadow:inset 0 0 0 3px rgba(255,255,255,.75)}
+.mg-c4 button.win i{box-shadow:inset 0 0 0 4px #fff}
+.ph .mg-c4 button:disabled{cursor:default}
+
+/* Toronto Pairs */
+.mg-mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ph .mg-mem button{aspect-ratio:3/4;border-radius:14px;background:#16864f;color:rgba(255,255,255,.55);font-size:13px;font-weight:800;box-shadow:0 3px 0 #0f6239;padding:0}
+.ph .mg-mem button.up{background:#fff;color:#2b2540;font-size:32px;box-shadow:0 2px 0 #dfe2ea}
+.ph .mg-mem button.mine{background:#e8f6ee;box-shadow:inset 0 0 0 2px #16864f}
+.ph .mg-mem button.theirs{background:#eef1f6;box-shadow:inset 0 0 0 2px #b9bfcc;opacity:.8}
+.ph .mg-mem button.miss{box-shadow:inset 0 0 0 2px #e8432e}
+.ph .mg-mem button:disabled{cursor:default}
+
+/* Invite card */
+.mg-invite{display:flex;flex-direction:column;align-items:stretch;gap:8px;text-align:center}
+.mg-big{font-size:40px;line-height:1}
+.mg-invite b,.mg-note b{font-size:17px}
+.mg-invite p,.mg-note p{margin:0;font-size:13px;line-height:1.5;color:#6b6980}
+.mg-code{font-size:30px;font-weight:800;letter-spacing:.22em;padding:10px 0 10px .22em;border-radius:14px;background:#f1faf5;color:#16864f;user-select:all;-webkit-user-select:all}
+.mg-link{font-size:11px;color:#6b6980;word-break:break-all;background:#f4f5f8;border-radius:10px;padding:8px;user-select:all;-webkit-user-select:all}
+.mg-note{display:flex;flex-direction:column;gap:10px;text-align:center}
+@media (prefers-reduced-motion:reduce){.ph .mg-btn{transition:none}}
+
+.mg-share{display:grid;gap:8px}
+.mg-share-options{display:grid;gap:8px;padding:10px;border-radius:16px;background:#f4f1fa;text-align:left}
+.mg-share-options>img{width:min(130px,45%);border-radius:10px}
+.mg-share-options label{font-size:13px;font-weight:700}
+.mg-share-options input{display:block;width:100%;padding:9px;border-radius:9px;border:1px solid #d6cde5;color:#3c314b;background:white}
+.mg-share-options small{font-size:13px}

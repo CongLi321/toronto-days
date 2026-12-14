@@ -1,0 +1,5 @@
+body.venue-min .scrim.place-scrim{display:none!important}
+/* Walking indoors: the street joystick, moved to the bottom right (the 🖐 list of things to do sits bottom left) */
+body.is-inside .inside-walk .stick{display:block!important;left:auto;right:18px;bottom:calc(150px + env(safe-area-inset-bottom,0px));width:108px;height:108px}
+body.inside-clean .inside-walk .stick{display:none!important}
+@media (max-height:480px){body.is-inside .inside-walk .stick{bottom:calc(84px + env(safe-area-inset-bottom,0px));width:92px;height:92px}}

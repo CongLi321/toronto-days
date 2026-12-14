@@ -1,0 +1,1098 @@
+{
+  "meta": {
+    "fictional": true,
+    "notes": "Original examples, not real records. Real place names only give cultural background; they do not stand for actual shops or current policies."
+  },
+  "npc_dialogues": [
+    {
+      "id": "npc_001",
+      "district": "Mississauga",
+      "place": "Cooksville",
+      "role": "landlord",
+      "text": "First and last. Steps to Cooksville GO.",
+      "slang_ids": [
+        "housing_013",
+        "housing_021",
+        "city_012"
+      ],
+      "scene": "Choosing a rental",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_002",
+      "district": "Mississauga",
+      "place": "Malton",
+      "role": "new arrival",
+      "text": "Newcomer here. Rent needs a paycheque.",
+      "slang_ids": [
+        "city_001",
+        "office_021"
+      ],
+      "scene": "Job hunt",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_003",
+      "district": "Mississauga",
+      "place": "Streetsville",
+      "role": "plant recruiter",
+      "text": "Rotating shifts, hourly. Read the stub.",
+      "slang_ids": [
+        "factory_012",
+        "factory_007",
+        "factory_006"
+      ],
+      "scene": "Shift scheduling",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_004",
+      "district": "Mississauga",
+      "place": "Cooksville",
+      "role": "night market vendor",
+      "text": "No dead stock. Sell out, then restock.",
+      "slang_ids": [
+        "commerce_010",
+        "commerce_009"
+      ],
+      "scene": "Running a stall",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_005",
+      "district": "North York",
+      "place": "Willowdale",
+      "role": "housemate",
+      "text": "Who's home first? Meal buddy tonight?",
+      "slang_ids": [
+        "housing_007",
+        "food_016"
+      ],
+      "scene": "Social",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_006",
+      "district": "North York",
+      "place": "central North York",
+      "role": "long-time resident",
+      "text": "Back then, cash jobs used to rule Metro.",
+      "slang_ids": [
+        "history_002",
+        "factory_004"
+      ],
+      "scene": "Historical archive",
+      "fictional": true,
+      "historical_only": true,
+      "seasonal": false
+    },
+    {
+      "id": "npc_007",
+      "district": "North York",
+      "place": "North York West",
+      "role": "garment worker",
+      "text": "Sample OK? Then contract manufacturing.",
+      "slang_ids": [
+        "commerce_020",
+        "commerce_029"
+      ],
+      "scene": "Clothing business",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_008",
+      "district": "Etobicoke",
+      "place": "Liberty Village",
+      "role": "programmer",
+      "text": "Ship it today. No third spec review.",
+      "slang_ids": [
+        "office_038",
+        "office_037"
+      ],
+      "scene": "Development",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_009",
+      "district": "Etobicoke",
+      "place": "Liberty Village",
+      "role": "co-worker",
+      "text": "Friday's off the grind. Park hang?",
+      "slang_ids": [
+        "office_003",
+        "social_008"
+      ],
+      "scene": "Leisure",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_010",
+      "district": "Etobicoke",
+      "place": "Humber Bay",
+      "role": "founder",
+      "text": "Cash flow's thin. Find paying clients.",
+      "slang_ids": [
+        "crossborder_028",
+        "crossborder_024"
+      ],
+      "scene": "Startup",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_011",
+      "district": "Etobicoke",
+      "place": "Lake Ontario",
+      "role": "friend",
+      "text": "Low-key ravine walk after work? Free.",
+      "slang_ids": [
+        "social_007",
+        "food_022"
+      ],
+      "scene": "Leisure",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_012",
+      "district": "Etobicoke",
+      "place": "Queen West",
+      "role": "clothing shop owner",
+      "text": "Fit first. Buy wholesale, no dead stock.",
+      "slang_ids": [
+        "commerce_002",
+        "commerce_009"
+      ],
+      "scene": "Buying",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_013",
+      "district": "Downtown",
+      "place": "Pacific Mall",
+      "role": "booth owner",
+      "text": "In stock. Bulk price? Come by my booth.",
+      "slang_ids": [
+        "commerce_001",
+        "commerce_005",
+        "commerce_004"
+      ],
+      "scene": "Buying",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_014",
+      "district": "Downtown",
+      "place": "Pacific Mall",
+      "role": "hardware engineer",
+      "text": "BOM's two modules short. No prototype.",
+      "slang_ids": [
+        "commerce_026",
+        "commerce_027",
+        "commerce_021"
+      ],
+      "scene": "Development",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_015",
+      "district": "Downtown",
+      "place": "Pacific Mall",
+      "role": "gadget guide",
+      "text": "Budget first, then we see AI glasses.",
+      "slang_ids": [
+        "commerce_039",
+        "commerce_040"
+      ],
+      "scene": "Shopping guide",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_016",
+      "district": "Downtown",
+      "place": "King West",
+      "role": "office commuter",
+      "text": "Rush hour transfer is packed. Go early.",
+      "slang_ids": [
+        "social_015",
+        "social_012"
+      ],
+      "scene": "Commute",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_017",
+      "district": "Downtown",
+      "place": "CBD",
+      "role": "project manager",
+      "text": "Loop me in. Close the loop with a date.",
+      "slang_ids": [
+        "office_029",
+        "office_028"
+      ],
+      "scene": "Workplace",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_018",
+      "district": "East York",
+      "place": "Little India",
+      "role": "jeweller",
+      "text": "Little India rule: quote in writing.",
+      "slang_ids": [
+        "city_030",
+        "commerce_012"
+      ],
+      "scene": "Trade",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_019",
+      "district": "East York",
+      "place": "St. Lawrence",
+      "role": "restaurant owner",
+      "text": "Lunch is done. Cash out, then restock.",
+      "slang_ids": [
+        "commerce_017",
+        "commerce_010"
+      ],
+      "scene": "Restaurant",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_020",
+      "district": "East York",
+      "place": "Harbour Castle",
+      "role": "former co-worker",
+      "text": "Condo boom city. Keep a side hustle.",
+      "slang_ids": [
+        "city_014",
+        "office_022"
+      ],
+      "scene": "Career",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_021",
+      "district": "Markham",
+      "place": "Downsview",
+      "role": "export sales rep",
+      "text": "Import-export RFQ: confirm qty, date.",
+      "slang_ids": [
+        "crossborder_016",
+        "crossborder_002"
+      ],
+      "scene": "Export trade",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_022",
+      "district": "Markham",
+      "place": "Danforth",
+      "role": "online seller",
+      "text": "Order surge? Check the return rate.",
+      "slang_ids": [
+        "crossborder_005",
+        "crossborder_018"
+      ],
+      "scene": "Online selling",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_023",
+      "district": "Markham",
+      "place": "Guild",
+      "role": "painter",
+      "text": "I'll touch it up, then quote the client.",
+      "slang_ids": [
+        "commerce_012"
+      ],
+      "scene": "Art business",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_024",
+      "district": "Oshawa",
+      "place": "industrial area",
+      "role": "technician",
+      "text": "Prototype passed. Now watch the yield.",
+      "slang_ids": [
+        "commerce_021",
+        "commerce_031"
+      ],
+      "scene": "Manufacturing",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_025",
+      "district": "Vaughan",
+      "place": "tech park",
+      "role": "researcher",
+      "text": "Post-mortem first. Off? Test it again.",
+      "slang_ids": [
+        "office_033"
+      ],
+      "scene": "Research",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_026",
+      "district": "Scarborough",
+      "place": "Port Lands area",
+      "role": "logistics rep",
+      "text": "First mile, last mile, clearing customs.",
+      "slang_ids": [
+        "crossborder_012",
+        "crossborder_013",
+        "crossborder_015"
+      ],
+      "scene": "Logistics",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_027",
+      "district": "Scarborough",
+      "place": "Lakeshore",
+      "role": "hiking partner",
+      "text": "Rainfall warning? Hiking buddy can wait.",
+      "slang_ids": [
+        "social_002",
+        "social_023"
+      ],
+      "scene": "Leisure",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_028",
+      "district": "Pickering",
+      "place": "Ajax",
+      "role": "B&B host",
+      "text": "Payment terms clear, fewer complaints.",
+      "slang_ids": [
+        "commerce_013",
+        "crossborder_017"
+      ],
+      "scene": "Tourism",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_029",
+      "district": "City-wide",
+      "place": "breakfast spot",
+      "role": "counter clerk",
+      "text": "Wagwan! What you sayin' this morning?",
+      "slang_ids": [
+        "cantonese_003",
+        "cantonese_004"
+      ],
+      "scene": "Eating out",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_030",
+      "district": "City-wide",
+      "place": "restaurant",
+      "role": "regular customer",
+      "text": "Bless, fam. Can I get the bill?",
+      "slang_ids": [
+        "cantonese_001",
+        "cantonese_008"
+      ],
+      "scene": "Eating out",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_031",
+      "district": "City-wide",
+      "place": "Home",
+      "role": "friend",
+      "text": "Gym buddy this week? Time to unplug.",
+      "slang_ids": [
+        "office_004",
+        "social_001"
+      ],
+      "scene": "Leisure",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_032",
+      "district": "City-wide",
+      "place": "street",
+      "role": "passer-by",
+      "text": "Fit check week. Socks and slides rest.",
+      "slang_ids": [
+        "food_019",
+        "food_021"
+      ],
+      "scene": "November 2026 limited-time",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": true
+    },
+    {
+      "id": "npc_033",
+      "district": "City-wide",
+      "place": "employment centre",
+      "role": "staff member",
+      "text": "Qualify for transitional housing? Ask.",
+      "slang_ids": [
+        "housing_012"
+      ],
+      "scene": "Program information",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    },
+    {
+      "id": "npc_034",
+      "district": "City-wide",
+      "place": "neighbourhood park",
+      "role": "neighbour",
+      "text": "Link up for a park hang? It's free.",
+      "slang_ids": [
+        "cantonese_005",
+        "social_008"
+      ],
+      "scene": "Social",
+      "fictional": true,
+      "historical_only": false,
+      "seasonal": false
+    }
+  ],
+  "events": [
+    {
+      "id": "event_001",
+      "title": "Next stop: Cooksville",
+      "district": "Mississauga",
+      "place": "Cooksville Station",
+      "body": "New in town, you notice people lining up for photos at the Cooksville GO sign.",
+      "slang_ids": [
+        "city_012"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Take a photo"
+        },
+        {
+          "id": "b",
+          "text": "Go see rooms"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_002",
+      "title": "Room or commute",
+      "district": "Downtown",
+      "place": "Parkdale",
+      "body": "The basement apartment by the subway is dim. The brighter room is a longer ride out.",
+      "slang_ids": [
+        "housing_002"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Take the close one"
+        },
+        {
+          "id": "b",
+          "text": "Take the far one"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_003",
+      "title": "Deposit math",
+      "district": "North York",
+      "place": "Willowdale",
+      "body": "One landlord asks for first and last, another wants more up front. You redo your savings math.",
+      "slang_ids": [
+        "housing_013"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Check the lease, then rent"
+        },
+        {
+          "id": "b",
+          "text": "Keep looking"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_004",
+      "title": "Night shift offer",
+      "district": "Mississauga",
+      "place": "Streetsville",
+      "body": "The recruiter has rotating shifts or straight days. The hours and the pay are not the same.",
+      "slang_ids": [
+        "factory_012"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Confirm the contract, take nights"
+        },
+        {
+          "id": "b",
+          "text": "Take days"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_005",
+      "title": "The job agent",
+      "district": "North York",
+      "place": "job centre",
+      "body": "Someone wants an unexplained fee before \"arranging\" an interview. It smells like a job scam.",
+      "slang_ids": [
+        "factory_023"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Refuse and check them out"
+        },
+        {
+          "id": "b",
+          "text": "Use a proper job centre"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_006",
+      "title": "Housing help desk",
+      "district": "City-wide",
+      "place": "employment centre",
+      "body": "You hear that eligible newcomers can apply for transitional housing.",
+      "slang_ids": [
+        "housing_012"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Look up the official rules"
+        },
+        {
+          "id": "b",
+          "text": "Keep searching on your own"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_007",
+      "title": "Packed platform",
+      "district": "Downtown",
+      "place": "King West",
+      "body": "Rush hour crowds are heavier than usual. You might be late.",
+      "slang_ids": [
+        "social_012"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Leave earlier"
+        },
+        {
+          "id": "b",
+          "text": "Message your supervisor"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_008",
+      "title": "What's for lunch",
+      "district": "City-wide",
+      "place": "restaurant",
+      "body": "Lunch money is tight, and a co-worker invites you along.",
+      "slang_ids": [
+        "food_001"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Share a shawarma plate"
+        },
+        {
+          "id": "b",
+          "text": "Bring your own lunch"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_009",
+      "title": "First customer",
+      "district": "Downtown",
+      "place": "Pacific Mall",
+      "body": "A customer wants ten parts and asks for a quote with the exact specs.",
+      "slang_ids": [
+        "commerce_012"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Check the models, then quote"
+        },
+        {
+          "id": "b",
+          "text": "Hold off for now"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_010",
+      "title": "Out of stock",
+      "district": "Downtown",
+      "place": "Pacific Mall",
+      "body": "A batch of parts is suddenly gone. A stock transfer might save the order.",
+      "slang_ids": [
+        "commerce_008"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Call other suppliers"
+        },
+        {
+          "id": "b",
+          "text": "Tell the customer and reschedule"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_011",
+      "title": "Prototype failure",
+      "district": "Etobicoke",
+      "place": "Liberty Village",
+      "body": "The new prototype failed its test.",
+      "slang_ids": [
+        "commerce_021"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Go through the test logs"
+        },
+        {
+          "id": "b",
+          "text": "Ask an expert for help"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_012",
+      "title": "Export inquiry",
+      "district": "Markham",
+      "place": "Downsview",
+      "body": "An overseas buyer sends an RFQ, but the delivery date is still unclear.",
+      "slang_ids": [
+        "crossborder_016"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Confirm the contract terms"
+        },
+        {
+          "id": "b",
+          "text": "Hold the quote"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_013",
+      "title": "After the order surge",
+      "district": "Mississauga",
+      "place": "e-commerce office",
+      "body": "Orders jumped today. Stock and customer service are both feeling it.",
+      "slang_ids": [
+        "crossborder_005"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cap the orders"
+        },
+        {
+          "id": "b",
+          "text": "Bring in extra help"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_014",
+      "title": "Late payment",
+      "district": "Etobicoke",
+      "place": "startup office",
+      "body": "A client asks to stretch the payment terms.",
+      "slang_ids": [
+        "commerce_013"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Agree on a written payment plan"
+        },
+        {
+          "id": "b",
+          "text": "Trim your spending"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_015",
+      "title": "Stay or go",
+      "district": "Etobicoke",
+      "place": "Liberty Village",
+      "body": "The company calls it restructuring and offers you a different role. You want to know your options.",
+      "slang_ids": [
+        "office_013"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Read up on your contract and rights"
+        },
+        {
+          "id": "b",
+          "text": "Look for a new job"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_016",
+      "title": "Unplug this weekend",
+      "district": "Etobicoke",
+      "place": "Lake Ontario",
+      "body": "A friend invites you for a walk in the park to unplug.",
+      "slang_ids": [
+        "office_004"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Go for the walk"
+        },
+        {
+          "id": "b",
+          "text": "Rest at home"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_017",
+      "title": "Freezing rain",
+      "district": "City-wide",
+      "place": "Rented room",
+      "body": "Freezing rain outside. The walls and the floor feel damp.",
+      "slang_ids": [
+        "social_021"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dehumidify and air it out (weather permitting)"
+        },
+        {
+          "id": "b",
+          "text": "Ask the landlord to check"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_018",
+      "title": "Rainfall warning",
+      "district": "City-wide",
+      "place": "street",
+      "body": "The weather is turning, and a rainfall warning makes outdoor plans a bad idea.",
+      "slang_ids": [
+        "social_023"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cancel the outdoor plans"
+        },
+        {
+          "id": "b",
+          "text": "Move it indoors"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_019",
+      "title": "Weekend sports buddy",
+      "district": "City-wide",
+      "place": "park",
+      "body": "A friend is looking for a buddy for a weekend game.",
+      "slang_ids": [
+        "social_001"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Join in"
+        },
+        {
+          "id": "b",
+          "text": "Next time"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_020",
+      "title": "Fit check",
+      "district": "City-wide",
+      "place": "street",
+      "body": "This month's fit check trend has the whole city talking about outfits.",
+      "slang_ids": [
+        "food_021"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Put on white sneakers"
+        },
+        {
+          "id": "b",
+          "text": "Keep the everyday look"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": true,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_021",
+      "title": "Gadget guide",
+      "district": "Downtown",
+      "place": "Pacific Mall",
+      "body": "A visitor is looking for a gadget guide to show them the latest tech.",
+      "slang_ids": [
+        "commerce_039"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Recommend what fits their needs"
+        },
+        {
+          "id": "b",
+          "text": "Bring in a pro guide"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_022",
+      "title": "Dead stock",
+      "district": "East York",
+      "place": "shop",
+      "body": "The goods are selling slower than expected.",
+      "slang_ids": [
+        "commerce_009"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Adjust orders and prices"
+        },
+        {
+          "id": "b",
+          "text": "Study what customers want"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_023",
+      "title": "One-person company",
+      "district": "Etobicoke",
+      "place": "startup office",
+      "body": "You run a sole proprietorship. The prototype is done, but nobody has tested the demand.",
+      "slang_ids": [
+        "crossborder_024"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Invite real users to try it"
+        },
+        {
+          "id": "b",
+          "text": "Keep polishing the core feature"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    },
+    {
+      "id": "event_024",
+      "title": "Learn something new",
+      "district": "City-wide",
+      "place": "neighbourhood",
+      "body": "A co-worker shares a night school course list.",
+      "slang_ids": [
+        "social_010"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sign up for one that fits"
+        },
+        {
+          "id": "b",
+          "text": "Check the schedule first"
+        }
+      ],
+      "fictional": true,
+      "effects": null,
+      "seasonal": false,
+      "implementation_note": "Effects are left empty for the developer to set with the game's economy; they do not represent real outcomes."
+    }
+  ]
+}

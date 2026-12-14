@@ -1,0 +1,180 @@
+/* 管理后台的样式。游戏的全局样式把页面设成了“不能滚动、不能选字”，后台自己铺一层把这些改回来。 */
+.adm-loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#f3f5f9;color:#55607a;font:15px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+.adm{position:fixed;inset:0;overflow:auto;background:#f3f5f9;color:#1f2638;font:14px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  user-select:text;-webkit-user-select:text;touch-action:auto;-webkit-font-smoothing:antialiased}
+.adm *{box-sizing:border-box}
+.adm h1{font-size:22px;margin:0 0 16px;font-weight:700}
+.adm h2{font-size:19px;margin:0}
+.adm h3{font-size:15px;margin:18px 0 8px;font-weight:700}
+.adm h3:first-child{margin-top:0}
+.adm h3.danger{color:#c0392b}
+.adm p{margin:0 0 8px}
+.adm .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.adm .grow{flex:1;min-width:180px}
+
+/* 按钮、输入框 */
+.adm-btn{border:1px solid #cfd6e4;background:#fff;color:#1f2638;border-radius:8px;padding:6px 12px;font:inherit;font-weight:600;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s}
+.adm-btn:hover:not(:disabled){background:#eef2f9;border-color:#aab6cd}
+.adm-btn:disabled{opacity:.45;cursor:not-allowed}
+.adm-btn.primary{background:#2457d6;border-color:#2457d6;color:#fff}
+.adm-btn.primary:hover:not(:disabled){background:#1c47b3}
+.adm-btn.ghost{border-color:transparent;background:transparent;color:#42506b}
+.adm-btn.danger{color:#c0392b;border-color:#e8b9b3}
+.adm-btn.danger:hover:not(:disabled){background:#fdecea}
+.adm-btn.armed{background:#c0392b!important;border-color:#c0392b!important;color:#fff!important}
+.adm-btn.wide{width:100%;padding:10px}
+.adm-linkbtn{border:0;background:none;padding:0;font:inherit;font-weight:700;color:#2457d6;cursor:pointer}
+.adm-linkbtn:hover{text-decoration:underline}
+.adm-input{border:1px solid #cfd6e4;border-radius:8px;padding:7px 10px;font:inherit;background:#fff;color:#1f2638;min-width:0}
+.adm-input:focus{outline:2px solid #9bb4f5;outline-offset:0;border-color:#2457d6}
+.adm-input.area{width:100%;min-height:84px;resize:vertical;display:block;margin:8px 0}
+.adm-input.area.tall{min-height:260px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.adm-check{display:inline-flex;align-items:center;gap:6px;color:#42506b;cursor:pointer}
+.adm-fine{color:#6b7790;font-size:13px}
+.adm-err{background:#fdecea;color:#a8362a;border-radius:8px;padding:8px 12px;margin:8px 0}
+.adm-empty{color:#6b7790;text-align:center;padding:36px 0}
+
+/* 登录 */
+.adm-login{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+.adm-card{width:min(420px,100%);background:#fff;border-radius:16px;padding:28px;box-shadow:0 12px 40px rgba(31,38,56,.12);display:flex;flex-direction:column;gap:12px}
+.adm-card h1{margin:0}
+.adm-sub{color:#55607a}
+
+/* 外壳 */
+.adm-shell{display:grid;grid-template-columns:200px 1fr;min-height:100%}
+.adm-side{background:#1b2338;color:#c9d2e6;padding:16px 10px;display:flex;flex-direction:column;gap:2px;position:sticky;top:0;height:100vh}
+.adm-brand{color:#fff;font-weight:800;font-size:16px;padding:4px 10px 14px}
+.adm-brand small{display:block;color:#8f9bb8;font-weight:500;font-size:12px}
+.adm-side>button{display:flex;align-items:center;justify-content:space-between;border:0;background:transparent;color:inherit;font:inherit;text-align:left;padding:9px 12px;border-radius:8px;cursor:pointer}
+.adm-side>button:hover{background:#263050}
+.adm-side>button.on{background:#2457d6;color:#fff;font-weight:700}
+.adm-side>button i{font-style:normal;background:#e5484d;color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:0 7px;min-width:20px;text-align:center}
+.adm-who{margin-top:auto;padding:12px 10px 4px;border-top:1px solid #2c3757;font-size:12px;color:#8f9bb8;display:grid;gap:2px}
+.adm-who b{color:#fff;font-size:14px;margin-top:6px}
+.adm-who .adm-btn{margin-top:6px;color:#c9d2e6;border-color:#3a4669;justify-self:start}
+.adm-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e5484d;margin-right:4px}
+.adm-dot.on{background:#30a46c}
+.adm-main{padding:24px 28px 60px;min-width:0}
+.adm-panel{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(31,38,56,.07)}
+.adm-banner{border-radius:10px;padding:10px 14px;margin-bottom:12px;font-weight:600}
+.adm-banner.red{background:#fdecea;color:#a8362a}
+.adm-banner.amber{background:#fff4dd;color:#8a5a00}
+
+/* 总览 */
+.adm-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.adm-stat{background:#fff;border:1px solid transparent;border-radius:14px;padding:14px 16px;text-align:left;font:inherit;color:inherit;box-shadow:0 1px 3px rgba(31,38,56,.07);display:grid;gap:2px}
+.adm-stat:not(:disabled){cursor:pointer}
+.adm-stat:not(:disabled):hover{border-color:#9bb4f5}
+.adm-stat:disabled{opacity:1}
+.adm-stat small{color:#6b7790}
+.adm-stat b{font-size:28px;line-height:1.2}
+.adm-stat span{color:#8a94aa;font-size:12px}
+.adm-stat.hot{background:#fff5f4;border-color:#f1b7b0}
+.adm-stat.hot b{color:#c0392b}
+.adm-grid2{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px}
+.adm-dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0 0 6px}
+.adm-dl dt{color:#6b7790}
+.adm-dl dd{margin:0;word-break:break-all}
+.adm-quote{background:#f3f5f9;border-left:3px solid #c2cbdd;border-radius:6px;padding:8px 12px;white-space:pre-wrap;word-break:break-word}
+.adm-quote small{display:block;color:#6b7790;margin-top:4px}
+
+/* 表格 */
+.adm-table{width:100%;border-collapse:collapse}
+.adm-table th{text-align:left;color:#6b7790;font-weight:600;font-size:13px;padding:6px 10px;border-bottom:1px solid #e3e8f1;white-space:nowrap}
+.adm-table td{padding:8px 10px;border-bottom:1px solid #eef1f6;vertical-align:top;word-break:break-word}
+.adm-table.rows tbody tr{cursor:pointer}
+.adm-table.rows tbody tr:hover{background:#f5f8fe}
+.adm-table.days td{position:relative;white-space:nowrap}
+.adm-table.days td span{position:relative}
+.adm-bar{position:absolute;left:6px;top:7px;bottom:7px;background:#dbe6ff;border-radius:4px;min-width:2px}
+.adm-tag{display:inline-block;border-radius:999px;font-size:12px;font-weight:600;padding:1px 9px;margin:0 4px 2px 0;white-space:nowrap}
+.adm-tag.green{background:#e3f6ea;color:#18794e}
+.adm-tag.red{background:#fdecea;color:#b3362a}
+.adm-tag.amber{background:#fff1d6;color:#8a5a00}
+.adm-tag.grey{background:#eef1f6;color:#55607a}
+.adm-tag.blue{background:#e3ecff;color:#2457d6;margin-left:6px}
+.adm-tagsline{min-height:4px}
+
+/* 工具条、分页 */
+.adm-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.adm-tools>.adm-input{flex:1;min-width:160px}
+.adm-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.adm-inline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.adm-inline>.adm-input{flex:1;min-width:160px}
+.adm-seg{display:inline-flex;background:#eef1f6;border-radius:9px;padding:3px}
+.adm-seg button{border:0;background:transparent;font:inherit;font-weight:600;color:#55607a;padding:5px 14px;border-radius:7px;cursor:pointer}
+.adm-seg button.on{background:#fff;color:#1f2638;box-shadow:0 1px 2px rgba(31,38,56,.15)}
+.adm-pager{display:flex;gap:12px;align-items:center;justify-content:center;color:#6b7790;padding-top:12px}
+
+/* 举报、动态 */
+.adm-report,.adm-post{border:1px solid #e3e8f1;border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.adm-report header,.adm-post header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.adm-report header small,.adm-post header small,.adm-post footer small,.adm-report footer small{color:#6b7790}
+.adm-reason{margin:6px 0 4px}
+.adm-report footer,.adm-post footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.adm-post{display:flex;gap:14px}
+.adm-post>div{flex:1;min-width:0}
+.adm-post img{width:120px;height:120px;object-fit:cover;border-radius:10px;background:#eef1f6;flex:none}
+.adm-post p{white-space:pre-wrap;word-break:break-word;margin:6px 0}
+.adm-post footer small{margin-right:auto}
+.adm-mini{border-top:1px dashed #e3e8f1;padding:8px 0;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
+.adm-mini small{color:#6b7790;grid-column:1/-1}
+.adm-mini p{margin:0;white-space:pre-wrap;word-break:break-word}
+.adm-switch{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #eef1f6}
+.adm-switch:first-of-type{border-top:0}
+.adm-switch small{display:block;color:#6b7790}
+
+/* 玩家详情抽屉 */
+.adm-drawer-wrap{position:fixed;inset:0;background:rgba(20,26,42,.35);display:flex;justify-content:flex-end;z-index:20}
+.adm-drawer{width:min(520px,100%);height:100%;overflow:auto;background:#fff;padding:20px 22px 40px;box-shadow:-10px 0 40px rgba(20,26,42,.2)}
+.adm-drawer-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+
+/* 提示 */
+.adm-toasts{position:fixed;right:20px;bottom:20px;display:grid;gap:8px;z-index:40}
+.adm-toasts div{background:#1b2338;color:#fff;border-radius:10px;padding:10px 16px;box-shadow:0 8px 24px rgba(20,26,42,.25);max-width:360px}
+.adm-toasts div.bad{background:#c0392b}
+
+@media (max-width:860px){
+  .adm-shell{grid-template-columns:1fr}
+  .adm-side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;padding:10px}
+  .adm-brand{width:100%;padding-bottom:6px}
+  .adm-who{margin:6px 0 0;border-top:0;width:100%;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:6px 10px 0}
+  .adm-who b,.adm-who .adm-btn{margin-top:0}
+  .adm-main{padding:16px 14px 60px}
+  .adm-grid2{grid-template-columns:1fr}
+  .adm-post img{width:84px;height:84px}
+}
+
+/* 广告 */
+.adm-stat{cursor:default}
+.adm-form{border:1px solid #dbe2ee;border-radius:12px;padding:14px 16px;margin:8px 0 16px;background:#fafbfd}
+.adm-form input[type=color]{width:38px;height:28px;padding:0;border:1px solid #cfd6e4;border-radius:6px;background:#fff;vertical-align:middle}
+.adm-form input[type=number]{width:120px}
+.adm-preview{position:relative;border-radius:10px;padding:22px 16px 34px;text-align:center;display:grid;gap:4px;margin:10px 0 4px;min-height:110px;align-content:center;overflow:hidden}
+.adm-preview b{font-size:26px;line-height:1.2}
+.adm-preview span{font-size:14px;opacity:.92}
+.adm-preview i{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:4px 12px;background:rgba(0,0,0,.38);color:#fff;font-style:normal;font-size:12px}
+.adm-preview em{font-style:normal;font-weight:600}
+.adm-slots{border-top:1px dashed #dbe2ee;padding:8px 0}
+.adm-slots>b{margin-right:8px}
+.adm-slots>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 14px;margin-top:6px}
+.adm-slots small{color:#8a94aa;margin-left:6px}
+.adm-camp{display:flex;gap:14px;border:1px solid #e3e8f1;border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.adm-chip{width:190px;min-height:84px;flex:none;border-radius:10px;display:grid;align-content:center;gap:2px;text-align:center;padding:10px}
+.adm-chip b{font-size:17px;line-height:1.25}
+.adm-chip span{font-size:12px;opacity:.9}
+.adm-camp-b{flex:1;min-width:0}
+.adm-camp header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.adm-camp header b{margin-right:8px}
+.adm-camp header small{color:#6b7790}
+.adm-camp footer{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.adm-nums{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:6px 0 4px}
+.adm-nums b{font-size:18px}
+.adm-nums small{color:#6b7790}
+.adm-spark{display:flex;align-items:flex-end;gap:3px;height:34px;margin:4px 0}
+.adm-spark i{flex:1;max-width:18px;background:#c9d8ff;border-radius:3px 3px 0 0}
+@media (max-width:860px){ .adm-camp{flex-direction:column} .adm-chip{width:100%} }
+
+.adm-location{border-top:1px solid #dce3ef;padding:10px 0}.adm-location summary{cursor:pointer;padding:6px 2px}.adm-location summary span{margin-left:14px;color:#526075}.adm-location td .adm-btn{margin-left:8px}.adm-location table{margin:10px 0}
+
+.adm-posters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:16px}.adm-posters form{display:grid;gap:8px;align-content:start}.adm-posters img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:8px}.adm-posters input{display:block;width:100%;margin-top:4px}

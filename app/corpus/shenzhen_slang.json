@@ -1,0 +1,3977 @@
+{
+  "meta": {
+    "title": "Toronto Life local language and culture library",
+    "version": "1.0.0",
+    "research_as_of": "2026-11-26",
+    "language": "en-CA",
+    "notes": [
+      "Sources only support the general context; they do not prove the origin, popularity or Toronto-only use of every term.",
+      "Terms without a source are editorial picks, common knowledge or candidates still to be checked; no independent research is claimed for them.",
+      "The old-Toronto entries are historical context; all game lines, numbers and storylines are original fiction.",
+      "One term can have more than one meaning; the id is the unique key."
+    ]
+  },
+  "categories": {
+    "city": {
+      "name": "Toronto identity and geography",
+      "scope": "local_or_associated"
+    },
+    "housing": {
+      "name": "Renting and neighbourhood life",
+      "scope": "general_with_local_context"
+    },
+    "factory": {
+      "name": "Jobs, shifts and the job hunt",
+      "scope": "general_with_local_context"
+    },
+    "history": {
+      "name": "Old Toronto nicknames and memories",
+      "scope": "historical"
+    },
+    "food": {
+      "name": "Food and everyday Ontario life",
+      "scope": "regional_or_general"
+    },
+    "office": {
+      "name": "Canada-wide work and money terms",
+      "scope": "national"
+    },
+    "commerce": {
+      "name": "Pacific Mall, hardware and electronics trade",
+      "scope": "industry_with_local_context"
+    },
+    "crossborder": {
+      "name": "Import-export, online selling and startups",
+      "scope": "industry_with_local_context"
+    },
+    "social": {
+      "name": "Social life, transit and weather",
+      "scope": "general_with_local_context"
+    },
+    "cantonese": {
+      "name": "Toronto street slang (not used everywhere)",
+      "scope": "regional"
+    }
+  },
+  "sources": {
+    "S01": {
+      "title": "City identity and mottos, background article, 2023",
+      "url": "https://www.sz.gov.cn/szstory/202302/content/post_10445328.html"
+    },
+    "S02": {
+      "title": "Station-name jokes among newcomers, news feature, 2025-07-08",
+      "url": "https://static.nfnews.com/content/202507/08/c11485620.html"
+    },
+    "S03": {
+      "title": "Day-labour subculture, historical news report, 2017",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1783679"
+    },
+    "S04": {
+      "title": "Day-labour subculture, follow-up magazine report, 2022",
+      "url": "https://www.lifeweek.com.cn/h5/article/detail?artId=175131"
+    },
+    "S05": {
+      "title": "Old neighbourhoods and old apartment blocks, news feature, 2025",
+      "url": "https://static.nfnews.com/content/202507/26/c11553556.html?enterColumnId=11015"
+    },
+    "S06": {
+      "title": "Cheap lunch plates and working life, newspaper feature, 2023",
+      "url": "https://static.cdsb.com/micropub/Articles/202304/898ea2db71a8270e438675d7835f7561.html"
+    },
+    "S07": {
+      "title": "Future city trends report, newspaper coverage, 2026-11-18",
+      "url": "https://epaper.nfnews.com/nfdaily/html/202611/18/content_10186560.html?origin=5"
+    },
+    "S08": {
+      "title": "Activity buddies and city lifestyle, news feature, 2026-11-17",
+      "url": "https://www.jwview.net/cj/2026/11-17/10733512.shtml"
+    },
+    "S09": {
+      "title": "Street outfits and casual footwear, newspaper feature, 2026-11-18",
+      "url": "https://news.youth.cn/jsxw/202611/t20261118_16973271.htm"
+    },
+    "S10": {
+      "title": "Support measures for young newcomers, government notice, 2026",
+      "url": "https://www.szlh.gov.cn/lhdmjdbsc/gkmlpt/content/12/12984/post_12984884.html"
+    },
+    "S11": {
+      "title": "Electronics market prototyping and exports, business news, 2026-11-20",
+      "url": "https://m.21jingji.com/article/20261120/f5a07d985a665b32cccf8316e2c063c5.html"
+    },
+    "S12": {
+      "title": "Electronics market cross-border buying, city newspaper, 2026-11-23",
+      "url": "https://paper.people.com.cn/zgcsb/pc/content/202611/23/content_30192537.html"
+    },
+    "S13": {
+      "title": "Commuter transit capacity, transport authority notice, 2026",
+      "url": "https://jtys.sz.gov.cn/zwgk/jtzx/cxtx/content/post_12882076.html"
+    },
+    "S14": {
+      "title": "City five-year plan, government document, 2026",
+      "url": "https://www.sz.gov.cn/zfgb/2026/gb1420/content/post_12894205.html"
+    },
+    "S15": {
+      "title": "Old city boundary history, local guide, 2015",
+      "url": "https://m.bendibao.com/show702423.html"
+    },
+    "S16": {
+      "title": "School and team colours in city culture, news feature, 2026-09-03",
+      "url": "https://static.nfnews.com/content/202609/03/c12783578.html"
+    },
+    "S17": {
+      "title": "Park lifestyle, city news site, 2026-06-11",
+      "url": "https://www.sznews.com/news/content/2026-06/11/content_32086341.htm"
+    },
+    "S18": {
+      "title": "Internet buzzword glossary, 2026-03-05 (secondary source)",
+      "url": "https://www.lingoace.com/zh/blog/internet-slang/"
+    },
+    "S19": {
+      "title": "Mid-year internet vocabulary round-up, 2026 (secondary source)",
+      "url": "https://www.digitaling.com/articles/1561293.html"
+    },
+    "S20": {
+      "title": "Tech shopping guides at the electronics market, news repost, 2026-11",
+      "url": "https://news.ifeng.com/c/8yBSsaGiY1W"
+    },
+    "S21": {
+      "title": "City trend coverage, 2026-11-16",
+      "url": "https://news.10jqka.com.cn/20261116/c681877437.shtml"
+    }
+  },
+  "terms": [
+    {
+      "id": "city_001",
+      "term": "newcomer",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Someone who recently moved to Toronto to study, work or settle",
+      "game_use": "Starter identity, feed posts",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_002",
+      "term": "second-gen",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Born or raised in Toronto, the child of immigrant parents",
+      "game_use": "Family background, old classmates",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_003",
+      "term": "PR card",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Permanent resident card, the proof of PR status",
+      "game_use": "Status storyline; check eligibility separately",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_004",
+      "term": "temporary status",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Living in Canada on a work or study permit, not yet a permanent resident",
+      "game_use": "Public-service information tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_005",
+      "term": "the 6ix",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Nickname for Toronto, from the 416 and 647 area codes",
+      "game_use": "Map title, achievements",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_006",
+      "term": "the 416",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Toronto's original area code; shorthand for the city proper",
+      "game_use": "Phone numbers, collectibles",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_007",
+      "term": "landing",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Arriving in Canada and being admitted as a newcomer (\"I landed in March\")",
+      "game_use": "Arrival quest",
+      "source_ids": [
+        "S10"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_008",
+      "term": "the 905",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The suburbs around Toronto, named for their area code",
+      "game_use": "Long-time resident talk",
+      "source_ids": [
+        "S15"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_009",
+      "term": "the GTA",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Greater Toronto Area: the city plus Halton, Peel, York and Durham regions",
+      "game_use": "Renting and commuting talk",
+      "source_ids": [
+        "S15"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_010",
+      "term": "north of Steeles",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Past Steeles Avenue, the city's northern edge, you are in York Region",
+      "game_use": "City memory archive",
+      "source_ids": [
+        "S15"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_011",
+      "term": "Next stop: Cooksville",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "A station announcement turned newcomer joke: the stop where your new life starts cooking",
+      "game_use": "Starter achievement, photo spot",
+      "source_ids": [
+        "S02"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_012",
+      "term": "Cooksville GO",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "A real GO station in Mississauga, and a running joke among newcomers",
+      "game_use": "Mississauga landmark",
+      "source_ids": [
+        "S02"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_013",
+      "term": "You're a Torontonian now",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Welcome line for newcomers: once you live here, you belong here",
+      "game_use": "Newcomer welcome",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_014",
+      "term": "condo boom",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Decades of nonstop tower building that keep changing the skyline and the job market",
+      "game_use": "Pace-of-change challenges",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_015",
+      "term": "Bay Street",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Canada's financial district; shorthand for big money, not proof everyone here chases it",
+      "game_use": "Startup talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_016",
+      "term": "T-dot",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Older nickname for Toronto, from \"T.O.\"",
+      "game_use": "Postcards, long-distance storyline",
+      "source_ids": [
+        "S02"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_017",
+      "term": "Diversity Our Strength",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The City of Toronto's official motto",
+      "game_use": "Business achievements",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_018",
+      "term": "We The North",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The Raptors' slogan, adopted as a rallying cry for the whole city",
+      "game_use": "Startup achievements",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_019",
+      "term": "Leafs jersey",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The blue-and-white hockey sweater you see everywhere on game night",
+      "game_use": "Fan memories, outfits",
+      "source_ids": [
+        "S16"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_020",
+      "term": "Tronno",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "How locals say \"Toronto\", dropping the second T",
+      "game_use": "Friend nicknames",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_021",
+      "term": "Liberty Village",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Former factory district west of downtown, now condos and tech offices",
+      "game_use": "Programmer career map",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_022",
+      "term": "the waterfront",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The Lake Ontario shore: boardwalks, ferries and Harbourfront",
+      "game_use": "Walks, dates",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_023",
+      "term": "King West",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Downtown strip of offices and restaurants, and a busy streetcar corridor",
+      "game_use": "Commute events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_024",
+      "term": "Parkdale",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "West-end neighbourhood of old walk-ups and rooming houses; check what is actually for rent",
+      "game_use": "Renting memories",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_025",
+      "term": "the PATH",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The underground walkway network linking downtown towers, food courts and subway stations",
+      "game_use": "Downtown life in winter",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_026",
+      "term": "Sauga",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Short for Mississauga",
+      "game_use": "Renting and commuting",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_027",
+      "term": "Willowdale",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "North York neighbourhood along Yonge Street, popular with newcomers",
+      "game_use": "Renting and jobs",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_028",
+      "term": "the 401",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The highway across the top of the city, among the busiest in North America",
+      "game_use": "Commuting and factory jobs",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_029",
+      "term": "Queen West",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Street of independent clothing shops, galleries and cafés",
+      "game_use": "Clothing business",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_030",
+      "term": "Little India",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "The Gerrard India Bazaar: sari shops, gold and jewellery stores",
+      "game_use": "Jewellery trade",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_031",
+      "term": "the DVP",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Don Valley Parkway, the highway down the Don River valley; jokingly, the Don Valley Parking Lot",
+      "game_use": "Driving and traffic talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_032",
+      "term": "Pacific Mall",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Well-known Asian mall packed with small booths for phones, gadgets and repairs",
+      "game_use": "Hardware business",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_033",
+      "term": "the Gardiner",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "Gardiner Expressway, the elevated highway along the lakeshore",
+      "game_use": "Business trips",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "city_034",
+      "term": "Buffalo run",
+      "category": "city",
+      "scope": "local_or_associated",
+      "region_context": "All of Toronto",
+      "meaning": "A day trip across the border to Buffalo for shopping or a cheaper flight",
+      "game_use": "Weekend trips; check entry rules separately",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_001",
+      "term": "rooming house",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A house where tenants rent single rooms and share the kitchen and bathroom",
+      "game_use": "Starter renting",
+      "source_ids": [
+        "S05"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_002",
+      "term": "basement apartment",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A rental unit below ground level: cheaper, with less daylight",
+      "game_use": "Daylight versus rent",
+      "source_ids": [
+        "S05"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_003",
+      "term": "window well",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "The small dug-out window of a basement unit: your slice of sky",
+      "game_use": "Listing attribute",
+      "source_ids": [
+        "S05"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_004",
+      "term": "bachelor",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "One-room apartment with its own kitchen and bathroom (a studio)",
+      "game_use": "Renting choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_005",
+      "term": "junior one-bedroom",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A small one-bedroom whose bedroom is partly open or has no window",
+      "game_use": "Housing upgrade",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_006",
+      "term": "condo",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "An individually owned unit in a managed building, often rented out by its owner",
+      "game_use": "Housing decisions",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_007",
+      "term": "shared accommodation",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Renting a room and splitting the kitchen, bathroom and bills with others",
+      "game_use": "Roommate relations",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_008",
+      "term": "den",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A small windowless room, sometimes rented out as a bedroom; check that it is legal",
+      "game_use": "Viewing risks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_009",
+      "term": "purpose-built rental",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "An apartment building built for renting, usually older and professionally managed",
+      "game_use": "Housing choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_010",
+      "term": "rent-geared-to-income",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Subsidized housing where the rent is tied to your income (RGI)",
+      "game_use": "Eligibility; check the rules separately",
+      "source_ids": [
+        "S10",
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_011",
+      "term": "community housing",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Subsidized rental housing run by TCHC and non-profits, with a long waitlist",
+      "game_use": "Housing events",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_012",
+      "term": "transitional housing",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Short-term housing programs for eligible newcomers and youth; rules differ by program",
+      "game_use": "Newcomer job-hunt side quest",
+      "source_ids": [
+        "S10"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_013",
+      "term": "first and last",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "First and last month's rent paid up front, the most a landlord may collect as a rent deposit in Ontario",
+      "game_use": "Starting funds",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_014",
+      "term": "damage deposit",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A deposit against damage; not allowed in Ontario, though some landlords still ask",
+      "game_use": "Money pressure",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_015",
+      "term": "sublet",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Renting your unit to someone else while you are away; needs the landlord's consent",
+      "game_use": "Moving storyline",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_016",
+      "term": "LTB",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Landlord and Tenant Board, Ontario's tribunal for rental disputes",
+      "game_use": "Deposit and eviction disputes",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_017",
+      "term": "hydro bill",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "\"Hydro\" means electricity here; the winter bill can sting",
+      "game_use": "Bill events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_018",
+      "term": "utilities included",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Rent that already covers heat, hydro and water",
+      "game_use": "Renting options",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_019",
+      "term": "rental scam",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A fake listing that wants money before a viewing; never pay to see a place",
+      "game_use": "Avoid-the-trap events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_020",
+      "term": "south-facing",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A unit with windows to the south, the brightest in winter",
+      "game_use": "Living comfort",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_021",
+      "term": "steps to transit",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Listing phrase for a place close to a subway or GO station",
+      "game_use": "Commute time",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_022",
+      "term": "walk-up",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A low-rise building with no elevator",
+      "game_use": "Stamina cost",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_023",
+      "term": "N12",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "A landlord's notice ending a tenancy because they or their family will move in",
+      "game_use": "Moving storyline",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "housing_024",
+      "term": "renoviction",
+      "category": "housing",
+      "scope": "general_with_local_context",
+      "region_context": "Rental market across Toronto and the GTA",
+      "meaning": "Evicting tenants for renovations, often so the unit can be rented for more",
+      "game_use": "Moving and neighbourhood change",
+      "source_ids": [
+        "S14"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_001",
+      "term": "survival job",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Any job a newcomer takes to pay the bills while aiming for something better",
+      "game_use": "Job-hunt path",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_002",
+      "term": "general labour",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Entry-level warehouse or factory work: lifting, packing, working the line",
+      "game_use": "Entry-level job",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_003",
+      "term": "two weeks' notice",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "The customary notice you give when you quit",
+      "game_use": "Quitting choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_004",
+      "term": "cash job",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Work paid in cash, often by the day: no pay stub and little protection",
+      "game_use": "Short gigs",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_005",
+      "term": "biweekly pay",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Being paid every two weeks, the usual Canadian pay cycle",
+      "game_use": "Cash flow",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_006",
+      "term": "pay stub",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "The statement showing your hours, pay and deductions",
+      "game_use": "Cash flow",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_007",
+      "term": "hourly",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Paid by the hour rather than by salary",
+      "game_use": "Shift tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_008",
+      "term": "casual",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "On-call work with no guaranteed hours",
+      "game_use": "Short gigs",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_009",
+      "term": "full-time permanent",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "A direct hire with steady hours and usually benefits",
+      "game_use": "Job stability",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_010",
+      "term": "temp agency",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "A staffing agency that places you at another company's site",
+      "game_use": "Contract reading",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_011",
+      "term": "straight days",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "A fixed daytime schedule with no rotation",
+      "game_use": "Schedule choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_012",
+      "term": "rotating shifts",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "A schedule that alternates between days and nights",
+      "game_use": "Fatigue system",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_013",
+      "term": "graveyard shift",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Overnight work, often with a small premium",
+      "game_use": "Sleep versus income",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_014",
+      "term": "benefits",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Employer health and dental coverage on top of OHIP; details are in the contract",
+      "game_use": "Lower expenses",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_015",
+      "term": "overtime",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Hours beyond 44 a week in Ontario, paid at time and a half",
+      "game_use": "Shift events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_016",
+      "term": "slow season",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "The stretch when orders drop and hours get cut",
+      "game_use": "Income swings",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_017",
+      "term": "probation",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "The first three months of a job, when it can end without notice pay",
+      "game_use": "Work tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_018",
+      "term": "SIN",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Social Insurance Number, needed to work and be paid legally",
+      "game_use": "Onboarding item",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_019",
+      "term": "steel toes",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "CSA-approved safety boots: no boots, no shift",
+      "game_use": "Onboarding item",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_020",
+      "term": "tap",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Paying by tapping a debit or credit card (\"Can I tap?\")",
+      "game_use": "Daily tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_021",
+      "term": "stat holiday",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "A public holiday with pay, and premium pay if you work it",
+      "game_use": "Payroll",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_022",
+      "term": "vacation pay",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "At least 4% on top of your wages, paid out or taken as time off; check your stub",
+      "game_use": "Reading the contract",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_023",
+      "term": "job scam",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "A fake recruiter who charges for interviews or job offers; real employers do not",
+      "game_use": "Refusing odd fees",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_024",
+      "term": "now hiring",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "The sign in the window: walk in with a resumé",
+      "game_use": "Job market",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_025",
+      "term": "networking",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Meeting people who can refer you; many jobs are never posted",
+      "game_use": "Friend co-op",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_026",
+      "term": "ghosted",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "When an employer or a candidate stops replying after an interview",
+      "game_use": "Time cost",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_027",
+      "term": "trial shift",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "A try-out shift; in Ontario, training time has to be paid",
+      "game_use": "Labour-rights tip",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_028",
+      "term": "Canadian experience",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "What employers ask newcomers for before anyone has given them a chance to get it",
+      "game_use": "Job-hunt hurdle",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_029",
+      "term": "direct deposit",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Pay sent straight to your bank account",
+      "game_use": "Payroll events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "factory_030",
+      "term": "EI and CPP",
+      "category": "factory",
+      "scope": "general_with_local_context",
+      "region_context": "Job sites across the GTA: North York, Mississauga, Markham, Oshawa",
+      "meaning": "Deductions on every paycheque: Employment Insurance and the Canada Pension Plan",
+      "game_use": "Benefits comparison; check rates separately",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "history_001",
+      "term": "the Yonge Street Strip",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "1970s nickname for the seedy stretch of downtown Yonge, with its arcades, bars and adult cinemas; not a label for the street or its people today",
+      "game_use": "History stories, old-timer memories",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "evidence": "context_supported",
+      "tone": "sensitive",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_002",
+      "term": "Metro",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Metropolitan Toronto (1954-1997), the federation of the old city and its boroughs before amalgamation",
+      "game_use": "City history codex",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_003",
+      "term": "Honest Ed's",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Landmark discount store at Bloor and Bathurst, closed in 2016",
+      "game_use": "Historical background; no longer open",
+      "source_ids": [
+        "S04"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_004",
+      "term": "Toronto the Good",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Victorian-era nickname for a strait-laced city where little was open on Sundays",
+      "game_use": "Historical character talk",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_005",
+      "term": "Hogtown",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Old nickname from the city's pork-packing days, also used as a dig at Toronto's appetite for money",
+      "game_use": "Historical archive",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "context_supported",
+      "tone": "rough",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_006",
+      "term": "Scarberia",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Dated put-down for Scarborough as remote and bleak; locals do not like it",
+      "game_use": "Old memories",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "context_supported",
+      "tone": "rough",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_007",
+      "term": "the Mistake by the Lake",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Scornful nickname for cold, windy Exhibition Stadium, torn down in 1999",
+      "game_use": "Opt-in historical content only",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "context_supported",
+      "tone": "rough",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_008",
+      "term": "the SkyDome",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "The original name of Rogers Centre; plenty of people still use it",
+      "game_use": "Old memories",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_009",
+      "term": "Muddy York",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Nickname for the town of York, before it became Toronto in 1834, for its unpaved streets",
+      "game_use": "Historical archive",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "history_010",
+      "term": "loosies",
+      "category": "history",
+      "scope": "historical",
+      "region_context": "Old Toronto, historical archive",
+      "meaning": "Single cigarettes once sold over the counter at corner stores",
+      "game_use": "Archive only; no reward attached",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "sensitive",
+      "time_context": "historical_2010s_early2020s"
+    },
+    {
+      "id": "food_001",
+      "term": "shawarma plate",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "A cheap, filling lunch plate of shaved chicken, rice and garlic sauce; a working-crowd staple all over the city",
+      "game_use": "Budget meals, food business",
+      "source_ids": [
+        "S06"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_002",
+      "term": "peameal bacon sandwich",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Toronto's signature sandwich: cornmeal-crusted back bacon on a bun",
+      "game_use": "Menu",
+      "source_ids": [
+        "S06"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_003",
+      "term": "Timmies",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Tim Hortons, the coffee-and-doughnut chain on every corner",
+      "game_use": "Food collection",
+      "source_ids": [
+        "S06"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_004",
+      "term": "double-double",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Coffee with two creams and two sugars",
+      "game_use": "NPC mealtime talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_005",
+      "term": "Timbits",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Doughnut holes, bought by the box",
+      "game_use": "Breakfast",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_006",
+      "term": "Jamaican patty",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Flaky spiced beef turnover, a cheap hot lunch sold even in subway stations",
+      "game_use": "Lunch",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_007",
+      "term": "butter tart",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Small pastry with a gooey butter-and-sugar filling; whether raisins belong is debated",
+      "game_use": "Family gatherings",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_008",
+      "term": "dim sum",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Cantonese brunch of small dishes and tea, big in Chinatown and Markham",
+      "game_use": "Weekend social",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_009",
+      "term": "bubble tea",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Milk tea with tapioca pearls, sold on nearly every block",
+      "game_use": "Friend meetups",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_010",
+      "term": "BeaverTail",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Flat fried pastry with sweet toppings",
+      "game_use": "Mood recovery",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_011",
+      "term": "pop",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "A soft drink; nobody here calls it soda",
+      "game_use": "Food choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_012",
+      "term": "poutine",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Fries with cheese curds and gravy",
+      "game_use": "Comfort food",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_013",
+      "term": "street meat",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "A hot dog or sausage from a downtown cart",
+      "game_use": "Nightlife",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_014",
+      "term": "shawarma",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Shaved meat wrap, the classic late-night meal",
+      "game_use": "Group meals",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_015",
+      "term": "all-day breakfast",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Diner eggs, bacon and toast at any hour",
+      "game_use": "After the night shift",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_016",
+      "term": "meal buddy",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Someone you regularly eat with",
+      "game_use": "Friend social",
+      "source_ids": [
+        "S08"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_017",
+      "term": "washroom",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "What Canadians call the restroom or toilet",
+      "game_use": "NPC talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_018",
+      "term": "ketchup chips",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "A Canadian chip flavour that visitors find odd",
+      "game_use": "Character small talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_019",
+      "term": "socks and slides",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Slip-on sandals worn with socks, in any weather",
+      "game_use": "Outfit collection",
+      "source_ids": [
+        "S09"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_020",
+      "term": "toque",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "A knit winter hat",
+      "game_use": "Outfits",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "food_021",
+      "term": "fit check",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "A late-2026 social media trend of showing off a full outfit before heading out",
+      "game_use": "Limited-time outfit event",
+      "source_ids": [
+        "S09"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "dated_2026_11"
+    },
+    {
+      "id": "food_022",
+      "term": "low-key",
+      "category": "food",
+      "scope": "regional_or_general",
+      "region_context": "City-wide",
+      "meaning": "Relaxed and unfussy: no big plans, no pressure",
+      "game_use": "Leisure system",
+      "source_ids": [
+        "S17",
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_001",
+      "term": "nine-to-five",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "A regular office job, or the person who works one",
+      "game_use": "General job identity",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_002",
+      "term": "hoser",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Old Canadian insult for a clumsy, beer-loving oaf; mostly a joke now, but it can offend",
+      "game_use": "Teasing among friends",
+      "source_ids": [
+        "S19"
+      ],
+      "evidence": "context_supported",
+      "tone": "rough",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_003",
+      "term": "the grind",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The daily wear of work and commuting",
+      "game_use": "Stress stat",
+      "source_ids": [
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_004",
+      "term": "unplug",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Switching off from work with rest or a hobby",
+      "game_use": "Weekend tasks",
+      "source_ids": [
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_005",
+      "term": "crunch",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "A stretch of long days before a deadline; overtime rules still apply",
+      "game_use": "Hours choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_006",
+      "term": "on call",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Expected to answer work at any hour",
+      "game_use": "Stress events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_007",
+      "term": "e-transfer",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Interac e-Transfer: sending money by email or phone number, the way Canadians pay rent and split bills",
+      "game_use": "Payments",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_008",
+      "term": "rat race",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Everyone working harder for the same reward",
+      "game_use": "Career competition",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_009",
+      "term": "coffee run",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "A break disguised as an errand, usually to Tim Hortons",
+      "game_use": "Break option",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_010",
+      "term": "thrown under the bus",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Blamed for something that was not your fault",
+      "game_use": "Workplace conflict",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_011",
+      "term": "passing the buck",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Pushing responsibility onto someone else",
+      "game_use": "Team relations",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_012",
+      "term": "tip-out",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The share of tips servers pass on to kitchen and bar staff",
+      "game_use": "Pay choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_013",
+      "term": "restructuring",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Corporate word that may mean layoffs, or may mean real changes",
+      "game_use": "Leaving or product tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_014",
+      "term": "let go",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The gentle way of saying someone lost their job",
+      "game_use": "Job-loss events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_015",
+      "term": "severance package",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Money and benefits offered when a job is ended",
+      "game_use": "Leaving settlement",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_016",
+      "term": "termination pay",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Pay in place of notice under employment standards; the amount depends on length of service and the province",
+      "game_use": "Labour-rights events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_017",
+      "term": "ROE",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Record of Employment, issued when a job ends and needed to claim EI",
+      "game_use": "Cash reserves",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_018",
+      "term": "job-hopping",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Changing employers often",
+      "game_use": "Career upgrade",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_019",
+      "term": "getting your PR",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Becoming a permanent resident, the milestone newcomers plan around",
+      "game_use": "Milestone achievement",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_020",
+      "term": "quiet quitting",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Doing what the job requires and nothing more",
+      "game_use": "Low-pressure route",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_021",
+      "term": "paycheque",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Your pay; Canadians spell it with -que",
+      "game_use": "Money goals",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_022",
+      "term": "side hustle",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Paid work on top of your main job",
+      "game_use": "Side business",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_023",
+      "term": "gig worker",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Someone paid per task through an app: deliveries, rides, odd jobs",
+      "game_use": "Job mix",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_024",
+      "term": "the Big Five",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Canada's five largest banks, and some of its biggest employers",
+      "game_use": "Job-hunt path",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_025",
+      "term": "mom-and-pop shop",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "A small family-run business",
+      "game_use": "Job-hunt path",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_026",
+      "term": "cog in the machine",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "A narrow role in a big organization",
+      "game_use": "Career growth",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_027",
+      "term": "touch base",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Check in briefly to stay on the same page",
+      "game_use": "Meeting tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_028",
+      "term": "loop in",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Bring someone into the conversation",
+      "game_use": "Project tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_029",
+      "term": "close the loop",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Follow a task through until it is done and confirmed",
+      "game_use": "Project delivery",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_030",
+      "term": "T4",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The year-end slip from your employer showing pay and deductions",
+      "game_use": "Tax-time tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_031",
+      "term": "CRA",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Canada Revenue Agency, the federal tax office",
+      "game_use": "Tax-time tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_032",
+      "term": "tax season",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The weeks before the April 30 filing deadline",
+      "game_use": "Boss talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_033",
+      "term": "post-mortem",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "A review of what happened after a project or test",
+      "game_use": "Skill gain",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_034",
+      "term": "RRSP",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Registered Retirement Savings Plan: savings that are taxed later",
+      "game_use": "Savings plan",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_035",
+      "term": "TFSA",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Tax-Free Savings Account: savings whose growth is not taxed",
+      "game_use": "Savings plan",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_036",
+      "term": "GIC",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Guaranteed Investment Certificate: a bank deposit locked in at a set rate",
+      "game_use": "Savings plan",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_037",
+      "term": "spec review",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "A meeting to agree on what the product should do and what is in scope",
+      "game_use": "Project events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_038",
+      "term": "ship it",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Release the product to real users",
+      "game_use": "Development achievement",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_039",
+      "term": "roll back",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Undo a release that went wrong",
+      "game_use": "Outage tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_040",
+      "term": "keener",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "Canadian word for an over-eager person who tries too hard to please the boss or the teacher; a mild dig",
+      "game_use": "Co-worker teasing",
+      "source_ids": [
+        "S19"
+      ],
+      "evidence": "context_supported",
+      "tone": "rough",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_041",
+      "term": "loonie and toonie",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The one-dollar and two-dollar coins",
+      "game_use": "Everyday money",
+      "source_ids": [
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_042",
+      "term": "minimum wage",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The lowest legal hourly pay, set by each province",
+      "game_use": "Pay comparison",
+      "source_ids": [
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "office_043",
+      "term": "credit score",
+      "category": "office",
+      "scope": "national",
+      "region_context": "Workplaces across Canada",
+      "meaning": "The number lenders and landlords check; newcomers start without one",
+      "game_use": "Banking and renting",
+      "source_ids": [
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_001",
+      "term": "booth",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A small glass-walled shop unit inside a mall",
+      "game_use": "Business starting point",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_002",
+      "term": "wholesale",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Buying goods or parts in quantity to resell",
+      "game_use": "Buying tasks",
+      "source_ids": [
+        "S12"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_003",
+      "term": "parts run",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A trip to pick up the materials and components you need",
+      "game_use": "Prototype tasks",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_004",
+      "term": "bulk price",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A lower unit price for a bigger order",
+      "game_use": "Pricing strategy",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_005",
+      "term": "in stock",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "On the shelf and ready to hand over today",
+      "game_use": "Supply chain",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_006",
+      "term": "open box",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A returned or display item sold at a discount",
+      "game_use": "Stock markdowns",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_007",
+      "term": "grey market",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Goods imported outside the official channel; the warranty may not apply",
+      "game_use": "Channel contract risk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_008",
+      "term": "stock transfer",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Bringing in an item from another shop or supplier",
+      "game_use": "Out-of-stock tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_009",
+      "term": "dead stock",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Unsold goods that tie up your cash",
+      "game_use": "Cash flow",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_010",
+      "term": "restock",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Top up your inventory",
+      "game_use": "Business tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_011",
+      "term": "clearance",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Selling off leftover stock at marked-down prices",
+      "game_use": "Pricing strategy",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_012",
+      "term": "quote",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A price given to a customer for a specific order",
+      "game_use": "Sales tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_013",
+      "term": "payment terms",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "When and how a bill gets paid; \"net 30\" means due in 30 days",
+      "game_use": "Money owed to you",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_014",
+      "term": "HST",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Harmonized Sales Tax, 13% in Ontario, added at the till",
+      "game_use": "Money flow",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_015",
+      "term": "deposit",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Part of the price paid in advance; what happens to it depends on the agreement",
+      "game_use": "Customer orders",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_016",
+      "term": "invoice",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "The written bill for a sale or purchase",
+      "game_use": "Sales process",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_017",
+      "term": "cash out",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Count the till and check the totals at the end of a shift",
+      "game_use": "Closing tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_018",
+      "term": "unlocked",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A phone that works with any carrier",
+      "game_use": "Product choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_019",
+      "term": "tooling",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "The moulds and fixtures made before production can start",
+      "game_use": "Startup upgrade",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_020",
+      "term": "sample",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A first unit made for approval before the full order",
+      "game_use": "Hardware development",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_021",
+      "term": "prototype",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A working model built to prove the design",
+      "game_use": "Development achievement",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_022",
+      "term": "mock-up",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A non-working model used to check size and looks",
+      "game_use": "Sample tasks",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_023",
+      "term": "board",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Short for circuit board",
+      "game_use": "Repair skill",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_024",
+      "term": "jumper wire",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "An extra wire added to fix or reroute a circuit",
+      "game_use": "Repair storyline; no risky how-to",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_025",
+      "term": "SMT",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Surface-mount technology: machines placing tiny parts on a board",
+      "game_use": "Manufacturing path",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_026",
+      "term": "BOM",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Bill of materials: the full parts list",
+      "game_use": "Cost calculation",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_027",
+      "term": "module",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A ready-made part that does one job on its own",
+      "game_use": "Parts buying",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_028",
+      "term": "design house",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A firm that supplies ready electronics designs",
+      "game_use": "Development partners",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_029",
+      "term": "contract manufacturing",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Paying a factory to build your product",
+      "game_use": "Capacity management",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_030",
+      "term": "white label",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A product made by one company and sold under another brand, with permission",
+      "game_use": "Brand business",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_031",
+      "term": "yield",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "The share of units that pass inspection",
+      "game_use": "Quality system",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_032",
+      "term": "RMA",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Return merchandise authorization: sending a faulty item back for repair",
+      "game_use": "After-sales",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_033",
+      "term": "genuine",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Claimed to come from the original maker; always check",
+      "game_use": "Honest dealing",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_034",
+      "term": "aftermarket",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A replacement part from another maker; test that it fits",
+      "game_use": "Parts selection",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_035",
+      "term": "pulled part",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A part taken out of a used device",
+      "game_use": "Used-parts business",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_036",
+      "term": "refurbished",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A repaired and tested used device; it must be labelled as such",
+      "game_use": "Quality and honesty",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_037",
+      "term": "bench test",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Checking that a device works before money changes hands",
+      "game_use": "Inspection mini-game",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_038",
+      "term": "IMEI",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A phone's unique identity number",
+      "game_use": "Proper inspection, protecting privacy",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_039",
+      "term": "gadget guide",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Someone who walks visitors through the tech booths and helps them buy; a late-2026 fad",
+      "game_use": "Part-time guide and translator job",
+      "source_ids": [
+        "S20"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "dated_2026_11"
+    },
+    {
+      "id": "commerce_040",
+      "term": "AI glasses",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "Eyewear with built-in smart features",
+      "game_use": "Hardware startup",
+      "source_ids": [
+        "S21"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "commerce_041",
+      "term": "drone",
+      "category": "commerce",
+      "scope": "industry_with_local_context",
+      "region_context": "Pacific Mall booths and small shops around the GTA",
+      "meaning": "A small unmanned aircraft; most need Transport Canada registration",
+      "game_use": "Tech shopping and development, within the rules",
+      "source_ids": [
+        "S21"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_001",
+      "term": "cross-border",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Short for selling and shipping across the Canada-US border",
+      "game_use": "Startup path",
+      "source_ids": [
+        "S12"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_002",
+      "term": "import-export",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Trading goods or services between countries",
+      "game_use": "Career path",
+      "source_ids": [
+        "S12"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_003",
+      "term": "duty",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Tax on imported goods, collected at the border",
+      "game_use": "Product costs",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_004",
+      "term": "CUSMA",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The Canada-United States-Mexico trade agreement",
+      "game_use": "Product strategy",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_005",
+      "term": "order surge",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "A sudden jump in orders",
+      "game_use": "Production and shipping pressure",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_006",
+      "term": "account suspension",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "A marketplace shutting down a seller's account",
+      "game_use": "Fixing compliance",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_007",
+      "term": "soft launch",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "A small release to see how a product does",
+      "game_use": "Product trials",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_008",
+      "term": "product research",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Choosing what to sell",
+      "game_use": "Business choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_009",
+      "term": "selling stateside",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Taking your product into the US market",
+      "game_use": "Startup achievement",
+      "source_ids": [
+        "S11"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_010",
+      "term": "dropshipping",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The supplier ships each order straight to the customer",
+      "game_use": "Low-inventory business",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_011",
+      "term": "3PL",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "A third-party warehouse that stores and ships your goods",
+      "game_use": "Logistics upgrade",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_012",
+      "term": "first mile",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The leg that gets goods to the destination warehouse",
+      "game_use": "Shipping budget",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_013",
+      "term": "last mile",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The final delivery to the customer's door",
+      "game_use": "Fulfilment tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_014",
+      "term": "freight forwarder",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "A company that arranges shipping for you",
+      "game_use": "Logistics partners",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_015",
+      "term": "clearing customs",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The paperwork that gets goods across the border",
+      "game_use": "Trade compliance events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_016",
+      "term": "RFQ",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Request for quote: a possible buyer asking about price and terms",
+      "game_use": "Sales leads",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_017",
+      "term": "complaint",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "A customer telling you something went wrong",
+      "game_use": "After-sales tasks",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_018",
+      "term": "return rate",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The share of orders that come back",
+      "game_use": "Quality analysis",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_019",
+      "term": "SKU",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Stock-keeping unit: the code for one product variant",
+      "game_use": "Inventory system",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_020",
+      "term": "Shopify store",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Your own online shop, built on the Ottawa-based platform",
+      "game_use": "Online business",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_021",
+      "term": "paid ads",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Buying traffic with advertising",
+      "game_use": "Marketing budget",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_022",
+      "term": "organic traffic",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Visitors you did not pay for",
+      "game_use": "Content work",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_023",
+      "term": "average order value",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The typical amount spent per order",
+      "game_use": "Business numbers",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_024",
+      "term": "sole proprietorship",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "The simplest business form: one person who is the business",
+      "game_use": "Going solo",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_025",
+      "term": "incorporating",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Setting up a corporation, even a one-person one",
+      "game_use": "Small-team startup",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_026",
+      "term": "angel round",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Early funding from individual investors",
+      "game_use": "Funding side quest",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_027",
+      "term": "burn rate",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "How fast a company spends its cash",
+      "game_use": "Money risk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_028",
+      "term": "cash flow",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Money coming in against money going out",
+      "game_use": "Business system",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_029",
+      "term": "product-market fit",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "Proof that people will keep paying for what you sell",
+      "game_use": "Startup stage goal",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "crossborder_030",
+      "term": "unicorn",
+      "category": "crossborder",
+      "scope": "industry_with_local_context",
+      "region_context": "GTA importers, online sellers and startups",
+      "meaning": "A private startup valued at a billion US dollars or more",
+      "game_use": "Fictional startup achievement",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_001",
+      "term": "buddy",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "A partner for one particular activity",
+      "game_use": "Friend matching",
+      "source_ids": [
+        "S08"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_002",
+      "term": "hiking buddy",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Someone to hit the trails with",
+      "game_use": "Weekend team-ups",
+      "source_ids": [
+        "S08"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_003",
+      "term": "pickup game",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "A drop-in game of basketball, soccer or shinny that anyone can join",
+      "game_use": "Sports tasks",
+      "source_ids": [
+        "S08"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_004",
+      "term": "GO train",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The green-and-white commuter trains linking Toronto and the suburbs",
+      "game_use": "City photo spots",
+      "source_ids": [
+        "S08"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_005",
+      "term": "UP Express",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The train between Union Station and Pearson Airport",
+      "game_use": "Airport trips",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_006",
+      "term": "cottage country",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The lake district to the north where people escape on summer weekends",
+      "game_use": "Weekend challenge",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_007",
+      "term": "ravine walk",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "A walk along the wooded ravine trails that cut through the city",
+      "game_use": "Map codex",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_008",
+      "term": "park hang",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Unhurried time in a park to get your energy back",
+      "game_use": "Mood recovery",
+      "source_ids": [
+        "S17"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_009",
+      "term": "cherry blossom season",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The few spring days when everyone goes to High Park; a pleasure, not a cure",
+      "game_use": "Leisure tasks",
+      "source_ids": [
+        "S17"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_010",
+      "term": "night school",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Evening interest and skills courses for adults",
+      "game_use": "Skills and social",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_011",
+      "term": "TTC",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Toronto Transit Commission: the subway, streetcars and buses",
+      "game_use": "Time budget",
+      "source_ids": [
+        "S13"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_012",
+      "term": "rush hour",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The morning and evening commuter crush",
+      "game_use": "Random delays",
+      "source_ids": [
+        "S13"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_013",
+      "term": "Blue Night",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The TTC's overnight buses and streetcars, running after the subway closes",
+      "game_use": "Nightlife decisions",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_014",
+      "term": "short turn",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "When a streetcar or bus ends its trip early and everyone has to get off",
+      "game_use": "Stamina cost",
+      "source_ids": [
+        "S13"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_015",
+      "term": "transfer",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Changing lines; on the TTC one fare covers two hours",
+      "game_use": "Route choices",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_016",
+      "term": "e-bike",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "An electric bicycle, popular with couriers",
+      "game_use": "Commute vehicle, within traffic rules",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_017",
+      "term": "the Jays",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The Blue Jays, the baseball team at Rogers Centre",
+      "game_use": "Sports social",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_018",
+      "term": "Bike Share",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The city's dock-to-dock rental bikes",
+      "game_use": "Exercise events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_019",
+      "term": "tap",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Touching your Presto or bank card to the reader to pay a transit fare",
+      "game_use": "Fares, map achievements",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_020",
+      "term": "Presto",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "The reloadable fare card for the TTC and GO",
+      "game_use": "Getting around",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_021",
+      "term": "freezing rain",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Rain that freezes on contact and coats everything in ice",
+      "game_use": "Damp-room events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_022",
+      "term": "snow day",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "A day when a storm shuts schools and keeps people home",
+      "game_use": "Staying-safe events",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_023",
+      "term": "rainfall warning",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "A weather alert for heavy rain",
+      "game_use": "Transit and indoor activities",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_024",
+      "term": "May long weekend",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Victoria Day weekend, also called May Two-Four: the unofficial start of summer",
+      "game_use": "Schedule planning",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_025",
+      "term": "border crossing",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Going through customs and immigration, with the right documents",
+      "game_use": "Buffalo trip side quest",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_026",
+      "term": "Black Friday haul",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Showing off a pile of sale purchases online, a late-November craze",
+      "game_use": "Shopping guide tasks",
+      "source_ids": [
+        "S12"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "dated_2026_11"
+    },
+    {
+      "id": "social_027",
+      "term": "streetcar",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "Toronto's red-and-white trams, nicknamed the Red Rocket",
+      "game_use": "Ride tasks; routes vary",
+      "source_ids": [
+        "S16"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_028",
+      "term": "wind chill",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "How cold it feels once the wind is counted",
+      "game_use": "Winter weather",
+      "source_ids": [
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_029",
+      "term": "black ice",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "A thin, nearly invisible layer of ice on roads and sidewalks",
+      "game_use": "Winter hazards",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "social_030",
+      "term": "polar vortex",
+      "category": "social",
+      "scope": "general_with_local_context",
+      "region_context": "City-wide",
+      "meaning": "A blast of Arctic air that brings the deepest cold of the winter",
+      "game_use": "Winter weather",
+      "source_ids": [
+        "S18"
+      ],
+      "evidence": "context_supported",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_001",
+      "term": "bless",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Thanks, or take care, depending on the moment",
+      "game_use": "Polite talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_002",
+      "term": "safe",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Thanks; all good",
+      "game_use": "Social feedback",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_003",
+      "term": "wagwan",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "What's going on? A greeting, from Jamaican Patois",
+      "game_use": "Breakfast-counter greeting",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_004",
+      "term": "what you sayin'",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "How are you, or what are you up to?",
+      "game_use": "Everyday greeting",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_005",
+      "term": "link up",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Meet up",
+      "game_use": "Friend invitations",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_006",
+      "term": "say less",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Understood; no problem",
+      "game_use": "Deal talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_007",
+      "term": "light work",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Easy; already done",
+      "game_use": "Task complete",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_008",
+      "term": "fam",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Friend; a way to address almost anyone",
+      "game_use": "Eating out",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_009",
+      "term": "bare",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "A lot of; very",
+      "game_use": "Market haggling",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_010",
+      "term": "ahlie",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Am I lying? Used to mean \"right?\" or \"I agree\"",
+      "game_use": "Food reviews",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_011",
+      "term": "mans",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "I, he or the guys (\"mans is tired\")",
+      "game_use": "Chat with shopkeepers who know the slang",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_012",
+      "term": "styll",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Tacked on the end of a sentence for emphasis, like \"though\" or \"for real\"",
+      "game_use": "Chat with shopkeepers who know the slang",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_013",
+      "term": "reach",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Come over; show up",
+      "game_use": "Friend get-togethers",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_014",
+      "term": "two-twos",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Next thing you know; in no time",
+      "game_use": "Social",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_015",
+      "term": "marved",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Very hungry",
+      "game_use": "Leisure state",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_016",
+      "term": "cheesed",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Annoyed",
+      "game_use": "Deal replies",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_017",
+      "term": "from time",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "For a long while now",
+      "game_use": "Comforting talk",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    },
+    {
+      "id": "cantonese_018",
+      "term": "the ends",
+      "category": "cantonese",
+      "scope": "regional",
+      "region_context": "Younger Torontonians across the GTA",
+      "meaning": "Your neighbourhood",
+      "game_use": "Jokes among friends",
+      "source_ids": [],
+      "evidence": "editorial_unverified",
+      "tone": "neutral",
+      "time_context": "general_not_frequency_verified"
+    }
+  ]
+}

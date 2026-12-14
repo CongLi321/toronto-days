@@ -1,0 +1,38 @@
+/* 「下一步」的两处界面：左上角那一条（LadderStrip.tsx）和手机「买房计划」里的那张卡「眼下这一步」（phone/RungCard.tsx）。
+   左上角那一条复用新手任务小条的 guide 这个类名，所以它的位置、小屏幕只留粗体那一行、进了屋让开、在路上不出、让开刘海，
+   都跟着 globals.css / venue.css / ride.css / phone-fit.css 里现成的规矩走，不用再写一遍；这里只写多出来的那几样。 */
+
+/* 粗体和小字包在一个按钮里：点这一块打开「买房计划」。.guide button 给的黄底、圆角、内边距在这里全部收回去，看上去还是原来那两行字 */
+.guide.ladder .ladder-main{display:flex;flex-direction:column;gap:3px;align-self:stretch;margin:0;padding:0;border-radius:0;background:none;color:inherit;font-weight:inherit;font-size:inherit;text-align:left}
+.guide.ladder .ladder-main b{line-height:1.4}
+
+/* 刚进账的那 2.5 秒：换成黄底的一行，数字等宽，跳一下。只有一行字，右边不用给「收起」留位置 */
+.guide.ladder.flash{padding-right:12px;background:rgba(255,210,63,.97);color:#2b2540;animation:ladder-pop .28s ease-out}
+.guide.ladder.flash b{font-size:14px;font-variant-numeric:tabular-nums}
+@keyframes ladder-pop{from{transform:scale(.9);opacity:.3}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.guide.ladder.flash{animation:none}}
+/* 很多班是在屋里上的。venue.css 把没到手的小条在屋里收起来了；进账的这一下照「能领奖的那一条」的位置放出来，不然工资到账还是看不见离目标近了多少。
+   多写一个 :not(.errand) 是为了比 venue.css 那一条多一级，两张表谁先谁后都压得住 */
+body.is-inside .guide.ladder.flash:not(.errand){display:flex;top:150px}
+
+/* 手机里的卡：深色底，和左上角那一条是一个颜色，一眼认得出是同一件事；钱够了变绿，也和那一条一样 */
+.rc{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:20px;background:#2b2540;color:#fff7e6}
+.rc>small{font-size:12px;font-weight:700;color:#ffd23f}
+.rc>p{margin:0;font-size:12.5px;line-height:1.6;opacity:.92}
+.rc>b{font-size:19px;line-height:1.35}
+.rc-bar{height:10px;border-radius:5px;background:rgba(255,255,255,.22);margin:6px 0 2px;overflow:hidden}
+.rc-bar i{display:block;height:100%;border-radius:5px;background:#ffd23f}
+.rc-nums{display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.rc-nums b{font-size:15px;font-variant-numeric:tabular-nums}
+.rc>small.rc-have{font-size:11.5px;font-weight:400;color:inherit;opacity:.85;line-height:1.5}
+.rc-note{margin-top:2px;padding:8px 11px;border-radius:12px;background:rgba(255,255,255,.16);font-size:13px;line-height:1.5}
+.rc>button{align-self:flex-start;margin-top:4px;padding:9px 14px;border-radius:12px;background:#ffd23f;color:#2b2540;font-weight:800;font-size:13px}
+.rc.ready{background:#12a05c}
+.rc.ready>small{color:#fff}
+.rc.ready .rc-bar i{background:#fff}
+/* 五套买齐以后这张卡是这一页唯一的东西，外面没有 .hp 那一圈留白，自己留 */
+.rc.alone{margin:12px}
+/* 矮的横屏（手机横着拿）进了屋：报喜那一条（BragAsk.tsx，离底 140）和左上角的条（top 150）挤在同一块，条会从报喜那一条底下露出半截和〔去办〕。报喜最多露 20 秒，这 20 秒里左上角的条先让开 */
+@media (max-height:540px){body.is-inside.has-ask .guide{display:none!important}}
+/* 小屏幕（竖屏、矮的横屏）上钱够了的那一条只留粗体那一行和〔去办〕：下面那行「在手机…里点…」就是〔去办〕要带你去的地方，留着它这一条有 120 多像素高，钱够了又不让收起，一直盖着左上角三分之一的画面 */
+@media (max-width:640px),(orientation:landscape) and (max-height:540px){.guide.ladder.ready small{display:none}}

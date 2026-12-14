@@ -1,0 +1,68 @@
+/* 手机上的修补（2026-11-27 夜里量出来的四处，数在 night/audit-mobile.md 第 5 节）。
+   别的样式表一行不动，全靠这一张盖过去：
+   - 每条选择器前面都带 body。这张表跟着 layout 最先加载，nav.css、ride.css 那些跟着组件后到；多一级 body，谁先谁后都压得住，不用加「重要」标记。
+   - 第 1、2、4 块都关在条件里（矮横屏、触屏），用鼠标的电脑上一条都不生效。
+   - 第 3 块没有条件，但用的全是安全区的宽度：没有刘海的设备上是 0，等于没写。
+   这张表没在真手机上看过；验法见 phoneFit.test.ts 和 tools/headless/mobile-perf.mjs 的 ui。 */
+
+/* ── 1 矮横屏（手机横着拿）的捏人面板 ──
+   窄屏那条规则把面板做成贴底的抽屉（transform:translateX(50%)、bottom:0），矮横屏那条规则把它挪回右边时没把这两样改回来，
+   结果 667×375 上面板往右多挪了半个身位（右边 148 像素在屏幕外）、只剩下半屏高。这里把那两样改回来，圆角也还原。 */
+@media (orientation:landscape) and (max-height:540px){
+  body .create{transform:translateY(-50%);bottom:auto;border-radius:24px}
+}
+
+/* ── 2 触屏上不出现讲键盘的话 ──
+   「进入 沙县小吃」后面的「或按 E」；街上那条「WASD 或左下角摇杆走路…」（它在小横屏上还压在「进入」和喊话条下面，看不清）。
+   触屏版的走路提示以后再写，位置要看着图定。 */
+@media (pointer:coarse){
+  body .enter small{display:none}
+  body .hint.walk{display:none}
+}
+
+/* ── 3 刘海和底部横条 ──
+   贴着左、右、下三条边的按钮，各往里让出安全区那么宽。
+   贴底的这一族要一起让，不然挪了的和没挪的会叠在一起；名单是在各张样式表里搜「贴底」搜出来的。
+   竖着拿时顶上的刘海今晚不管。 */
+body .bnav,body .stick,body .run,body .enter,body .talk,body .emotes,body .hint,body .palette,body .trial-desk,body .rh-steer,body .rh-pedal,body .rh-tip,body .rh-led,body .rx-root{margin-bottom:env(safe-area-inset-bottom,0px)}
+body .stick,body .guide,body .rh-steer.l,body .rh-pedal.stop,body .rx-root{margin-left:env(safe-area-inset-left,0px)}
+body .run,body .emotes,body .camsw,body .done,body .trial-desk,body .rh-steer.r,body .rh-pedal.go,body .rh-meter{margin-right:env(safe-area-inset-right,0px)}
+/* 楼盘那张卡是靠遮罩底下留的一截空白让开底栏的。底栏往上让了，它也要跟着：给遮罩加一条透明的底边，卡就被顶上去，遮罩的颜色照样铺到底 */
+body .hc-scrim{border-bottom:env(safe-area-inset-bottom,0px) solid transparent}
+/* 这三样只有在矮横屏上才靠边（平时是居中的，居中的东西不能往一边推） */
+@media (orientation:landscape) and (max-height:540px){
+  body .create,body .palette{margin-right:env(safe-area-inset-right,0px)}
+  body .furn-act{margin-left:env(safe-area-inset-left,0px);margin-bottom:env(safe-area-inset-bottom,0px)}
+}
+/* 竖屏的捏人面板是贴底的抽屉，「下一步」就在最底下：底下垫一条白边，按钮不会落进底部横条那一截 */
+@media (orientation:portrait) and (max-width:720px){
+  body .create{border-bottom:env(safe-area-inset-bottom,0px) solid #fff}
+}
+
+/* ── 4 点得到的范围 ──
+   这十二样看着只有 16–38 像素。样子不变，用一块看不见的 ::after 把点得到的范围撑到 40 像素以上
+   （都做到 42：量的工具探的是中心上下左右各 20 像素，正好 40 的话右边和下边那个点会压在边上）。
+   撑出去的那一圈不许伸进旁边按钮看得见的那一块（不然点 A 的边会点成 B），所以挨着的按钮只往空隙里撑：
+   - 顶栏的 🎵 和 ⚙ 紧挨着（中间没有空隙）：🎵 只往左撑 4（它左边离「+」最近时只隔 4），⚙ 只往右撑。
+     🎵 横向因此只有 32，这是不改样子能做到的最多；要到 40 得把两个齿轮拉开，那是改顶栏的事。
+   - 喊话 / 开麦、三个表情、路上的两个按钮、颜色圆点、卡片右上角并排的几个 ✕：横向撑的不超过它们之间的空隙。
+   .guide button.x 和 .camsw 本来就有自己的定位，不能再设 position；别的先给 position:relative，::after 才有得靠。
+   会横着滑的那一排（.me-tabs button）不加：伸出去的那一圈会让那一排多出竖向的滚动。 */
+@media (pointer:coarse){
+  body .top .gear,body .top .clock,body .top .cash .plus,body .card-h .x,body .talk button,body .emotes button,body .inside-bar .inside-out,body .rh-btns button,body .bnav-tabs button,body .create .sw button{position:relative}
+  body .top .gear::after,body .top .clock::after,body .top .cash .plus::after,body .guide button.x::after,body .card-h .x::after,body .camsw::after,body .talk button::after,body .emotes button::after,body .inside-bar .inside-out::after,body .rh-btns button::after,body .bnav-tabs button::after,body .create .sw button::after{content:"";position:absolute}
+  body .top .gear::after{inset:-7px -4px}
+  body .top .gear.music::after{inset:-7px 0 -7px -4px}
+  body .top .gear.music+.gear::after{inset:-7px -14px -7px 0}
+  body .top .clock::after{inset:-13px 0}
+  body .top .cash .plus::after{inset:-9px -8px -9px -10px}
+  body .guide button.x::after{inset:-9px}
+  body .card-h .x::after{inset:-7px}
+  body .camsw::after{inset:-7px 0}
+  body .talk button::after{inset:-6px -2px}
+  body .emotes button::after{inset:-4px}
+  body .inside-bar .inside-out::after{inset:-5px 0}
+  body .rh-btns button::after{inset:-7px -4px}
+  body .bnav-tabs button::after{inset:-5px 0}
+  body .create .sw button::after{inset:-6px}
+}

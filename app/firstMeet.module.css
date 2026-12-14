@@ -1,0 +1,28 @@
+.card:global(.guide):not(.ready):not(.errand) {
+  display: flex;
+  max-width: min(254px, 64vw);
+  padding: 12px;
+}
+:global(body.is-inside) .card:global(.guide):not(.ready):not(.errand) {
+  display: flex;
+  top: 124px;
+}
+.card b { padding-right: 24px; }
+.card:global(.guide) small { display: block; }
+.actions { display: flex; flex-wrap: wrap; gap: 5px; }
+.actions button { padding: 8px 10px; }
+.actions button + button { background: #f3f0ff; }
+.card button.skip {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 5px 0;
+  font-weight: 500;
+}
+@media (max-width: 640px) {
+  :global(body.is-inside) .card:global(.guide):not(.ready):not(.errand) { top: 58px; }
+}
+@media (max-height: 480px) {
+  :global(body.is-inside) .card:global(.guide):not(.ready):not(.errand) { top: 64px; }
+}

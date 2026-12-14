@@ -1,0 +1,115 @@
+/* The sign-up flow: avatar on top, a white sheet rising from the bottom with the choices, one big green button.
+   Steps: avatar (tabs + sliders) → two traits (cards) → big dream (list) → origin draw → where to live. */
+.cz{color-scheme:light;position:fixed;inset:0;z-index:8;pointer-events:none;display:flex;flex-direction:column;align-items:center;color:#1f2433}
+.cz>*{pointer-events:auto}
+.cz-top{position:absolute;top:0;left:0;right:0;display:flex;align-items:flex-start;justify-content:space-between;padding:52px 16px 0;pointer-events:none}
+.cz-top>*{pointer-events:auto}
+.cz-round{width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:0 4px 14px rgba(31,36,51,.14);font-size:20px;font-weight:800;color:#1f2433;display:grid;place-items:center}
+.cz-round:disabled{opacity:.45}
+.cz-right{display:flex;gap:10px}
+.cz-title{position:absolute;left:50%;top:14px;transform:translateX(-50%);text-align:center;pointer-events:none}
+.cz-title b{display:inline-block;font-size:19px;font-weight:800;letter-spacing:.2px;background:rgba(255,255,255,.9);border-radius:999px;padding:6px 16px;box-shadow:0 3px 10px rgba(31,36,51,.1)}
+.cz-dots{display:flex;gap:5px;justify-content:center;margin-top:7px}
+.cz-dots i{width:26px;height:5px;border-radius:3px;background:rgba(31,36,51,.16)}
+.cz-dots i.on{background:#16a05a}
+.cz-dots i.past{background:#8fd3ad}
+.cz-name{position:absolute;left:16px;top:58px;display:flex;flex-direction:column;gap:6px;max-width:min(300px,62vw)}
+.cz-name label{display:flex;align-items:center;gap:2px;background:#fff;border-radius:999px;padding:9px 16px;box-shadow:0 4px 14px rgba(31,36,51,.12);font-weight:800;font-size:16px}
+.cz-name input{font:inherit;font-weight:800;border:0;outline:0;background:transparent;width:11.5em;min-width:0;color:#1f2433}
+.cz-name input::placeholder{color:#a3a7b5;font-weight:700}
+.cz-name small{color:#d32f2f;font-size:12px;font-weight:700;background:rgba(255,255,255,.85);border-radius:10px;padding:3px 8px;align-self:flex-start}
+.cz-name small:empty{display:none}
+.cz-name .ghost{align-self:flex-start;background:#fff;border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:700;box-shadow:0 3px 10px rgba(31,36,51,.1)}
+.cz-view{position:relative;margin-top:auto;margin-bottom:-22px;z-index:2;display:flex;background:#fff;border-radius:999px;padding:4px;box-shadow:0 6px 18px rgba(31,36,51,.16)}
+.cz-view button{padding:9px 20px;border-radius:999px;font-weight:700;font-size:15px;color:#5b6072}
+.cz-view button.on{background:#1f2433;color:#fff}
+.cz-sheet{width:min(980px,100%);max-height:56vh;background:#fff;border-radius:28px 28px 0 0;box-shadow:0 -8px 30px rgba(31,36,51,.12);display:flex;flex-direction:column;overflow:hidden}
+.cz-sheet.tall{margin-top:auto;width:min(640px,100%);max-height:80vh}
+.cz-edit{display:flex;gap:12px;min-height:0;flex:1;padding:16px 16px 0}
+.cz-tabs{display:flex;flex-direction:column;gap:8px;flex:none;overflow:auto;padding-bottom:10px}
+.cz-tabs button{width:78px;padding:9px 0 8px;border-radius:16px;background:#f3f4f8;color:#3c4254;font-weight:700;font-size:13.5px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.cz-tabs button span{font-size:20px;line-height:1}
+.cz-tabs button.on{background:#1f2433;color:#fff}
+.cz-pane{flex:1;min-width:0;overflow:auto;padding:4px 6px 16px}
+.cz-row{margin:0 0 16px}
+.cz-row>b{display:block;font-size:15.5px;font-weight:700;margin-bottom:8px}
+.cz-row .ends{display:flex;justify-content:space-between;font-size:12.5px;color:#7b8194;margin-top:5px}
+.cz-row input[type=range]{width:100%;height:28px;accent-color:#16a05a;margin:0}
+.cz-chips{display:flex;flex-wrap:wrap;gap:8px}
+.cz-chips button{padding:9px 15px;border-radius:999px;background:#f3f4f8;font-weight:700;font-size:13.5px;color:#3c4254;border:2px solid transparent}
+.cz-chips button.on{background:#e7f6ee;border-color:#16a05a;color:#0f6b3c}
+.cz-dotsw{display:flex;flex-wrap:wrap;gap:10px}
+.cz-dotsw button{width:38px;height:38px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #e1e4ec}
+.cz-dotsw button.on{box-shadow:0 0 0 3px #16a05a}
+.cz-foot{flex:none;padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid #eef0f4;background:#fff}
+.cz-go{width:100%;padding:16px;border-radius:999px;background:#16864f;color:#fff;font-weight:800;font-size:18px;box-shadow:0 5px 0 #0f6239;transition:transform .08s}
+.cz-go:active{transform:translateY(3px);box-shadow:0 2px 0 #0f6239}
+.cz-go:disabled{background:#f1f2f6;color:#8a90a2;box-shadow:none}
+.cz-body{flex:1;min-height:0;overflow:auto;padding:18px 18px 8px}
+.cz-ask{margin:0 0 14px;font-size:16px;color:#5b6072}
+.cz-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cz-cards button{text-align:left;background:#f3f4f8;border:2.5px solid transparent;border-radius:24px;padding:16px 16px 15px;display:flex;flex-direction:column;gap:6px}
+.cz-cards button i{font-style:normal;font-size:30px;line-height:1.1}
+.cz-cards button b{font-size:16.5px;font-weight:800}
+.cz-cards button small{font-size:13.5px;line-height:1.38;color:#5b6072}
+.cz-cards button em{font-style:normal;font-size:12px;font-weight:700;color:#0f6b3c}
+.cz-cards button.on,.cz-list button.on{background:#e7f6ee;border-color:#22b06a}
+.cz-list{display:flex;flex-direction:column;gap:10px}
+.cz-list button{text-align:left;background:#f3f4f8;border:2.5px solid transparent;border-radius:26px;padding:15px 18px;display:grid;grid-template-columns:44px 1fr;gap:4px 12px;align-items:center}
+.cz-list button i{font-style:normal;font-size:32px;grid-row:1 / span 2}
+.cz-list button b{font-size:17px;font-weight:800}
+.cz-list button small{font-size:14px;color:#5b6072;line-height:1.35}
+/* the origin draw and "where to live" keep their own markup (OriginDraw.tsx); here they only get this sheet's look */
+.cz-sheet .create{position:static;transform:none;width:auto;max-height:none;overflow:visible;background:transparent;box-shadow:none;padding:0;border-radius:0}
+.cz-sheet .create h2{font-size:17px;font-weight:700;color:#5b6072;text-align:center;margin:0 0 12px}
+.cz-sheet .create .od-tile{display:grid;place-items:center;width:132px;height:132px;margin:4px auto 14px;border-radius:34px;background:linear-gradient(160deg,#ffe9a6,#f7c64a);font-size:62px;box-shadow:0 10px 26px rgba(247,198,74,.45)}
+.cz-sheet .create .od-card{background:transparent;border:0;padding:0;text-align:center;align-items:center}
+.cz-sheet .create .od-card b{font-size:26px;font-weight:800}
+.cz-sheet .create .od-card p{background:#f3f4f8;border-radius:20px;padding:11px 15px;margin:6px 0 0;text-align:left;font-size:14.5px;color:#2d3344;align-self:stretch}
+.cz-sheet .create .od-pick{font-size:16px;color:#5b6072;margin:16px 0 10px}
+.cz-sheet .create .opts{gap:10px}
+.cz-sheet .create .opts button{background:#f3f4f8;border:2.5px solid transparent;border-radius:24px;padding:15px 17px;gap:5px}
+.cz-sheet .create .opts button.on{background:#e7f6ee;border-color:#22b06a}
+.cz-sheet .create .opts b{font-size:16.5px;font-weight:800}
+.cz-sheet .create .opts small{font-size:13.5px;line-height:1.4;color:#5b6072}
+.cz-sheet .create .go{width:100%;padding:16px;border-radius:999px;background:#16864f;color:#fff;font-weight:800;font-size:17.5px;box-shadow:0 5px 0 #0f6239}
+.cz-sheet .create .go:disabled{background:#f1f2f6;color:#8a90a2;box-shadow:none}
+.cz-sheet .create .ghost,.cz-sheet .create .od-lay{background:#f3f4f8;border-radius:999px;padding:10px 16px;font-weight:700}
+@media (max-width:720px){
+  .cz-sheet{max-height:60vh}
+  .cz-tabs button{width:64px;font-size:12.5px}
+  .cz-title b{font-size:17px}
+  .cz-name{top:66px}
+}
+@media (max-height:520px){
+  .cz-sheet{max-height:64vh;width:min(760px,100%)}
+  .cz-edit{padding-top:10px}
+  .cz-tabs{flex-direction:column;gap:5px}
+  .cz-tabs button{padding:5px 0;flex-direction:row;justify-content:center;gap:5px;width:92px}
+  .cz-tabs button span{font-size:15px}
+  .cz-go{padding:11px;font-size:16px}
+  .cz-foot{padding-top:8px;padding-bottom:8px}
+  .cz-name{top:60px}
+}
+
+.cz-top .cz-right{margin-top:-40px}
+
+.cz .cz-sheet{background:#fffcf6;box-shadow:0 12px 48px #27213729}
+.cz .cz-name{position:static;max-width:none;margin:0;padding:16px 16px 2px;display:flex;flex-flow:row wrap;gap:8px;align-items:center}
+.cz-name label{flex:1;min-width:105px;border:1px solid #d3cbd9;border-radius:12px;box-shadow:none;background:white}
+.cz-name input{width:100%}.cz-name .ghost{align-self:center;background:#eee9f2;color:#453454;border-radius:12px;box-shadow:none}
+.cz-name small:not(:empty){order:3;width:100%}
+.cz .cz-go:not(:disabled){background:#38294e;box-shadow:0 3px 0 #241a34}
+.cz .cz-tabs button.on,.cz .cz-view button.on{background:#392b50;color:white}
+.cz .cz-row input[type=range]{accent-color:#68478a}
+.cz .cz-foot{background:#fffcf6}.cz .cz-tabs button{border-radius:12px}
+@media (min-width:900px) and (min-height:540px){
+ .cz .cz-sheet,.cz .cz-sheet.tall{position:absolute;right:clamp(22px,5vw,110px);top:clamp(76px,11vh,130px);bottom:clamp(22px,6vh,90px);width:clamp(390px,38vw,560px);margin:0;max-height:none;border-radius:26px}
+ .cz .cz-title{left:30%;top:clamp(30px,7vh,85px)}
+ .cz .cz-title b{font-size:clamp(23px,2.25vw,36px);letter-spacing:-1px;padding:9px 22px}
+ .cz .cz-view{position:absolute;left:30%;transform:translateX(-50%);bottom:10%;margin:0}
+ .cz .cz-edit{flex-direction:column;padding-top:12px;gap:6px}
+ .cz .cz-tabs{flex-direction:row;padding:0 0 8px;gap:4px}.cz .cz-tabs button{flex:1;min-width:0}
+ .cz .cz-pane{padding:8px 7px 16px}
+}
+@media(max-width:899px),(max-height:539px){.cz .cz-name{padding:18px 12px 0}.cz .cz-view{margin-bottom:-12px}.cz .cz-view button{padding:5px 15px}}

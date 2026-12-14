@@ -1,0 +1,67 @@
+/* 档次：铜、银、金。这里只定颜色，谁用谁取：横幅左边那一道、卡面的边框、丝带的底色（丝带上用深色的字，浅色的字在银和金上看不清） */
+.ach-cu{--ach-edge:#b87333;--ach-ink:#2b1608;--ach-paper:linear-gradient(168deg,#fffaf5,#f6e2d0)}
+.ach-ag{--ach-edge:#9aa3ad;--ach-ink:#1f2430;--ach-paper:linear-gradient(168deg,#fdfeff,#e6ebf2)}
+.ach-au{--ach-edge:#e0a82e;--ach-ink:#3a2a00;--ach-paper:linear-gradient(168deg,#fffdf4,#ffefc4)}
+
+.ach-scrim{position:fixed;inset:0;z-index:46;background:rgba(12,10,28,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;padding:max(12px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));overflow:auto;user-select:text;-webkit-user-select:text;touch-action:auto}
+/* 居中靠 margin:auto，不靠遮罩的 align-items：屏幕比卡还矮的时候，后一种写法会把卡的上半截顶到屏幕外面、滚也滚不回来 */
+.ach-one{display:flex;flex-direction:column;align-items:center;gap:12px;width:min(360px,100%);margin:auto;outline:none;animation:ach-in .28s ease-out}
+.ach-one button{font:inherit;border:0;cursor:pointer}
+.ach-one em,.ach-one i{font-style:normal}
+@keyframes ach-in{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+
+/* 卡面：竖着 3:4。里面的尺寸都用 em，字号跟着卡的高度走（--ach-h 的 27 分之一）：卡在小屏上缩小了，字、头像、间距一起缩，不会挤出卡外。
+   一张卡最挤的时候（条件两行、奖励两行）里面的东西加起来大约 20em，卡里能用的高度是 24em 多，剩下的由 space-between 匀开 */
+.ach-stage{--ach-h:min(460px,60vh);flex:none;height:var(--ach-h);width:calc(var(--ach-h)*.75);perspective:1100px}
+.ach-paper{height:100%;width:100%;box-sizing:border-box;font-size:calc(var(--ach-h)/27);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:1em 1.1em .9em;border:.36em solid var(--ach-edge,#9aa3ad);border-radius:1.4em;background:var(--ach-paper,#fff);color:#2b2540;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.5);overflow:hidden}
+.ach-top{flex:none;align-self:stretch;display:flex;align-items:center;justify-content:space-between;gap:.5em}
+.ach-ribbon{padding:.18em .75em;border-radius:999px;background:var(--ach-edge,#9aa3ad);color:var(--ach-ink,#1f2430);font-size:.82em;font-weight:800;white-space:nowrap}
+.ach-no{font-size:.8em;font-weight:700;color:#7a7690;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ach-ico{flex:none;font-size:3em;line-height:1.15}
+.ach-name{flex:none;max-width:100%;font-size:1.45em;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+/* 条件和奖励折行时只在空格、括号、引号这些地方折（keep-all），不把「十万元户」折成「十万元 / 户」；一段实在太长、中间没地方折，才随便哪里折（anywhere），不出卡 */
+.ach-cond{flex:none;margin:0;font-size:.9em;line-height:1.45;color:#5b5870;word-break:keep-all;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* 头像（Face.tsx）：图没拍好的时候里面是名字的头一个字，所以字号定在这里，圆的大小跟着它算（2.2em × 2 = 卡上的 4.4em） */
+.ach-me{flex:none;width:2.2em;height:2.2em;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:2em;font-weight:800;text-shadow:0 1px 2px rgba(0,0,0,.35);box-shadow:0 0 0 .09em #fff,0 0 0 .18em var(--ach-edge,#9aa3ad)}
+.ach-who{flex:none;max-width:100%;font-size:.98em;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ach-when{flex:none;font-size:.8em;color:#7a7690;font-variant-numeric:tabular-nums}
+.ach-prize{flex:none;font-size:.88em;font-weight:700;line-height:1.45;color:#6b4e00;word-break:keep-all;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.ach-foot{flex:none;font-size:.74em;color:#8d8ba0;letter-spacing:.04em}
+
+/* 卡下面：戴上称号以后的那句话、按钮那一排、“下一张” */
+.ach-side{flex:none;display:flex;flex-direction:column;align-items:stretch;gap:8px;width:100%;min-width:0}
+.ach-said{margin:0;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.14);color:#fff7e6;font-size:13px;line-height:1.55;text-align:center}
+.ach-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.ach-one .ach-btn{flex:1 1 auto;min-height:42px;padding:9px 16px;border-radius:14px;background:#fff;color:#2b2540;font-size:15px;font-weight:800;white-space:nowrap}
+.ach-one .ach-btn-gold{background:#ffd23f}
+.ach-one .ach-btn-ghost{background:rgba(255,255,255,.16);color:#fff}
+.ach-one .ach-next{margin:0;min-height:40px;padding:9px 12px;border-radius:12px;background:none;color:#ffe9a6;font-size:13.5px;font-weight:700;line-height:1.5;text-align:center}
+.ach-one button.ach-next{text-decoration:underline;text-underline-offset:3px}
+/* 认得“动态视口高度”的浏览器用它：手机浏览器的地址栏收放时，卡的高度跟着真正看得见的那一块走 */
+@supports (height:1dvh){.ach-stage{--ach-h:min(460px,60dvh)}}
+
+/* 竖屏：卡面在上（和上面一样），只是卡的宽度不能超过屏幕——高度多一条“不超过屏宽的 1.18 倍”（宽是高的四分之三，所以卡宽不超过屏宽的 88%） */
+@media (orientation:portrait){
+  .ach-stage{--ach-h:min(460px,56vh,118vw)}
+}
+@supports (height:1dvh){@media (orientation:portrait){.ach-stage{--ach-h:min(460px,56dvh,118vw)}}}
+/* 横屏的矮屏（手机横过来，高不超过 480）：卡面在左，高不超过屏高的 86%；字和按钮在右，按钮竖着排，放不下那一列自己滚 */
+@media (orientation:landscape) and (max-height:480px){
+  .ach-scrim{padding:max(6px,env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) max(6px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))}
+  .ach-one{flex-direction:row;justify-content:center;gap:16px;width:auto;max-width:100%}
+  .ach-stage{--ach-h:86vh}
+  .ach-side{width:min(300px,40vw);max-height:86vh;overflow-y:auto;touch-action:pan-y}
+  .ach-btns{flex-direction:column;flex-wrap:nowrap}
+  .ach-one .ach-btn{flex:none;min-height:40px;padding:8px 14px;font-size:14px}
+}
+@supports (height:1dvh){@media (orientation:landscape) and (max-height:480px){.ach-stage{--ach-h:86dvh}.ach-side{max-height:86dvh}}}
+
+
+.ach-turn{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:ach-reveal 960ms cubic-bezier(.3,.68,.2,1) both}
+.ach-paper,.ach-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.ach-back{display:grid;place-items:center;transform:rotateY(180deg);border:4px solid var(--ach-edge);border-radius:1.45em;box-shadow:0 12px 38px #08051166;background:repeating-linear-gradient(45deg,transparent 0 13px,#ffffff10 13px 14px),linear-gradient(150deg,#3d3854,#191426);color:#fff}
+.ach-back::before{content:"";position:absolute;inset:9px;border:1px solid var(--ach-edge);border-radius:1em}
+.ach-back span{font-size:2.2rem;font-weight:850;letter-spacing:-.075em;transform:rotate(-7deg)}
+.ach-ico{display:grid;place-items:center;width:1.65em;height:1.65em;border-radius:50%;background:#ffffffa8;box-shadow:0 0 0 1px var(--ach-edge)}
+@keyframes ach-reveal{0%,16%{transform:rotateY(180deg)}80%{transform:rotateY(-5deg)}100%{transform:rotateY(0)}}
+@media (prefers-reduced-motion:reduce){.ach-one,.ach-turn{animation:none}}

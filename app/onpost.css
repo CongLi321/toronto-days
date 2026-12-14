@@ -1,0 +1,16 @@
+/* 在自己公司里上班（WorkSelf.tsx 画出自己坐在工位上的时候，body 挂 is-onpost）：上班的那张卡靠在屏幕右边，左边看得见自己在干活。
+   规则照 venue.css 的 is-venue 四条一字不差地抄（场所的卡靠右也是这个样子），再加上 roomx.css、fish.css 里各一条跟着 is-venue 让位的；
+   以后谁改了 is-venue 那几条的尺寸，这里要跟着改。遮罩变透明、不挡点击，屋里的人照样点得到；顶上那一条让到卡的左边 */
+body.is-onpost .scrim:not(.intro){background:transparent;pointer-events:none;align-items:flex-start;justify-content:flex-end;padding:64px 12px 0 0}
+body.is-onpost .scrim:not(.intro) .card{pointer-events:auto;width:min(400px,40vw);max-height:calc(100vh - 64px - 84px);box-shadow:0 10px 34px rgba(20,16,40,.3)}
+body.is-onpost .inside-bar{left:12px;transform:none;max-width:calc(100vw - min(400px,40vw) - 40px)}
+@media (max-height:480px){body.is-onpost .scrim:not(.intro){padding-top:52px}body.is-onpost .scrim:not(.intro) .card{max-height:calc(100vh - 52px - 66px)}}
+/* 屋里左下角那一块（roomx.css）和钓鱼面板（fish.css）：卡靠右的时候留在卡的左边，宽度和顶上那一条同一个算法 */
+body.is-onpost .rx-root{max-width:calc(100vw - min(400px,40vw) - 40px)}
+body.is-onpost .rx-fish{max-width:calc(100vw - min(400px,40vw) - 40px)}
+/* venue.css 后来又加了两条跟着 is-venue 让位的（提示条让到卡的左边；窄屏收起「这栋楼里还有：」那几个字），这里照抄：不然出粮那句提示会压在上班的卡的标题上。比 body.is-inside .toast 多一层，不看样式表的先后 */
+body.is-onpost.is-inside .toast{left:12px;transform:none;max-width:calc(100vw - min(400px,40vw) - 40px)}
+@media (max-width:900px){body.is-onpost .inside-bar .inside-more-l{display:none}}
+/* 上班的卡靠右以后底栏、顶栏、屋里的人都点得到了：这时打开的别的卡（底栏的「工作」、顶上的 ⚙ 设置、和街坊聊天……）也靠右、和上班的卡叠在同一个位置，
+   谁压着谁全看它们在页面里的先后（工作、设置排在上班的卡前面，会被整个盖住，点了什么也看不见）。所以不是上班的那张（没有进度条、没有螺丝那一排）一律压在上面 */
+body.is-onpost .scrim:not(.intro):not(:has(.shiftbar)):not(:has(.screwrow)){z-index:10}

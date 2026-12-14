@@ -1,0 +1,15 @@
+.dialog{position:fixed;inset:0;margin:auto;border:0;border-radius:24px;width:min(420px,94vw);max-height:88dvh;padding:0;background:white;color:#142740;box-shadow:0 24px 80px #06132344;overscroll-behavior:contain;pointer-events:auto}
+.dialog::backdrop{background:#07162877;backdrop-filter:blur(4px)}
+.inner{padding:20px;font:15px/1.45 system-ui,sans-serif;text-align:left}
+.inner header,.actions,.place{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.inner h2,.inner h3{margin:0;font-weight:850;letter-spacing:-.035em}
+.inner p{margin:7px 0 12px;font-size:14px}
+.inner button{background:#eef2f8;color:#132338;padding:12px;border:0;border-radius:15px;font:inherit;font-weight:700;cursor:pointer}
+.inner button:hover{filter:brightness(.94)}
+.inner header button{border-radius:50%;width:36px;height:36px;padding:0;font-size:23px}
+.ticket{padding:20px;margin:14px 0 10px;background:linear-gradient(130deg,#102439,#233d66);color:white;border-radius:19px}
+.ticket strong,.ticket b{color:#ffcf61}
+.ticket h3{font-size:23px;margin-top:8px}
+.ticket button{background:#ffcb53;width:100%;margin-top:8px}
+.ticket small{display:block;text-align:center;margin-top:8px}
+.actions{margin-bottom:20px}.actions button{flex:1}.place{width:100%;margin-top:6px;text-align:left}.place b{white-space:nowrap}

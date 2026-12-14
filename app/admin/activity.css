@@ -1,0 +1,60 @@
+.adm-player-list { overflow-x:auto }
+.adm-player-list table { min-width:820px }
+.adm-player-list td:nth-child(2) { min-width:145px }
+.adm-player-list td small { display:block;color:#526075 }
+.adm-player-tabs { width:100%;margin:10px 0 }
+.adm-player-tabs button { flex:1;min-height:38px }
+.adm-history { overflow-wrap:anywhere;color:#152339 }
+.adm-history small { color:#526075;font-size:12px;font-variant-numeric:tabular-nums }
+.adm-history-head,.adm-history-save li { display:flex;justify-content:space-between;align-items:center;gap:10px;margin:6px 0 }
+.adm-history-head .adm-btn { font-size:12px }
+.adm-history-place { display:grid;padding:13px 16px;background:#edf2fb;border-radius:12px;margin:12px 0 }
+.adm-history-place.live { background:#e4f5ed }
+.adm-history-place.live small { color:#106442 }
+.adm-history-place.live small::before { content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#148457;margin-right:7px }
+.adm-history-place strong { font-size:17px;line-height:1.35;margin:3px 0 }
+.adm-history-place span { font-size:13px }
+.adm-history-sports,.adm-history-kinds,.adm-history-find { display:flex;align-items:center;flex-wrap:wrap;gap:6px }
+.adm-history-sports b { font-size:13px;margin-right:3px }
+.adm-history-sports button,.adm-history-kinds button { cursor:pointer;font:inherit;font-size:13px;color:#324465;background:white;border:1px solid #cdd6e5;border-radius:20px;padding:6px 12px }
+.adm-history-sports button { color:#125e52;background:#f4fbf8;border-color:#badacd }
+.adm-history-kinds button[aria-pressed=true] { color:white;background:#183762;border-color:#183762 }
+.adm-history-find { margin:10px 0 }
+.adm-history-find input { flex:1 1 145px;max-width:100%;min-height:40px }
+.adm-history-find input[type=search] { flex-grow:2 }
+.adm-history-find select { min-height:40px;flex:1 1 130px;max-width:100% }
+.adm-history-save { margin:15px 0;border-block:1px solid #e2e7ed;padding:10px 0 }
+.adm-history-save summary { cursor:pointer;font-weight:600;color:#284779 }
+.adm-history-save p { margin:7px 0 }
+.adm-history-save ul { list-style:none;padding:0;max-height:240px;overflow:auto }
+.adm-history-save li b { flex:none }
+.adm-history-empty { background:#f5f7fa;color:#47546b;padding:14px;border-radius:10px }
+.adm-history-list { list-style:none;padding:0;margin:0 0 10px }
+.adm-history-list h4 { margin:18px 0 0;font-size:13px;color:#50607a }
+.adm-history-event { display:grid;grid-template-columns:50px minmax(0,1fr);gap:10px;align-items:start;padding:12px 0;border-bottom:1px solid #e6ebf3 }
+.adm-history-event>div { display:grid;gap:2px }
+.adm-history-badge { font-size:12px;font-weight:650;text-align:center;line-height:22px;color:#45566f;background:#eff2f6;border-radius:6px }
+.adm-history-event.sport .adm-history-badge { color:#11614d;background:#ddf4ec }
+.adm-history-event.game .adm-history-badge { color:#58419b;background:#eeeaff }
+.adm-history-event.task .adm-history-badge { color:#194d87;background:#dfedff }
+.adm-player-list td:first-child { min-width:132px }
+.adm-player-list .adm-recent { min-width:174px;max-width:245px }
+.adm-player-list code,.adm-history code,.adm-id code { display:block;color:#4c637e;font-size:12px;overflow-wrap:anywhere;user-select:all }
+.adm-id { display:grid;grid-template-columns:90px minmax(0,1fr) auto;align-items:center;gap:6px;margin:4px 0;font-size:13px }
+.adm-id button { font-size:12px;min-height:28px }
+.adm-progress { margin:14px 0;padding:14px 16px;border:1px solid #d6dfeb;border-radius:12px }
+.adm-progress h3,.adm-progress h4 { margin:0 0 4px }
+.adm-progress dl { margin:8px 0 12px }
+.adm-progress dl>div { display:grid;grid-template-columns:26% 1fr;gap:10px;padding:8px 0;border-top:1px solid #e8edf4 }
+.adm-progress dt { color:#50607a;font-size:13px }
+.adm-progress dd { margin:0;display:grid;gap:2px;font-size:14px }
+.adm-progress dd span { font-size:13px }
+.adm-history-event.activity .adm-history-badge { color:#824b0b;background:#fff2da }
+@media (max-width:520px) {
+  .adm-drawer { padding:14px 16px 36px }
+  .adm-history-find input { font-size:16px }
+  .adm-history-find input[type=search] { flex-basis:100% }
+  .adm-history-find select { font-size:16px }
+  .adm-history-sports button,.adm-history-kinds button { padding:8px 10px }
+  .adm-player-list td:first-child,.adm-player-list th:first-child { position:sticky;left:0;background:white;max-width:120px }
+}

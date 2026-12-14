@@ -1,0 +1,54 @@
+/* 「存成图片」的面板（ShareSheet.tsx）。盖在开场白、结局卡（30）和“怎么去”（40）上面，在转屏提示（60）下面。
+   类名都用 sh- 开头，不用 .scrim / .card：进了店以后 .scrim 会被挪到屏幕右上角，检查工具也按 .scrim .card 找东西。
+   整页的选中和触摸在 globals.css 里是关掉的，这里要放开：文案要能选中，图要能长按保存。 */
+.sh-scrim{position:fixed;inset:0;z-index:50;background:rgba(12,10,28,.6);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:12px;user-select:text;-webkit-user-select:text;touch-action:auto}
+/* 横屏：图在左，标题和按钮在右。右边比图高的时候，右边自己滚 */
+.sh{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"pic head" "pic body";column-gap:16px;width:min(720px,100%);max-height:100%;padding:14px;background:#fff;color:#2b2540;border-radius:26px;box-shadow:0 24px 70px rgba(0,0,0,.45);overflow:hidden;outline:none}
+.sh button{font:inherit;border:0;cursor:pointer}
+.sh-h{grid-area:head;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:8px}
+.sh-h b{font-size:19px}
+.sh-h button{flex:none;width:38px;height:38px;border-radius:50%;background:#f1f2f6;color:#2b2540;font-size:16px}
+.sh-pic{grid-area:pic;align-self:center;display:flex}
+.sh-img,.sh-wait{display:block;flex:none;width:auto;height:min(440px,calc(100vh - 52px),56vw);height:min(440px,calc(100dvh - 52px),56vw);aspect-ratio:3/4;border-radius:14px}
+.sh-img{box-shadow:0 6px 22px rgba(20,16,40,.28);-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto;touch-action:auto}
+.sh-wait{display:flex;align-items:center;justify-content:center;padding:14px;background:#eef0f5;color:#7a7690;font-size:13px;line-height:1.6;text-align:center}
+.sh-body{grid-area:body;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+.sh-body>*{flex:none}
+.sh-btn,.sh button.sh-btn{display:block;width:100%;padding:11px 12px;border-radius:14px;background:#2b2540;color:#ffd54f;font-weight:800;font-size:15px;text-align:center;text-decoration:none}
+.sh-btn.ghost,.sh button.sh-btn.ghost{background:#f1f1f5;color:#2b2540}
+.sh-row{display:flex;gap:8px}
+.sh-row .sh-btn{flex:1;min-width:0;width:auto}
+.sh-tip,.sh-why,.sh-note,.sh-hint{margin:0;font-size:13px;line-height:1.6;color:#5b5870}
+.sh-tip{padding:9px 12px;border-radius:12px;background:#eaf3ff;color:#1f4f8f;font-weight:700}
+.sh-why{padding:8px 11px;border-radius:12px;background:#fff6d6;color:#6b4e00}
+.sh-note{color:#b26a00;font-weight:700}
+.sh-cap{display:block;width:100%;resize:none;border:1px solid #e3e4ea;border-radius:12px;padding:8px 10px;font:inherit;font-size:13px;line-height:1.5;color:#2b2540;background:#fafafc;user-select:text;-webkit-user-select:text}
+.sh-to{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.sh-to small{font-size:12px;color:#7a7690;margin-right:2px}
+.sh-to button{padding:6px 13px;border-radius:999px;background:#eef0f5;color:#4a4760;font-weight:700;font-size:13px}
+.sh-to button.on{background:#2b2540;color:#ffd54f}
+.sh-foot{font-size:11.5px;line-height:1.5;color:#8d8ba0}
+/* 竖屏：标题在上，图在中间，按钮在下，整张单子一起滚 */
+@media (orientation:portrait){
+  .sh{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;grid-template-areas:"head" "pic" "body";width:min(440px,100%);overflow-y:auto}
+  .sh-pic{justify-self:center;padding-bottom:10px}
+  .sh-img,.sh-wait{height:auto;width:min(280px,64vw)}
+  .sh-body{overflow:visible}
+}
+/* 横屏的矮屏（手机横过来）：图高不超过屏高的 82%，边距收一收 */
+@media (orientation:landscape) and (max-height:480px){
+  .sh-scrim{padding:6px}
+  .sh{padding:10px;border-radius:20px;column-gap:12px}
+  .sh-img,.sh-wait{height:min(82vh,56vw);height:min(82dvh,56vw)}
+  .sh-h{padding-bottom:4px}.sh-h b{font-size:17px}.sh-h button{width:34px;height:34px}
+  .sh-btn{padding:9px 10px;font-size:14px}
+}
+
+/* 两个入口借用的样子：开场白和结局卡底下那个浅色的按钮；我的资料里能点的奖杯 */
+.intro-foot button.sh-open{background:#f1f1f5;color:#2b2540}
+.me-cups span[data-sh]{cursor:pointer}
+
+.sh.sh-photo{grid-template-columns:minmax(0,1.2fr) minmax(220px,1fr);width:min(860px,100%)}
+.sh-photo .sh-img{width:100%;height:auto;max-height:64dvh;aspect-ratio:auto;object-fit:contain}
+.sh-destinations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+@media (orientation:portrait){.sh.sh-photo{grid-template-columns:minmax(0,1fr);width:min(480px,100%)}.sh-photo .sh-pic{width:100%}.sh-photo .sh-img{max-height:40dvh}}

@@ -1,0 +1,42 @@
+{
+  "name": "toronto-days",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "server": "node server/index.mjs",
+    "server:admin": "node --env-file=server/admin.dev.env server/index.mjs",
+    "admin:token": "node tools/make-admin-token.mjs",
+    "server:test": "node server/runtest.mjs",
+    "test": "tsx --test app/*.test.ts",
+    "lint": "eslint app"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@clerk/react": "^6.19.7",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "convex": "^1.51.0",
+    "jose": "^6.2.18",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "^0.187.0",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "eslint": "^10.15.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "playwright-core": "^1.65.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "typescript-eslint": "^8.74.0"
+  },
+  "license": "MIT"
+}

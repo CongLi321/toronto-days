@@ -1,0 +1,27 @@
+.thread-screen { color:#29253a; background:#faf8f5; min-height:0; }
+.thread-screen .thread-head { gap:9px; border-bottom:1px solid #e3dfd9; background:#fffcf8; }
+.thread-head .ph-back { background:transparent; color:#484050; font-size:28px!important; }
+.thread-head .ph-title b { color:#29253a; font-size:16px; letter-spacing:-.025em; }
+.thread-head .ph-title small { color:#625b6a; }
+.thread-face,.thread-portrait { display:grid; place-items:center; border-radius:50%; flex:none; font-weight:750; color:#fff; }
+.thread-face { width:35px; height:35px; }
+.thread-postcard .thread-portrait { width:67px; height:67px; margin:-35px auto 7px; position:relative; border:4px solid #fffdf8; font-size:24px; }
+.thread-screen .msgs,.thread-screen .thread-log { background:#faf8f5; padding:12px; flex:1; min-height:0; overflow-y:auto; overscroll-behavior:contain; }
+.thread-screen.rs-phone .rs-thread { padding:0; gap:0; overflow:hidden; }
+.thread-empty { margin:auto; width:min(234px,86%); padding:16px 0; display:flex; flex-direction:column; align-items:center; gap:17px; flex-shrink:0; text-align:center; }
+.thread-postcard { width:100%; padding:7px 7px 16px; background:#fffdf8; border:1px solid #e0d9cb; border-radius:6px; box-shadow:0 3px 0 #e9e3d9,0 7px 17px #4840430e; }
+.thread-photo { height:94px; border-radius:2px; background:#ece2c7 url('/promo/hello-toronto-small.webp') center 37% /cover; }
+.thread-postcard strong { display:block; color:#30263d; font-size:19px; font-weight:780; line-height:1.25; overflow-wrap:anywhere; }
+.thread-postcard > span:last-child { display:block; margin:4px 4px 0; font-size:12px; color:#625a64; }
+.thread-empty > small { font-size:12px; color:#655c69; }
+.thread-screen .rs-bub,.thread-screen .msg .bub { color:#29253a; background:white; border:1px solid #e2ddd9; box-shadow:none; }
+.thread-screen .rs-row.rs-me .rs-bub,.thread-screen .msg.mine .bub { color:white; background:#4f3b69; border-color:#4f3b69; }
+.thread-screen .thread-compose { padding:9px 10px var(--ph-chat-bottom); align-items:flex-end; background:#fffcf8; border-top:1px solid #e3dfd9; gap:6px; }
+.ph .thread-compose textarea { flex:1; min-width:0; box-sizing:border-box; resize:none; border:1px solid #d3cdd5; background:white; border-radius:20px; min-height:40px; max-height:88px; padding:8px 13px; font:inherit; font-size:16px; line-height:22px; touch-action:pan-y; }
+.ph .thread-compose textarea:focus-visible { outline:2px solid #80659e; outline-offset:-2px; }
+.thread-compose textarea::placeholder { color:#706776; }
+.ph .thread-compose button.go { display:grid; place-items:center; padding:0; width:40px; height:40px; border-radius:50%; color:white; background:#4f3b69; }
+.ph .thread-compose button.go:disabled { background:#e8e2e9; color:#746c7b; }
+.thread-screen .thread-retry { display:block; margin:4px auto; font-size:13px; color:#513b69; background:transparent; text-decoration:underline; padding:4px 12px; }
+@media(max-height:500px) { .thread-empty {width:min(240px,90%);padding:4px 0;gap:5px;} .thread-photo {display:none;} .thread-postcard {display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;padding:6px;} .thread-postcard .thread-portrait {width:35px;height:35px;margin:0;border-width:2px;} .thread-postcard strong {font-size:15px;} }
+.thread-offline { display:block; margin-top:4px; font-size:11px; color:#6c6270; }

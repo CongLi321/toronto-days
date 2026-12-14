@@ -1,0 +1,50 @@
+/* 钓台上的钓鱼面板（FishGame.tsx）。挂在 roomx.css 的 .rx-root 里（左下角、底栏上方），类名照那边的规矩都以 rx- 开头。颜色照屋里那一条：白底深紫字，主按钮深紫底黄字 */
+/* 宽度不用百分数：.rx-root 是按内容定宽的，里面再写百分数会绕圈。场所的卡靠右的时候，留在卡的左边（和 .rx-root 同一个算法） */
+.rx-fish{box-sizing:border-box;width:380px;max-width:calc(100vw - 24px);padding:8px 10px 10px 12px;border-radius:16px;background:rgba(255,255,255,.96);box-shadow:0 6px 24px rgba(20,16,40,.18);color:#2b2540;font-size:13px;line-height:1.45}
+body.is-venue .rx-fish{max-width:calc(100vw - min(400px,40vw) - 40px)}
+.rx-fish-top{display:flex;align-items:center;gap:8px;margin-bottom:2px}
+.rx-fish-top b{flex:1;min-width:0;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rx-fish-x{flex:none;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#7a7890;font-size:15px;cursor:pointer}
+/* 一个按钮的时候（抛竿、提竿、收线）：字在左，拇指按的大按钮在右，永远在同一个位置；上岸以后几个去处排在字的下面 */
+.rx-fish-body{display:flex;align-items:center;gap:10px}
+.rx-fish-body.many{flex-direction:column;align-items:stretch;gap:6px}
+.rx-fish-text{flex:1;min-width:0}
+.rx-fish-text p{margin:2px 0;font-size:12px;color:#4a4660}
+.rx-fish-text p.rx-fish-msg{font-size:14px;font-weight:800;color:#2b2540}
+.rx-fish-act{flex:none;display:flex;flex-direction:column;gap:6px}
+.rx-fish-body.many .rx-fish-act{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr))}
+.rx-fish-b{min-height:52px;border:0;border-radius:12px;padding:8px 12px;background:#f1f2f6;color:#2b2540;font-weight:800;font-size:13px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rx-fish-b:disabled{background:#e4e4ec;color:#7a7890;cursor:default}
+.rx-fish-b.b-sell{background:#2b2540;color:#ffd23f}
+/* 拇指按的那一个：不小于 64 像素；按住不选字、不弹长按菜单、不滚屏 */
+.rx-fish-b.big{min-width:96px;min-height:64px;border-radius:16px;background:#2b2540;color:#ffd23f;font-size:16px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.rx-fish-b.big:disabled{background:#e4e4ec;color:#7a7890;font-size:14px}
+.rx-fish-b.b-reel:active{background:#ffd23f;color:#2b2540}
+/* 咬钩了：提竿的按钮变黄、一闪一闪 */
+.rx-fish.bite .b-hook{background:#ffd23f;color:#2b2540;animation:rx-fish-pulse .3s ease-in-out infinite alternate}
+/* 钓台上自己的〔🎣 开钓〕（屋里能做的事没接上钓鱼的时候才有） */
+.rx-fish-open{min-width:64px;min-height:64px;padding:0 18px;border:0;border-radius:18px;background:#2b2540;color:#ffd23f;font-weight:800;font-size:16px;box-shadow:0 6px 18px rgba(20,16,40,.28);cursor:pointer}
+/* 浮漂：上面一截天、下面一截海。静着的时候轻轻晃；假动是往下点一下；真咬钩是整个沉下去，水面上一圈一圈的波纹 */
+.rx-fish-sea{position:relative;height:34px;margin:4px 0;border-radius:10px;overflow:hidden;background:linear-gradient(#cfe9f5 0 40%,#3f8fb5 40% 100%)}
+.rx-fish-sea i{position:absolute;left:50%;top:5px;width:12px;height:20px;margin-left:-6px;border-radius:6px 6px 5px 5px;background:linear-gradient(#e53935 0 50%,#fff 50% 100%);box-shadow:0 1px 2px rgba(0,0,0,.3);animation:rx-fish-bob 1.6s ease-in-out infinite}
+.rx-fish-sea.nudge i{animation:rx-fish-nudge .35s ease-out}
+.rx-fish-sea.sunk i{top:22px;opacity:.55;animation:none}
+.rx-fish-sea.sunk::after{content:'';position:absolute;left:50%;top:9px;width:44px;height:10px;margin-left:-22px;border:2px solid rgba(255,255,255,.85);border-radius:50%;animation:rx-fish-ring .5s ease-out infinite}
+/* 张力条：浅红太松、绿的那一段、深红太紧；指针在绿段里是深绿的。下面一条细的黄条是遛到几成了 */
+.rx-fish-gauge{margin:6px 0 4px}
+.rx-fish-bar{position:relative;height:18px;border-radius:9px;background:#eceaf2;overflow:hidden}
+.rx-fish-bar span{position:absolute;top:0;bottom:0}
+.rx-fish-bar .slip{background:#f6d6d6}
+.rx-fish-bar .ok{background:#7ccf8a}
+.rx-fish-bar .snap{background:#e57373}
+.rx-fish-bar i{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;border-radius:2px;background:#2b2540}
+.rx-fish-bar i.in{background:#1b5e20}
+.rx-fish-prog{height:5px;margin-top:5px;border-radius:3px;background:#eceaf2;overflow:hidden}
+.rx-fish-prog span{display:block;height:100%;background:#ffd23f}
+@keyframes rx-fish-bob{50%{transform:translateY(2px)}}
+@keyframes rx-fish-nudge{40%{transform:translateY(6px)}}
+@keyframes rx-fish-ring{from{transform:scale(.4);opacity:1}to{transform:scale(1.3);opacity:0}}
+@keyframes rx-fish-pulse{to{transform:scale(1.05)}}
+/* 手机横过来的矮屏：字小一点，说明太长就在面板里自己滚，不把面板顶到顶上那一条下面去。面板上面还压着「🖐」那一行（44 像素），390 高的屏上说明最多 76 像素，整摞才落在那一条下面 */
+@media (max-height:480px){.rx-fish{padding:6px 8px 8px 10px}.rx-fish-text{max-height:76px;overflow-y:auto}.rx-fish-text p{font-size:11px;line-height:1.35}.rx-fish-text p.rx-fish-msg{font-size:13px}.rx-fish-body.many .rx-fish-b{min-height:44px}}
+@media (prefers-reduced-motion:reduce){.rx-fish-sea i,.rx-fish-sea.sunk::after,.rx-fish.bite .b-hook{animation:none}}

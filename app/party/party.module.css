@@ -1,0 +1,27 @@
+@font-face{font-family:SquareSerif;src:url('/promo/toronto-days/type/instrument-serif-italic.ttf');font-display:swap;font-style:italic}
+.link{display:inline-block;margin:14px 0 0;border-bottom:2px solid #ef674b;color:inherit;text-decoration:none;font-weight:750;font-size:15px;padding:5px 0}
+html:has(.page),body:has(.page){height:auto;overflow:auto;touch-action:auto;background:#fffaf0;user-select:text}
+.page{position:static;max-width:1150px;margin:auto;padding:0 28px 42px;color:#102539;font:16px/1.48 var(--font-geist-sans),system-ui,sans-serif;user-select:text}
+.page a{color:inherit;text-underline-offset:4px}
+.page nav,.links,.play{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.page nav{padding:25px 0}.page nav a:first-child{font-size:25px;letter-spacing:-1.5px;font-weight:950;text-decoration:none}
+.page article{display:grid;grid-template-columns:1.05fr 1fr;border-radius:28px;overflow:hidden;border:1px solid #192d4126;background:white}
+.copy{padding:clamp(24px,4vw,55px)}
+.tag{display:inline-block;background:#ffdb76;color:#172331;padding:6px 13px;border-radius:40px;font-size:14px;font-weight:750}
+.page h1{font-size:clamp(48px,6vw,78px);line-height:.97;letter-spacing:-.067em;margin:22px 0 10px}
+.page em{display:block;color:#c33c27;font:italic 1.14em/.98 SquareSerif,Georgia,serif;letter-spacing:-.024em}
+.page h2{font-size:21px;letter-spacing:-.03em;line-height:1.3;margin:21px 0 6px}
+.copy p{margin:14px 0}.page small{display:block;color:#4c5965;margin:9px 0}
+.art{background:#f8be59 url('/promo/toronto-days/arrival.webp') center/cover}
+.page .play{background:#102539;color:white;text-decoration:none;border-radius:15px;font-weight:800;padding:16px 22px;margin-top:21px}
+.links{justify-content:flex-start;gap:22px;margin-top:20px;flex-wrap:wrap;font-weight:700}
+.links button{background:none;padding:0;text-decoration:underline;text-underline-offset:4px}
+.page section{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:36px 0}
+.page section p{margin:6px 0;color:#475669}.page footer{font-size:14px;border-top:1px solid #17233126;padding-top:20px}
+@media(max-width:740px){.page{padding:0 15px 30px}.page article,.page section{grid-template-columns:1fr}.page section{gap:16px;padding:26px 10px}.art{height:270px;background-position:center 52%}.page nav{padding:16px 4px}.copy{padding:24px 20px}.page h1{font-size:clamp(38px,12vw,54px)}}
+
+.photos{display:grid;grid-template-rows:1fr auto;background:#142740}
+.photos .art{background-position:center 48%}
+.square{display:flex;align-items:flex-end;aspect-ratio:1.85;background:#aee0ff url('/promo/toronto-days/square.png') center/cover}
+.square span{margin:14px;padding:6px 12px;border-radius:18px;background:#102539ed;color:#fff;font-size:13px;font-weight:650}
+@media(max-width:740px){.photos{display:block}.photos .art{display:none}.square span{font-size:12px;margin:9px}}

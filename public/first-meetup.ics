@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Toronto Days//City Meetup//EN
+BEGIN:VEVENT
+UID:first-city-meetup@torontodays.com
+DTSTAMP:20261207T160000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T020000Z
+SUMMARY:Toronto Days first in-game meetup
+LOCATION:Online in Toronto Days
+DESCRIPTION:Meet at the virtual TORONTO sign. Join at
+  https://torontodays.com/party
+URL:https://torontodays.com/party
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Toronto Days meetup starts in ten minutes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

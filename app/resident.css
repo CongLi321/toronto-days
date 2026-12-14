@@ -1,0 +1,70 @@
+/* The resident sheet (profile card + chat): the same look as the travel sheet (travel.css .tvs*) and the sign-up screens (create2.css):
+   a white bottom sheet with 34px top corners and a grey grip, a big bold name with one line under it, a round avatar, a round grey ✕;
+   their bubbles light grey, yours green; a pill input with a round green send button.
+   The outer elements keep the old class names too (.scrim .card): the venue dock (venue.css) and the headless checks find the sheet by them. */
+.scrim.rs-scrim{align-items:flex-end;background:rgba(12,10,28,.3);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);padding:12px 12px 0}
+.card.rs{color-scheme:light;width:min(560px,100%);max-width:560px;max-height:70vh;background:#fff;color:#1f2433;border-radius:34px 34px 0 0;padding:10px 22px calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;box-shadow:0 24px 70px rgba(0,0,0,.45);overflow:hidden}
+.rs-grip{align-self:center;width:120px;height:5px;border-radius:3px;background:#e3e5ec;flex:none}
+.rs-h{display:flex;align-items:center;gap:12px;flex:none}
+.rs-face{flex:none;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:21px;text-shadow:0 1px 2px rgba(0,0,0,.35);box-shadow:0 6px 16px rgba(40,50,90,.16)}
+.rs-who{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;text-align:left}
+.rs-who b{font-size:22px;font-weight:800;line-height:1.15;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rs-who span{font-size:13.5px;color:#4a5064;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rs-x{flex:none;width:36px;height:36px;border-radius:50%;background:#eeeff3;color:#1f2433;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0}
+.rs-x.small{width:32px;height:32px;font-size:14px}
+.rs-note{font-size:12px;color:#7a8094;flex:none}
+.rs-log{display:flex;flex-direction:column;gap:8px;overflow-y:auto;min-height:72px;flex:1 1 auto;padding:2px 0}
+.rs-row{display:flex}
+.rs-row.rs-me{justify-content:flex-end}
+.rs-bub{max-width:78%;padding:9px 14px;border-radius:20px 20px 20px 6px;font-size:15px;line-height:1.45;white-space:pre-wrap;word-break:break-word;background:#eeeff3;color:#1f2433}
+.rs-row.rs-me .rs-bub{background:#16864f;color:#fff;border-radius:20px 20px 6px 20px}
+.rs-mid{text-align:center;font-size:12px;color:#7a8094;padding:2px 0}
+.rs-chips{display:flex;flex-wrap:wrap;gap:8px;flex:none}
+.rs-chip{background:#eeeff3;color:#1f2433;border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.rs-form{display:flex;gap:8px;align-items:center;flex:none}
+.rs-form input{flex:1;min-width:0;border:0;background:#eeeff3;color:#1f2433;border-radius:999px;padding:12px 16px;font-size:15px;outline:none}
+.rs-form input::placeholder{color:#7a8094}
+.rs-form input:focus{box-shadow:0 0 0 2px rgba(22,134,79,.35)}
+.rs-send{flex:none;width:44px;height:44px;border-radius:50%;background:#16864f;color:#fff;font-size:20px;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 3px 0 #0f6239}
+.rs-send:disabled{background:#e3e5ec;color:#a3a8b8;box-shadow:none}
+/* the profile card */
+.rs-body{display:flex;flex-direction:column;gap:10px;overflow-y:auto;min-height:0}
+.rs-go{padding:14px;border-radius:999px;background:#16864f;color:#fff;font-weight:800;font-size:16.5px;box-shadow:0 5px 0 #0f6239;flex:none}
+.rs-bio{margin:0;font-size:15px;line-height:1.5;color:#4a5064}
+.rs-fam{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#f6f7fa;border-radius:18px;padding:10px 14px;font-size:13.5px;color:#1f2433}
+.rs-fam i{display:inline-block;width:16px;height:7px;border-radius:4px;margin-left:4px;background:#e3e5ec}
+.rs-fam i.on{background:#16864f}
+.rs-facts{font-size:13.5px;line-height:1.6;color:#4a5064}
+/* The residents figures on the top bar (TopBits.tsx): plain grey text beside the green "online" count, so nobody reads them as players */
+.top .live .live-town{color:#7a7890;font-weight:600;white-space:nowrap}
+.top-here span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.top-here .res{color:#4a5064;font-weight:700}
+.top-here span+span{border-left:1px solid #e3e5ec;padding-left:8px;margin-left:2px}
+@media (max-width:720px){.top .live .live-town{display:none}}
+/* docked beside a venue's card or while on shift (venue.css / onpost.css move every .scrim to the top right): a floating card there, not a bottom sheet */
+body.is-venue .scrim.rs-scrim .card.rs,body.is-onpost .scrim.rs-scrim .card.rs{border-radius:26px;padding-bottom:16px}
+body.is-venue .rs-grip,body.is-onpost .rs-grip{display:none}
+@media (max-width:520px){.card.rs{padding:10px 16px calc(14px + env(safe-area-inset-bottom));max-height:74vh}.rs-who b{font-size:20px}.rs-face{width:48px;height:48px;font-size:19px}.rs-bub{max-width:84%}}
+@media (max-height:480px){.card.rs{max-height:92vh;gap:7px;border-radius:22px 22px 0 0;padding-top:8px}.rs-grip{display:none}.rs-face{width:40px;height:40px;font-size:17px}.rs-who b{font-size:18px}.rs-log{min-height:48px}.rs-form input{padding:9px 14px}.rs-send{width:38px;height:38px}}
+
+/* 2026-11-29: the card after the owner's reference (stacked rounded rows under one big Chat button), and the chat inside the phone frame */
+.rs-pass{--paper:#fffaf1;--ink:#173c36;flex:0 1 auto;min-height:0;width:min(402px,100%);max-height:min(84dvh,710px);display:flex;flex-direction:column;overflow:hidden;border-radius:19px;background:var(--paper);color:var(--ink);box-shadow:0 12px 48px #102d2940;text-align:left}
+.rs-pass-head{position:relative;flex:none;display:flex;align-items:center;gap:12px;padding:18px 15px 18px 20px;background:#174b43;color:#fffaf1;border-bottom:4px solid #e9b758}
+.rs-portrait{display:grid;place-items:center;flex:none;width:56px;height:62px;overflow:hidden;border-radius:9px;background:#e7d6aa;color:#24483f;font-weight:bold}
+.rs-portrait img{width:100%;height:100%;object-fit:cover}
+.rs-pass-head>div{min-width:0;flex:1}.rs-pass-head h2{font-size:clamp(18px,4.8vw,24px);line-height:1.1;margin:0;overflow-wrap:anywhere}.rs-pass-head p{margin:5px 0 0;font-size:13px;color:#d0e7df}
+.rs-pass-head button{flex:none;align-self:flex-start;min-width:35px;min-height:35px;background:transparent;color:#fff;border:1px solid #789b90;border-radius:9px;font:22px/1 sans-serif;cursor:pointer}
+.rs-pass-body{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 20px;color:var(--ink)}
+.rs-location{display:flex;align-items:baseline;gap:8px;margin:0 0 14px;font-size:13px;font-weight:650;line-height:1.4}.rs-location i{width:8px;height:8px;flex:none;border-radius:50%;background:#b9653c}
+.rs-facts{display:grid;grid-template-columns:1.4fr 1.1fr .55fr;margin:0;padding:12px 0;border-block:1px solid #ddd7c8;gap:10px}.rs-facts dt,.rs-connection small,.rs-note{color:#556b64;font-size:12px}.rs-facts dd{font-size:14px;font-weight:700;margin:4px 0 0;overflow-wrap:anywhere}
+.rs-connection{display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:16px}.rs-connection strong{font-size:14px}.rs-connection span{font-size:12px}.rs-connection progress{grid-column:1/-1;appearance:none;width:100%;height:5px;border:0;background:#e2ddcf;color:#267b65}.rs-connection progress::-webkit-progress-bar{background:#e2ddcf}.rs-connection progress::-webkit-progress-value{background:#267b65}.rs-connection progress::-moz-progress-bar{background:#267b65}.rs-connection small{grid-column:1/-1}
+.rs-contact{margin-top:10px;border:1px solid #9ab5a5;color:#174b43;background:transparent;border-radius:7px;padding:6px 12px;font:inherit;font-size:13px;font-weight:650;cursor:pointer}.rs-contact:disabled{border-color:transparent;padding-left:0;cursor:default}
+.rs-pass blockquote{margin:18px 0 7px;padding-left:11px;border-left:3px solid #d8984d;font:italic 17px/1.4 Georgia,serif}.rs-about{margin:0;font-size:13px;line-height:1.5;color:#4b6059}
+.rs-interests{list-style:none;display:flex;flex-wrap:wrap;gap:6px 12px;margin:12px 0;padding:0;font-size:12px}.rs-record{border-top:1px dashed #c7c7b9;padding-top:10px;margin:12px 0 6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px}
+.rs-pass footer{padding:0 20px 16px}.rs-pass footer button{width:100%;display:flex;justify-content:space-between;align-items:center;background:#174b43;color:white;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer}
+.ph-screen .rs-inphone{box-sizing:border-box;padding-top:38px;min-height:0;background:#fffaf1}.rs-inphone .rs-pass{width:100%;height:100%;max-height:none;flex:1;border-radius:0;box-shadow:none}
+.rs-phone .rs-thread{display:flex;flex-direction:column;gap:8px;padding:10px 12px var(--ph-chat-bottom);min-height:0}
+.rs-phone .rs-log{flex:1 1 auto;min-height:0}
+.rs-phone .rs-clear{border:0;background:none;font-size:16px;cursor:pointer}
+
+.scrim.rs-scrim .rs-pass{pointer-events:auto}

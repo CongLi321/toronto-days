@@ -1,0 +1,3 @@
+/* 从家里出发坐车的时候，屋里那排按钮（补一觉、冲凉……）和「✓ 出门」还露着、还点得到（ride.css 只收了底栏和顶栏）。
+   路上就是路上：到了再说。（moveDo.ts 的拦截也会说“在路上，到了再说。”，这里是让它们干脆看不见） */
+body.is-riding .palette, body.is-riding .done { display: none !important; }

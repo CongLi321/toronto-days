@@ -1,0 +1,95 @@
+/* 成就卡册（AchWall.tsx）。层级 44：盖在手机（20）、“我的资料”（18）、开场白（30）上面，在成就横幅（45）、整张卡（46）、分享面板（50）下面。
+   类名一律 ach-wall 开头：不用 .scrim / .card（进了店以后 .scrim 会被挪到屏幕右上角，检查工具也按 .scrim .card 找东西），
+   也不单用 .ach（phone.css 里有一个，是手机里老的成就格子），也不和 ach.css（横幅、整张卡）抢名字。
+   整页的选中和触摸在 globals.css 里是关掉的：这里把选中放开，中间那一块写明能上下划。 */
+.ach-wall-scrim{position:fixed;inset:0;z-index:44;background:rgba(12,10,28,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:10px;user-select:text;-webkit-user-select:text;touch-action:auto}
+.ach-wall{width:min(620px,100%);height:min(780px,100%);background:#f4f5f8;color:#2b2540;border-radius:26px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.45);outline:none}
+.ach-wall button{font:inherit;border:0;cursor:pointer;color:inherit}
+.ach-wall em,.ach-wall i{font-style:normal}
+.ach-wall-h{flex:none;display:flex;align-items:center;gap:12px;padding:14px 16px 12px;background:#fff;border-bottom:1px solid #eceef3}
+.ach-wall-h>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ach-wall-h b{font-size:19px}
+.ach-wall-h small{font-size:13px;color:#7a7890;font-variant-numeric:tabular-nums}
+.ach-wall-h>button{flex:none;width:38px;height:38px;border-radius:50%;background:#f1f2f6;font-size:16px}
+/* 能上下划的那一块。里面的东西都不许被压扁：排不下就滚 */
+.ach-wall-body{flex:1;min-height:0;overflow:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:12px 14px 18px;display:flex;flex-direction:column;gap:12px}
+.ach-wall-body>*{flex:none}
+
+/* 称号那一行，和换称号时的那一排小牌子 */
+.ach-wall-title{background:#fff;border-radius:18px;padding:11px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;font-size:14px;line-height:1.6}
+.ach-wall-title>span:first-child{flex:1;min-width:180px}
+.ach-wall-title b{font-weight:800}
+.ach-wall-title-btns{display:flex;gap:8px;flex:none}
+.ach-wall-title button{flex:none;padding:6px 13px;border-radius:999px;background:#2b2540;color:#ffd23f;font-size:13px;font-weight:700;white-space:nowrap}
+.ach-wall-title button.ghost{background:#eef0f5;color:#4a4760}
+.ach-wall-pick{display:flex;flex-wrap:wrap;gap:8px;width:100%;padding-top:2px}
+.ach-wall-title .ach-wall-pick button{padding:7px 13px;border-radius:12px;background:#fff7dc;color:#6b4e00;box-shadow:inset 0 0 0 1.5px #f0b93a}
+.ach-wall-title .ach-wall-pick button.on{background:#2b2540;color:#ffd23f;box-shadow:none}
+
+/* “差一点”：名字、进度条、数、奖励。窄的时候奖励落到第二行 */
+.ach-wall-sec{background:#fff;border-radius:18px;padding:12px 14px 6px;display:flex;flex-direction:column}
+.ach-wall-sec h4{margin:0 0 4px;font-size:14px;color:#6b6980}
+.ach-wall-near{display:grid;grid-template-columns:minmax(0,46%) minmax(48px,1fr) auto;grid-template-areas:"name mid num" "gift gift gift";align-items:center;gap:3px 10px;width:100%;padding:8px 0;border-top:1px solid #f0f1f5;background:none;text-align:left}
+.ach-wall-sec h4+.ach-wall-near{border-top:0}
+.ach-wall-near>b{grid-area:name;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ach-wall-near>.ach-wall-bar{grid-area:mid}
+.ach-wall-near>.ach-wall-num{grid-area:num}
+/* 只有是 / 否的卡没有进度条，那个位置写条件（占到“数”那一格为止）；条件要看得全，排不下就折行，不截断 */
+.ach-wall-near>span{grid-area:mid;grid-column-end:num;font-size:12.5px;line-height:1.45;color:#5b5870}
+.ach-wall-near>small{grid-area:gift;font-size:12px;color:#8a6200;font-weight:700}
+.ach-wall-bar{display:block;height:8px;border-radius:4px;background:#e6e8ef;overflow:hidden}
+.ach-wall-bar em{display:block;height:100%;border-radius:4px;background:#e0a82e;transition:width .3s}
+.ach-wall-num{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;color:#4a4760;white-space:nowrap}
+
+/* 分类页签：排不下就折行，不做横着划的条（横着划和上下划的手势会打架） */
+.ach-wall-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.ach-wall-tabs button{padding:7px 13px;border-radius:999px;background:#e9ebf1;color:#4a4760;font-weight:700;font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ach-wall-tabs button.on{background:#2b2540;color:#ffd23f}
+
+/* 档次：铜、银、金。边框用档次的颜色；小标签用同一色系的浅底深字，字才看得清 */
+.ach-wall-cu{--ach-wall-edge:#b87333;--ach-wall-tag:#f3dcc8;--ach-wall-ink:#7a4416}
+.ach-wall-ag{--ach-wall-edge:#9aa3ad;--ach-wall-tag:#e6e9ee;--ach-wall-ink:#4d5661}
+.ach-wall-au{--ach-wall-edge:#e0a82e;--ach-wall-tag:#fdeab5;--ach-wall-ink:#7a5600}
+.ach-wall-tier{flex:none;padding:1px 8px;border-radius:999px;background:var(--ach-wall-tag,#e6e9ee);color:var(--ach-wall-ink,#4d5661);font-size:10.5px;font-weight:800;white-space:nowrap}
+
+/* 拿到的卡：一格一张，能点开 */
+.ach-wall-got{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.ach-wall-tile{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;padding:24px 6px 10px;border-radius:14px;background:#fff;box-shadow:0 2px 8px rgba(30,30,60,.08);text-align:center}
+/* 边框单写一条、前面多带一级：上面那条“卡册里的按钮都没有边框”比单独一个类名压得住 */
+.ach-wall .ach-wall-tile{border:3px solid var(--ach-wall-edge,#9aa3ad)}
+.ach-wall-tile>.ach-wall-tier{position:absolute;left:5px;top:5px}
+.ach-wall-worn{position:absolute;right:5px;top:5px;padding:1px 7px;border-radius:999px;background:#2b2540;color:#ffd23f;font-size:10.5px;font-weight:800}
+.ach-wall-tile>i{font-size:30px;line-height:1.2}
+.ach-wall-tile>b{font-size:13px;line-height:1.3;overflow-wrap:anywhere}
+.ach-wall-tile>small{font-size:11px;color:#7a7890}
+
+/* 没拿到的卡：一行一张，名字、条件、进度、奖励都写出来 */
+.ach-wall-lock{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.ach-wall-row{display:flex;flex-direction:column;gap:4px;min-width:0;padding:10px 12px 10px 14px;border-radius:14px;background:#fff;border-left:4px solid var(--ach-wall-edge,#9aa3ad)}
+.ach-wall-row>b{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px}
+.ach-wall-row>b>span{min-width:0;overflow-wrap:anywhere}
+.ach-wall-row>span{font-size:12.5px;line-height:1.5;color:#5b5870}
+.ach-wall-prog{display:flex;align-items:center;gap:10px}
+.ach-wall-prog .ach-wall-bar{flex:1}
+.ach-wall-row>small{font-size:12px;line-height:1.5;color:#7a7890}
+.ach-wall-done,.ach-wall-foot{margin:0;font-size:12px;line-height:1.6;color:#8d8ba0}
+.ach-wall-done{font-size:13px;color:#5b5870}
+
+/* 宽一点的时候“差一点”排成一行：名字、进度条、数、奖励 */
+@media (min-width:600px){
+  .ach-wall-near{grid-template-columns:minmax(0,190px) minmax(60px,1fr) auto minmax(0,auto);grid-template-areas:"name mid num gift"}
+  .ach-wall-near>small{text-align:right;white-space:nowrap}
+}
+/* 小屏：铺满，让开刘海和底部横条 */
+@media (max-width:560px),(max-height:520px){
+  .ach-wall-scrim{padding:0}
+  .ach-wall{width:100%;height:100%;border-radius:0}
+  .ach-wall-h{padding:max(10px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px))}
+  .ach-wall-h b{font-size:17px}
+  .ach-wall-h>button{width:34px;height:34px}
+  .ach-wall-body{padding:10px max(14px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));gap:10px}
+}
+/* 手机横过来的矮屏：宽有余、高不够，没拿到的卡排两列 */
+@media (orientation:landscape) and (max-height:520px){
+  .ach-wall-lock{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

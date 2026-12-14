@@ -1,0 +1,29 @@
+/* 建角色页左上角「老玩家？找回角色」和它的小卡片（AccountDoor.tsx，规格 accounts 3.1 入口二）。
+   类名都以 acd- 开头，不碰手机和 globals.css 里的类名。捏人面板在右边（窄的竖屏是贴底的抽屉），z-index 是 8：
+   按钮放左上角、比面板高一层；卡片是玩家自己点开的，再高一层，点 × 就收起，不拦着建角色。
+   这两样都没在画面上看过：844×390 和竖屏 390×844 要截图确认不挡面板。 */
+.acd-door{position:fixed;left:12px;top:12px;margin:env(safe-area-inset-top,0px) 0 0 env(safe-area-inset-left,0px);z-index:9;background:rgba(43,37,64,.86);color:#fff7e6;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;box-shadow:0 4px 14px rgba(20,16,40,.18)}
+.acd-door[aria-expanded="true"]{background:#2b2540;color:#ffd23f}
+.acd-card{position:fixed;left:12px;top:56px;margin-left:env(safe-area-inset-left,0px);z-index:20;width:min(340px,calc(100vw - 24px));max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow:auto;background:#fff;color:#2b2540;border-radius:18px;padding:12px 14px 14px;box-shadow:0 10px 30px rgba(20,16,40,.28);font-size:13px}
+.acd-card header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:2px}
+.acd-card header b{font-size:16px}
+.acd-x{width:32px;height:32px;flex:none;border-radius:50%;background:#f1f2f6;color:#4a4860;font-size:18px;line-height:1}
+.acd-card h3{margin:10px 0 6px;font-size:12px;font-weight:700;color:#8d8ba0}
+.acd-card p{margin:4px 0;line-height:1.55;color:#4a4860}
+.acd-card p.acd-note{font-size:12px;color:#9a98ad}
+.acd-card p.acd-ok{color:#12a05c;font-weight:700}
+.acd-card p.acd-err{color:#c62828}
+.acd-in{display:flex;gap:8px;margin:6px 0}
+.acd-in input{flex:1;min-width:0;font:inherit;border:1px solid #dfe2ea;border-radius:12px;padding:8px 10px;outline:none;background:#fff;color:#2b2540}
+.acd-in input:focus{border-color:#2b2540}
+.acd-in button{flex:none;background:#2b2540;color:#ffd23f;border-radius:12px;padding:8px 12px;font-weight:700;white-space:nowrap}
+.acd-in button:disabled{background:#e3e4ea;color:#a3a2b3;cursor:default}
+.acd-in button.acd-soft{background:#f1f2f6;color:#4a4860}
+/* 触屏上输入框的字小于 16 像素，一点进去整页会被放大 */
+@media (pointer:coarse){.acd-in input{font-size:16px}}
+/* 矮横屏（手机横着拿，三四百像素高）：往角上再贴一点，卡片高度跟着屏幕走 */
+@media (orientation:landscape) and (max-height:540px){
+  .acd-door{top:8px;left:8px;padding:6px 12px;font-size:12px}
+  .acd-card{top:46px;left:8px;max-height:calc(100vh - 54px);max-height:calc(100dvh - 54px)}
+}
+.hh-account{display:grid;gap:8px;margin:10px 0;color:#2b2540}.hh-account>div{display:flex;gap:8px;flex-wrap:wrap}.hh-account button{width:fit-content;background:#342849;color:white;border-radius:10px;padding:9px 14px;font:inherit;font-weight:700}.hh-account button:disabled{opacity:.55}.hh-account small{color:#646071}

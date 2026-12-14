@@ -1,0 +1,20 @@
+/* 点大地图上一栋小楼弹出来的卡（HouseCard.tsx） */
+.hc-scrim{position:fixed;inset:0;z-index:17;background:rgba(12,10,28,.3);display:flex;align-items:flex-end;justify-content:center;padding:0 10px 84px;user-select:text;-webkit-user-select:text}
+.hc{position:relative;width:min(460px,100%);background:#fff;color:#2b2540;border-radius:24px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:11px;box-shadow:0 20px 60px rgba(0,0,0,.4);animation:hc-in .16s ease-out}
+@keyframes hc-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.hc button{font:inherit;border:0;cursor:pointer}
+.hc-x{position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:50%;background:#f1f2f6;font-size:15px}
+.hc-h b{display:block;font-size:19px;padding-right:40px}.hc-h small{font-size:12.5px;color:#7a7890}
+.hc-who{display:flex;align-items:center;gap:12px;background:#f4f5f8;border-radius:18px;padding:11px 12px}
+.hc-face{flex:none;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:22px;box-shadow:0 0 0 3px #d9dbe3}
+.hc-face.on{box-shadow:0 0 0 3px #22c55e,0 0 0 6px rgba(34,197,94,.18)}
+.hc-who>div{min-width:0;display:flex;flex-direction:column;gap:2px}.hc-who b{font-size:16px}.hc-who small{font-size:12.5px;color:#5b5870}
+.hc-who em{font-style:normal;font-size:12.5px;font-weight:700;color:#8d8ba0}.hc-who em.on{color:#12a05c}
+.hc p{margin:0;font-size:13px;color:#5b5870;line-height:1.6}
+.hc-price{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:18px;color:#fff;background:linear-gradient(150deg,#ff8a3d,#e8543f 60%,#b83b5e)}
+.hc-price span{font-size:12px;opacity:.92}.hc-price b{font-size:26px;font-variant-numeric:tabular-nums}.hc-price small{font-size:12px;opacity:.95}
+.hc-btns{display:flex;gap:8px}
+.hc-btns button{flex:1;padding:13px;border-radius:16px;background:#2b2540;color:#ffd23f;font-weight:800;font-size:15px;box-shadow:0 4px 0 #17132a}
+.hc-btns button.ghost{background:#eef0f5;color:#2b2540;box-shadow:0 4px 0 #d9dbe3}
+.hc-btns button:disabled{background:#e3e4ea;color:#8d8ba0;box-shadow:none;cursor:default}
+@media (max-height:480px){.hc-scrim{padding-bottom:64px}.hc{padding:12px;gap:8px;border-radius:18px}.hc-h b{font-size:16px}.hc-face{width:44px;height:44px}.hc-price b{font-size:20px}.hc-btns button{padding:10px;font-size:14px}}

@@ -1,0 +1,24 @@
+/* 进了屋以后屏幕上多出来的东西（InsideExtras.tsx 挂在 body 上的那一块）。这个文件里的类名都以 rx- 开头，免得和别处撞名 */
+/* 位置：左下角、底栏的上方（屋子的画面本来就给底栏留了 84 像素，矮屏 66，见 Interior.tsx 摆镜头的那一句）。壳本身不挡点击，里面的东西才接 */
+.rx-root{position:fixed;left:12px;bottom:84px;z-index:8;display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:min(92vw,560px);pointer-events:none}
+.rx-root>*{pointer-events:auto}
+/* 场所的卡靠在右边的时候：留在卡的左边，宽度和顶上那一条（venue.css 的 .inside-bar）同一个算法 */
+body.is-venue .rx-root{max-width:calc(100vw - min(400px,40vw) - 40px)}
+@media (max-height:480px){.rx-root{bottom:66px}}
+/* ── 屋里能做的事（RoomUseBar.tsx）：左下角的圆按钮「🖐」、点开的那一列、选中以后那一条。颜色照顶上那一条（.inside-bar）：白底深紫字，主按钮深紫底黄字 ── */
+.rx-use{display:flex;align-items:center;gap:8px;max-width:100%;min-width:0}
+.rx-hand{position:relative;flex:none;width:44px;height:44px;border:0;border-radius:50%;background:#2b2540;color:#ffd23f;font-size:21px;line-height:44px;padding:0;box-shadow:0 6px 18px rgba(20,16,40,.28);cursor:pointer}
+.rx-hand.on{background:#ffd23f;color:#2b2540}
+/* 右上角的小数字：这间屋能做几件事 */
+.rx-hand b{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#ffd23f;color:#2b2540;font-size:11px;line-height:18px;font-weight:800;box-shadow:0 0 0 2px #2b2540}
+.rx-hand.on b{background:#2b2540;color:#ffd23f;box-shadow:0 0 0 2px #ffd23f}
+.rx-list{max-height:48dvh;overflow-y:auto;display:flex;flex-wrap:wrap;gap:6px;max-width:100%;padding:8px;border-radius:16px;background:rgba(255,255,255,.95);box-shadow:0 6px 24px rgba(20,16,40,.18)}
+.rx-list button{min-height:36px;border:0;border-radius:999px;padding:7px 12px;background:#f1f2f6;color:#2b2540;font-weight:700;font-size:13px;white-space:nowrap;cursor:pointer}
+.rx-list button.on{background:#2b2540;color:#ffd23f}
+/* 选中以后那一条：字太长的时候只缩前面那段说明，两个按钮不缩 */
+.rx-bar{display:flex;align-items:center;gap:8px;min-width:0;padding:6px 6px 6px 12px;border-radius:16px;background:rgba(255,255,255,.95);box-shadow:0 6px 24px rgba(20,16,40,.18);font-size:13px;color:#2b2540}
+.rx-bar span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.rx-bar .rx-go{flex:none;min-height:36px;border:0;border-radius:12px;padding:8px 12px;background:#2b2540;color:#ffd23f;font-weight:800;font-size:13px;white-space:nowrap;cursor:pointer}
+.rx-bar .rx-go:disabled{background:#e4e4ec;color:#7a7890;cursor:default}
+.rx-bar .rx-x{flex:none;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#7a7890;font-size:15px;cursor:pointer}
+@media (max-width:520px){.rx-bar{font-size:12px}.rx-bar span{font-weight:600}}

@@ -1,0 +1,7 @@
+.wd-table{width:min(25rem,calc(100vw - 28px));max-height:90dvh;overflow:auto;box-sizing:border-box;border:0;border-radius:20px;padding:20px;color:#f7edda;background:#282237;box-shadow:0 16px 48px #16132166;font:inherit}
+.wd-table::backdrop{background:#19142180}.wd-table header,.wd-table footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wd-table h2,.wd-hand h3{margin:0}.wd-table p{color:#ded5c8;margin:6px 0 14px}.wd-table button{border:0;border-radius:12px;padding:10px 15px;font:inherit;font-weight:700;cursor:pointer}
+.wd-table header button{color:#f6f2ef;background:#ffffff1f}.wd-felt{padding:15px;border:1px solid #9b8c64;background:#254e48;border-radius:12px;margin-bottom:12px}
+.wd-hand + .wd-hand{margin-top:15px}.wd-hand h3{font-size:.94rem}.wd-hand small{font-weight:500;color:#d9e6d7;margin-left:6px}.wd-hand>div{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
+.wd-playing-card,.wd-card-back{box-sizing:border-box;width:36px;height:49px;border-radius:4px;background:#fff9e9;color:#242335;display:grid;align-content:center;text-align:center;font-weight:750;line-height:1.05}.wd-playing-card.red{color:#ab364c}
+.wd-card-back{border:3px solid #f1e0bd;background:repeating-linear-gradient(45deg,#78516b 0 3px,#523b54 3px 6px)}.wd-table footer{margin-top:14px}.wd-table footer button{flex:1;background:#f1cf83;color:#282237}.wd-table footer button+button{background:#eee6df}

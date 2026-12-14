@@ -1,0 +1,76 @@
+/* The Auto Mall's sheets (AutoMallSheets.tsx): the model list, a car's card, the compare table, the checkout, the key handover */
+.cs-scrim{position:fixed;inset:0;z-index:40;background:rgba(12,10,28,.36);display:flex;align-items:center;justify-content:center;padding:12px;user-select:text;-webkit-user-select:text}
+.cs-modal,.cs-side{position:relative;background:#fff;color:#2b2540;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 60px rgba(0,0,0,.38);animation:cs-in .18s ease-out;max-height:calc(100vh - 24px);overflow:auto}
+.cs-modal>*,.cs-side>*{flex-shrink:0}
+.cs-modal{width:min(520px,100%)}.cs-modal.wide{width:min(760px,100%)}
+.cs-side{position:fixed;z-index:39;left:12px;top:66px;bottom:150px;width:min(370px,calc(100vw - 24px));max-height:none}
+@keyframes cs-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.cs-modal button,.cs-side button,.cs-done button{font:inherit;border:0;cursor:pointer}
+.cs-x{position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:50%;background:#f1f2f6;font-size:15px;z-index:1}
+.cs-h b{display:block;font-size:19px;padding-right:40px}.cs-h small{display:block;font-size:12.5px;color:#7a7890;margin-top:2px}
+.cs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.cs-tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 10px 10px;border-radius:16px;background:#f4f5f8;text-align:left;box-shadow:inset 0 0 0 2px transparent}
+.cs-tile:hover{box-shadow:inset 0 0 0 2px #c9d6ea}.cs-tile.cmp{box-shadow:inset 0 0 0 2px #4fa3e0}.cs-tile.mine{background:#e8f7ee}
+.cs-tile b{font-size:14px}.cs-tile small{font-size:11.5px;color:#7a7890}.cs-tile em{font-style:normal;font-weight:800;font-size:13.5px;color:#1f5fa8;font-variant-numeric:tabular-nums}
+.cs-tile-car{width:100%;height:58px}
+.cs-hero{display:flex;flex-direction:column;gap:6px;padding:10px 12px 12px;border-radius:18px;background:linear-gradient(160deg,#eef3f9,#dfe8f2)}
+.cs-hero-car{width:100%;height:96px}
+.cs-price{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:14px;color:#fff;background:linear-gradient(150deg,#1f5fa8,#173e6e)}
+.cs-price span{font-size:12px;opacity:.9}.cs-price b{font-size:25px;font-variant-numeric:tabular-nums}.cs-price small{font-size:12px;opacity:.92}
+.cs-desc{margin:0;font-size:13px;color:#5b5870;line-height:1.55}
+.cs-sec{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8d8ba0;margin-top:2px}
+.cs-dl{margin:0;display:grid;grid-template-columns:1fr;gap:0;border-radius:14px;overflow:hidden;background:#f4f5f8}
+.cs-dl>div{display:flex;justify-content:space-between;gap:10px;padding:7px 12px;border-top:1px solid #e7e8ee;font-size:13px}.cs-dl>div:first-child{border-top:0}
+.cs-dl dt{color:#6b6880}.cs-dl dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.cs-btns{display:flex;gap:8px}
+.cs-btns button{flex:1;padding:12px;border-radius:16px;background:#2b2540;color:#ffd23f;font-weight:800;font-size:15px;box-shadow:0 4px 0 #17132a}
+.cs-btns button.ghost{background:#eef0f5;color:#2b2540;box-shadow:0 4px 0 #d9dbe3;font-size:14px}
+.cs-btns button.ghost.on{background:#dcefff;color:#174a80;box-shadow:0 4px 0 #b4d6f5}
+.cs-btns button.nav{flex:0 0 44px;font-size:20px;padding:8px 0}
+.cs-btns button:disabled{background:#e3e4ea;color:#8d8ba0;box-shadow:none;cursor:default}
+.cs-link{background:none;color:#1f5fa8;font-weight:700;font-size:13px;padding:2px;align-self:center}
+.cs-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cs-chips button{padding:6px 10px;border-radius:999px;background:#eef0f5;color:#2b2540;font-size:12.5px;font-weight:700}
+.cs-chips button.on{background:#1f5fa8;color:#fff}
+.cs-tablewrap{overflow-x:auto;border-radius:14px;background:#f4f5f8}
+.cs-table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.cs-table th,.cs-table td{padding:7px 10px;text-align:left;border-top:1px solid #e7e8ee;vertical-align:middle}
+.cs-table thead th{border-top:0;vertical-align:bottom}.cs-table thead th b{display:block;font-size:13.5px}.cs-table thead th small{color:#7a7890;font-weight:500}
+.cs-table tbody th{color:#6b6880;font-weight:600;white-space:nowrap}
+.cs-table td{font-weight:700}
+.cs-table td.best{background:#dcf5e5;color:#0f7a3e}.cs-table td.best::after{content:' ✓'}
+.cs-th-car{width:120px;height:44px;display:block}
+.cs-mini{padding:6px 10px;border-radius:12px;background:#2b2540;color:#ffd23f;font-weight:800;font-size:12.5px;margin:2px 0}
+.cs-mini.ghost{background:#e3e6ee;color:#2b2540}.cs-mini:disabled{background:#e3e4ea;color:#8d8ba0}
+.cs-fine{margin:0;font-size:12px;color:#7a7890;line-height:1.5}
+.cs-co-car{width:100%;height:84px}
+.cs-bill{display:flex;flex-direction:column;border-radius:14px;background:#f4f5f8;overflow:hidden}
+.cs-bill>div{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-top:1px solid #e7e8ee;font-size:13.5px}.cs-bill>div:first-child{border-top:0}
+.cs-bill span{color:#5b5870}.cs-bill b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cs-bill .tot{background:#2b2540;color:#fff}.cs-bill .tot span{color:#ffd23f;font-weight:800}.cs-bill .tot b{font-size:19px}
+.cs-bill.small>div{font-size:12.5px}
+.cs-have{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:#5b5870}.cs-have b{color:#2b2540;font-variant-numeric:tabular-nums}
+.cs-need{display:flex;flex-direction:column;gap:3px;align-items:flex-start;padding:9px 12px;border-radius:14px;background:#fff4e5;color:#8a4b00}
+.cs-need b{font-size:13.5px}.cs-need small{font-size:12.5px;color:#8a5a20}
+/* the key handover */
+.cs-party{position:fixed;inset:0;z-index:43;display:flex;align-items:center;justify-content:center;padding:12px;background:radial-gradient(ellipse at 50% 40%,rgba(255,210,63,.28),rgba(12,10,28,.55) 70%)}
+.cs-confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.cs-confetti i{position:absolute;top:-20px;width:9px;height:14px;border-radius:2px;opacity:.95;animation-name:cs-fall;animation-timing-function:cubic-bezier(.3,.6,.6,1);animation-iteration-count:3}
+@keyframes cs-fall{0%{transform:translateY(-20px) rotate(0)}100%{transform:translateY(105vh) rotate(720deg)}}
+.cs-done{position:relative;width:min(440px,100%);background:#fff;color:#2b2540;border-radius:26px;padding:18px 18px 16px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.45);animation:cs-pop .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes cs-pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+.cs-keys{position:relative;display:flex;align-items:center;justify-content:space-between;width:230px;height:64px}
+.cs-keys .who{font-size:44px}
+.cs-keys .key{position:absolute;left:44px;top:12px;font-size:32px;animation:cs-key 1.6s .3s cubic-bezier(.4,0,.2,1) both}
+@keyframes cs-key{0%{transform:translate(0,0) rotate(-20deg)}55%{transform:translate(70px,-26px) rotate(20deg)}100%{transform:translate(132px,0) rotate(0)}}
+.cs-me{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:22px;box-shadow:0 0 0 3px #22c55e}
+.cs-tag{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#d52b1e}
+.cs-big{font-size:24px;line-height:1.2}
+.cs-done-car{width:100%;height:92px;animation:cs-roll 1.6s .6s cubic-bezier(.2,.8,.3,1) both}
+@keyframes cs-roll{from{transform:translateX(-60%);opacity:0}to{transform:none;opacity:1}}
+.cs-model{font-weight:800;font-size:17px}.cs-model small{display:block;font-weight:500;font-size:12.5px;color:#7a7890}
+.cs-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:13px;color:#5b5870;text-align:left;width:100%}
+.cs-list li{background:#f4f5f8;border-radius:12px;padding:7px 10px}
+.cs-done .cs-btns{width:100%}
+@media (max-width:640px){.cs-side{top:auto;bottom:150px;left:8px;right:8px;width:auto;max-height:52vh}}
+@media (max-height:480px){.cs-side{top:56px;bottom:120px}.cs-hero-car{height:64px}.cs-big{font-size:19px}.cs-done-car{height:60px}}
